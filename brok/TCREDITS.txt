@@ -53,19 +53,19 @@
 
 # ----- Translations --------
 ### Designer and Producer
-PC_DESIGNER_PRODUCER=Дизайнер та продюсер
+PC_DESIGNER_PRODUCER=Дизайн та продюсування
 
 ### Story
 PC_STORY=Сюжет
 
 ### Programmer
-PC_PROGRAMMER=Програміст
+PC_PROGRAMMER=Програмування
 
 ### Character design
-PC_CHARART=Дизайн персонажів
+PC_CHARART=Графіка персонажів
 
 ### Background art
-PC_BACKART=Фонові зображення
+PC_BACKART=Графіка локацій
 
 ### Animations
 PC_ANIMART=Анімації
@@ -77,16 +77,16 @@ PC_ADDITIONALART=Додаткова графіка
 PC_DIALOGUE=Діалоги
 
 ### Associate Producer
-PC_ASSOCIATEPRODUCER=Помічник продюсера
+PC_ASSOCIATEPRODUCER=Допоміжне продюсування
 
 ### Music Composer
-PC_MUSICCOMPOSER=Композитор
+PC_MUSICCOMPOSER=Музика
 
 ### Voice actor
-PC_VOICEACTOR=Актори озвучення
+PC_VOICEACTOR=Озвучення
 
 ### Sound Editor
-PC_SOUNDEDITOR=Звукорежисер
+PC_SOUNDEDITOR=Монтаж звуку
 
 ### Additional Ideas
 PC_ADDITIONALIDEAS=Додаткові ідеї
@@ -95,13 +95,13 @@ PC_ADDITIONALIDEAS=Додаткові ідеї
 PC_MARKETING=Маркетинг
 
 ### Proofreader / Text editing
-PC_PROOFREADER=Коректор / Редактор тексту
+PC_PROOFREADER=Корекція / Редагування тексту
 
 ### Voice editing
-PC_SPLITTER=Редактор озвучення
+PC_SPLITTER=Монтаж голосу
 
 ### Tester
-PC_TESTER=Тестувальник
+PC_TESTER=Тестування
 
 ### Kickstarter Backers
 PC_KICKSTARTERBACKERS=Спонсори Kickstarter
@@ -110,7 +110,7 @@ PC_KICKSTARTERBACKERS=Спонсори Kickstarter
 PC_SPECIALTHANKS=Особлива подяка
 
 ### Royalty-free Resources
-PC_ROYALTYFREE=Вільні матеріали
+PC_ROYALTYFREE=Матеріали з вільною ліцензією
 
 ### Presented By
 PC_PRESENTEDBY=Представлено

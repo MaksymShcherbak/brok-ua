@@ -56,10 +56,10 @@ TITLE_COPYRIGHT=COWCAT GAMES 2024/2025
 CREDITS_WRITER=Сценарій
 
 ### Character art
-CREDITS_CHARART=Дизайн персонажів
+CREDITS_CHARART=Графіка персонажів
 
 ### Background art
-CREDITS_BACKART=Дизайн локацій
+CREDITS_BACKART=Графіка локацій
 
 ### Music
 CREDITS_MUSIC=Музика
@@ -82,7 +82,6 @@ CREDITS_VNENGINE=Рушій візуальних новел
 ### Royalty free sounds
 CREDITS_ROYALTYFREE=Звуки з вільною ліцензією
 
-
 ### Store page
 PC_STOREPAGE=Сторінка в магазині
 
@@ -99,7 +98,7 @@ PC_SUPPORT_AFTER=Дякуємо!
 PC_GETPOSTCARDS_AFTER=Отримайте свої листівки
 
 ### Thank you! You will now be redirected to a web page to download the postcards.
-PC_POSTCARDS_POPUP=Дякуємо! Зараз вас перенаправлять на вебсторінку, щоб завантажити листівки.
+PC_POSTCARDS_POPUP=Дякуємо! Зараз вас перенаправить на веб-сторінку, щоб завантажити листівки.
 
 ### Continue
 PC_CONTINUE=Продовжити
@@ -108,7 +107,7 @@ PC_CONTINUE=Продовжити
 PC_EXIT=Вихід
 
 ### Start
-PC_START=Старт
+PC_START=Нова гра
 
 ### Load
 PC_LOAD=Завантажити
@@ -141,7 +140,7 @@ PC_AUTOPLAY_ENABLED=Автовідтворення увімкнено
 
 # Stores specific
 ### The game is "Name your own price". When downloading, simply enter your donation. Thank you!
-ITCH_DONATE_MSG=Гра розповсюджується за принципом "плати, скільки хочеш". Під час завантаження просто вкажіть суму своєї пожертви. Дякуємо!
+ITCH_DONATE_MSG=Ця гра розповсюджується за принципом "плати, скільки хочеш". Під час завантаження просто вкажіть суму, яку готові заплатити. Дякуємо!
 
 ### Support the dev + Postcards
 DLC_PREMIUM=Підтримати розробника + листівки
@@ -173,16 +172,16 @@ ACH_OVERSLEEP=Проспав
 ACH_REFUSESTALL=Різдвяний Грінч
 
 ### Powder Trouble
-ACH_REFUSEGUN=Порохова змова
+ACH_REFUSEGUN=Порохові проблеми
 
 ### No Petting
-ACH_PUSHRAT=Руками не чіпати!
+ACH_PUSHRAT=Руками не чіпати
 
 ### Scaredy Cat
 ACH_DRONE=Полохливе кошеня
 
 ### Misplaced Trust
-ACH_REFUSEOTT=Марна довіра
+ACH_REFUSEOTT=Невиправдана довіра
 
 ### Not My Problem
 ACH_NOTRAMP=Не моя проблема
@@ -209,22 +208,22 @@ ACH_DESC_PART3=Ніколи не пропускайте третій розді�
 ACH_DESC_PART4=Ніколи не пропускайте четвертий розділ
 
 ### Never quit before reaching the credits
-ACH_DESC_FINISH=Ніколи не виходьте, не дійшовши до титрів
+ACH_DESC_FINISH=Ніколи не виходьте з гри до початку титрів
 
 ### Never skip breakfast
 ACH_DESC_DELICIOUS=Ніколи не пропускайте сніданок
 
 ### Never leave home sleep-deprived
-ACH_DESC_OVERSLEEP=Ніколи не виходьте з дому недоспавши
+ACH_DESC_OVERSLEEP=Ніколи не виходьте з дому, якщо ви недоспали
 
 ### Never forget it's a Christmas game
 ACH_DESC_REFUSESTALL=Ніколи не забувайте, що це різдвяна гра
 
 ### Never disobey the police
-ACH_DESC_REFUSEGUN=Ніколи не перечте поліції
+ACH_DESC_REFUSEGUN=Ніколи не чиніть опір поліції
 
 ### Never fail to push a rat
-ACH_DESC_PUSHRAT=Ніколи не забувайте штовхнути щура
+ACH_DESC_PUSHRAT=Ніколи не пропускайте шанс штовхнути щура
 
 ### Never flee from danger
 ACH_DESC_DRONE=Ніколи не тікайте від небезпеки
@@ -236,26 +235,26 @@ ACH_DESC_REFUSEOTT=Ніколи не розчаровуйте найкращог
 ACH_DESC_NOTRAMP=Ніколи не встромляйте носа в чужі справи
 
 ### Never stop being kind until the end
-ACH_DESC_BEST=Ніколи не переставайте бути добрим до кінця
+ACH_DESC_BEST=Ніколи не переставайте бути добрим до кінця гри
 
 ### Never stop being mischievous until the end
-ACH_DESC_WORST=Ніколи не переставайте бешкетувати до кінця
+ACH_DESC_WORST=Ніколи не переставайте бешкетувати до кінця гри
 
 
 
 # Choices
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott is my...
-D01_START2_NEW_CHOICE_QUESTION=Отт для мене - ...
+D01_START2_NEW_CHOICE_QUESTION=Отт - це...
 
 ### Best Friend
-D01_START2_NEW_CHOICE_BESTFRIEND=Найкращий друг
+D01_START2_NEW_CHOICE_BESTFRIEND=Мій найкращий друг
 
 ### Worst Enemy
-D01_START2_NEW_CHOICE_WORSTENEMY=Заклятий ворог
+D01_START2_NEW_CHOICE_WORSTENEMY=Мій запеклий ворог
 
 ### Guardian Angel
-D01_START2_NEW_CHOICE_GUARDIANANGEL=Янгол-охоронець
+D01_START2_NEW_CHOICE_GUARDIANANGEL=Мій янгол-охоронець
 
 ### Lover
 D01_START2_NEW_CHOICE_LOVER=Коханий
@@ -268,11 +267,11 @@ D01_START2_NEW_CHOICE_DELICIOUSCAKE=Смачна булочка
 
 
 ### Do I react?
-D01_START3_NEW_CHOICE_QUESTION=Реагувати?
+D01_START3_NEW_CHOICE_QUESTION=Відреагувати?
 
 
 ### How should I respond?
-D01_START3_NEW2_CHOICE_QUESTION=Як відповісти?
+D01_START3_NEW2_CHOICE_QUESTION=Як мені відповісти?
 
 ### Stutter
 D01_START3_NEW2_CHOICE_STUTTER=Запинатися
@@ -290,20 +289,20 @@ D01_OUTSIDE3_NEW_CHOICE_QUESTION=Куди йти?
 
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott's Place
-D01_OUTSIDE3_NEW_CHOICE_OTTPLACE=У Отта
+D01_OUTSIDE3_NEW_CHOICE_OTTPLACE=Додому до Отта
 
 ### Back to My Apartment
 D01_OUTSIDE3_NEW_CHOICE_BACKAPARTMENT=Назад у квартиру
 
 ### Dark Alley
-D01_OUTSIDE3_NEW_CHOICE_DARKALLEY=Темний провулок
+D01_OUTSIDE3_NEW_CHOICE_DARKALLEY=У темний провулок
 
 ### Sector 56X
-D01_OUTSIDE3_NEW_CHOICE_SECTOR56X=Сектор 56X
+D01_OUTSIDE3_NEW_CHOICE_SECTOR56X=У Сектор 56X
 
 
 ### Do I accept?
-D01_SECTOR56X_1_NEW_CHOICE_QUESTION=Прийняти?
+D01_SECTOR56X_1_NEW_CHOICE_QUESTION=Погодитися?
 
 
 # The thief is a woman
@@ -324,7 +323,7 @@ D02_MOUSE2B_NEW_CHOICE_QUESTION=Допомогти щурові?
 
 
 ### Act against the drone?
-D02_MOUSE4_NEW_CHOICE_QUESTION=Діяти проти дрона?
+D02_MOUSE4_NEW_CHOICE_QUESTION=Протидіяти дрону?
 
 ### Run Away
 D02_MOUSE4_RUNAWAY=Тікати
@@ -340,20 +339,20 @@ D02_MOUSE4_PUSHTHERAT=Штовхнути щура
 
 
 ### Combine our money?
-D02_STORE7_NEW_QUESTION=Скинутися грошима?
+D02_STORE7_NEW_QUESTION=Поєднати наші гроші?
 
 ### No Way!
-D02_STORE7_NOWAY=Нізащо!
+D02_STORE7_NOWAY=Ні за що!
 
 
 ### What's happening?
-D03_OTTBORDERPOST_NEW_QUESTION=Що коїться?
+D03_OTTBORDERPOST_NEW_QUESTION=Що відбувається?
 
 ### Check
 S03_OTTBORDERPOST_NEW_CHECK=Перевірити
 
 ### Don't Bother
-S03_OTTBORDERPOST_NEW_DONTBOTHER=Не варто
+S03_OTTBORDERPOST_NEW_DONTBOTHER=Воно того не варте
 
 
 # Generic for gameovers
@@ -361,32 +360,32 @@ S03_OTTBORDERPOST_NEW_DONTBOTHER=Не варто
 GAMEOVER_LABEL=Кінець гри!
 
 ### Restart from…
-GAMEOVER_QUESTION=Почати заново з...
+GAMEOVER_QUESTION=Перезапустити з...
 
 ### Last Safe Choice
-GAMEOVER_QUESTION_CHECKPOINT=Останній безпечний вибір
+GAMEOVER_QUESTION_CHECKPOINT=Останнього безпечного вибору
 
 ### Start of the Game
-GAMEOVER_QUESTION_RESTART=Початок гри
+GAMEOVER_QUESTION_RESTART=Початку гри
 
 
 # CG gallery
 # NB: Lexicon word in Ukrainian for "Merchant": "крамарка"
 ### Merchant's Stall
-CG_STALL=Святковий прилавок
+CG_STALL=Прилавок крамарки
 
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff oversleeps
 CG_GRAFFOVERSLEEP=Графф проспав
 
 ### Refuse to give the gun
-CG_REFUSEGUN=Відмовитися віддати гармату
+CG_REFUSEGUN=Відмовився віддати пістолет
 
 ### Celebration
 CG_CELEBRATE=Святкування
 
 ### Snow gun
-CG_SNOWGUN=Снігова гармата
+CG_SNOWGUN=Сніговий пістолет
 
 ### Snow Dome
 CG_SNOWEND=Снігова куля
@@ -399,7 +398,7 @@ CG_CARD1=Брок-Санта
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### Brok, Graff and Shay holidays
-CG_CARD2=Брок, Графф і Шей на святах
+CG_CARD2=Брок, Графф і Шей в зимові свята
 
 # NB: Lexicon word in Ukrainian for "Tramp": "волоцюга"
 # NB: Lexicon word in Ukrainian for "R.J.": "Р. Джей"
@@ -417,13 +416,13 @@ CG_CARD4=Брок, Графф і Отт грають у відеоігри
 CG_CARD5=День батька
 
 ### Distributing gifts
-CG_CARD6=Роздача подарунків
+CG_CARD6=Роздавання подарунків
 
 ### Playing in the snow
 CG_CARD7=Ігри на снігу
 
 ### Detective and more
-CG_CARD8=Детектив і не лише
+CG_CARD8=Детектив і не тільки
 
 ### Happy New Year
 CG_CARD9=З Новим роком
@@ -447,17 +446,15 @@ CG_CARD13=Веселі свята з гризунами
 CG_CARD14=BROK - аркадна гра
 
 ### Celebrating with family
-CG_CARD15=Свято з родиною
+CG_CARD15=Святкування з родиною
 
 
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### BROK the InvestiGator
-POPUP_MAIN=BROK the InvestiGator
+POPUP_MAIN=Брок: Детектив
 
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Continue the story of Brok, Graff and Ott! An innovative adventure in a dystopia where animals have replaced humans. <col=BOLD>Available now!</col>
-POPUP_MAIN_DESCRIPTION=Продовжте історію Брока, Граффа й Отта! Інноваційна пригода в антиутопії, де тварини замінили людей. <col=BOLD>Уже доступно!</col>
-
-
+POPUP_MAIN_DESCRIPTION=Продовжте історію Брока, Граффа й Отта! Інноваційна пригода у світі антиутопії, де замість людей панують тварини. <col=BOLD>Уже доступно!</col>

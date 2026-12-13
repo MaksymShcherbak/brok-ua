@@ -17,7 +17,7 @@
 | Brok: The InvestiGator                | Брок: Детектив                     |
 | Artbook                               | Артбук                             |
 | Soundtrack                            | Саундтрек                          |
-| BROKVN Engine                         | Двигун BROKVN                      |
+| BROKVN Engine                         | Рушій BROKVN                       |
 | Natal Tail, A New Christmas Tale      | Хвостате Різдво, нова історія      |
 | First Hat (Comic Book)                | Перший капелюх (комікс)            |
 | Brawl Bar                             | Бійцівський бар                    |
@@ -90,6 +90,7 @@
 | Ric                  | Рік               | Справжнє ім'я волоцюги              |
 | Grandpa              | дідусь            |                                     |
 | Fenton               | Фентон            | Колишній викладач Центру            |
+| Stan                 | Стен              |                                     |
 
 **Фауна**
 
@@ -673,7 +674,7 @@
 | Directory                                  | тека                                      |          |
 | Default                                    | за замовчуванням                          |          |
 | Thumbnail                                  | обкладинка                                |          |
-| Background                                 | фон / тло                                 |          |
+| Background                                 | фон / тло / задній план                   |          |
 | Environment                                | середовище                                |          |
 | Custom                                     | користувацький                            |          |
 | Packaged                                   | пакетний                                  |          |
@@ -684,7 +685,31 @@
 | Online                                     | онлайн / в мережі / в інтернеті           |          |
 | Offline                                    | офлайн / в автономному режимі             |          |
 | Steam Workshop                             | Майстерня Steam                           |          |
+| Wishlist                                   | список бажань                             |          |
 | Autoplay                                   | автовідтворення                           |          |
+| Story maker                                | редактор історій                          |          |
+
+**Титри**
+
+| Оригінал                         | Переклад                      | Примітки |
+| -------------------------------- | ----------------------------- | -------- |
+| Designer and Producer            | Дизайн та продюсування        |          |
+| Story                            | Сюжет                         |          |
+| Writer                           | Сценарій                      |          |
+| Programmer                       | Програмування                 |          |
+| Character design / Character art | Графіка персонажів            |          |
+| Background art                   | Графіка локацій               |          |
+| Additional Art                   | Додаткова графіка             |          |
+| Associate Producer               | Допоміжне продюсування        |          |
+| Music Composer                   | Музика                        |          |
+| Voice actor                      | Озвучення                     |          |
+| Sound Editor                     | Монтаж звуку                  |          |
+| Voice editing                    | Монтаж голосу                 |          |
+| Proofreader / Text editing       | Корекція / Редагування тексту |          |
+| Tester                           | Тестування                    |          |
+| Royalty-free Resources           | Матеріали з вільною ліцензією |          |
+| Special Thanks                   | Особлива подяка               |          |
+| Playtime                         | Час гри                       |          |
 
 **Brawl Bar**
 
@@ -845,6 +870,7 @@
 | Shock / Fatal shock  | удар / фатальний удар                                 | Щодо лампи в лабораторії |
 | Trap                 | пастка / люк                                          |                          |
 | Visual novel         | візуальна новела                                      |                          |
+| Postcards            | листівки                                              |                          |
 
 **Вигуки**
 

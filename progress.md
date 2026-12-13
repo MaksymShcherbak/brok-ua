@@ -112,7 +112,7 @@ Status of every file of the translation, with one column per stage:
 
 | Item    | Initial Translation | Proof-Reading |
 | :------ | :------------------ | :------------ |
-| T00     | To Do               | To Do         |
+| T00     | Done                | To Do         |
 | T01     | To Do               | To Do         |
 | T02     | To Do               | To Do         |
 | T03     | To Do               | To Do         |
