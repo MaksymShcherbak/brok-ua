@@ -53,761 +53,761 @@
 # Graff
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### My name is Graff Filsh.<wait=60> I'm a cat, and I'm 15 years old.
-D01_START-1=
+D01_START-1=Мене звати Графф Філш.<wait=60> Я кіт, мені 15 років.
 
 
 # Graff
 ### I always try my best...although I'm often depressed.<wait=60> Even compared to your average teenager.
-D01_START-2=
+D01_START-2=Я завжди намагаюся щосили...хоч часто й занепадаю духом.<wait=60> Навіть порівняно зі звичайним підлітком.
 
 
 # Graff
 ### Doing your best isn't always enough.<wait=60> Life constantly gets in the way.
-D01_START-3=
+D01_START-3=Робити все, що можеш, не завжди досить.<wait=60> Життя постійно стає на заваді.
 
 
 # Graff
 ### That's what I feel, at least,<wait=30> having already lost both my parents.
-D01_START-4=
+D01_START-4=Принаймні мені так здається,<wait=30> коли я вже втратив обох батьків.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### So, I'm an orphan...or I would be,<wait=30> if not for that weird, reptile,<wait=30> "investigator" named Brok.
-D01_START-5=
+D01_START-5=Тож я сирота...або був би,<wait=30> якби не той дивний плазун,<wait=30> "детектив" на ймення Брок.
 
 
 # Graff
 ### He's cool enough, I guess.<wait=30> As far as legal guardians go.
-D01_START-6=
+D01_START-6=Він досить класний, мабуть.<wait=30> Як на опікуна.
 
 
 # Graff
 ### However...
-D01_START-7=
+D01_START-7=А втім...
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### I'm at least thankful to study at the coveted Consciousness Center in the Slums.
-D01_START-8=
+D01_START-8=Принаймні я вдячний, що навчаюся в омріяному Центрі Свідомості в Нетрях.
 
 
 # Graff
 ### ...
-D01_START-9=
+D01_START-9=...
 
 
 # Graff
 ### Wait.
-D01_START-10=
+D01_START-10=Стривай.
 
 
 # Graff
 ### Why am I thinking of studies...?
-D01_START-11=
+D01_START-11=Чому я думаю про навчання...?
 
 
 # Graff
 ### Why can't I have a nice dream for once...
-D01_START-12=
+D01_START-12=Чому мені хоч раз не може приснитися щось гарне...
 
 
 # Graff
 ### Why is it always about...
-D01_START-13=
+D01_START-13=Чому завжди про...
 
 
 # Unknown
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Hey, Graff!<wait=60> Wake up!
-D01_START-14=
+D01_START-14=Гей, Граффе!<wait=60> Прокидайся!
 
 
 #----------------------------------------------------
 # Graff
 ### ...oh.
-D01_START2-1=
+D01_START2-1=...ага.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Hi, Ott.
-D01_START2-2=
+D01_START2-2=Привіт, Отте.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Hey, Graff. Stayed up last night, right?
-D01_START2-3=
+D01_START2-3=Гей, Граффе. Не спав учора, еге ж?
 
 
 #----------------------------------------------------
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### (Ott is a warthog-otter.)
-D01_START2_NEW-1=
+D01_START2_NEW-1=(Отт - бородавочник-видра.)
 
 
 # NB: Lexicon word in Ukrainian for "Atlasia": "Атлазія"
 ### (Half-breeds are rare in Atlasia. They say only one in a thousand births.)
-D01_START2_NEW-2=
+D01_START2_NEW-2=(В Атлазії помісі - рідкість. Кажуть, лише один на тисячу народжених.)
 
 ### (We've known each other for a few years now.)
-D01_START2_NEW-3=
+D01_START2_NEW-3=(Ми знайомі вже кілька років.)
 
 ### (I consider him my...)
-D01_START2_NEW-4=
+D01_START2_NEW-4=(Я вважаю його своїм...)
 
 #----------------------------------------------------
 # Graff
 ### (Yeah! Definitely.)
-D01_START2_NEW_BESTFRIEND-1=
+D01_START2_NEW_BESTFRIEND-1=(Ага! Точно.)
 
 
 ### (Everyone thinks he's ugly...but he's always been kind to me.)
-D01_START2_NEW_BESTFRIEND-2=
+D01_START2_NEW_BESTFRIEND-2=(Усі вважають його потворним...але він завжди був до мене добрий.)
 
 ### (We help each other out with homework, and after class we hang out to play games and talk.)
-D01_START2_NEW_BESTFRIEND-3=
+D01_START2_NEW_BESTFRIEND-3=(Ми допомагаємо одне одному з домашкою, а після занять бавимося й балакаємо.)
 
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 ### (Pretty much what you'd expect from two Consciousness Center friends.)
-D01_START2_NEW_BESTFRIEND-4=
+D01_START2_NEW_BESTFRIEND-4=(Цілком як у двох друзів із Центру Свідомості.)
 
 #----------------------------------------------------
 ### (Oh man. I despise him so much.)
-D01_START2_NEW_WORSTENEMY-1=
+D01_START2_NEW_WORSTENEMY-1=(Ох. Я його так ненавиджу.)
 
 ### (He keeps getting on my nerves with his superior attitude and flawless grades...)
-D01_START2_NEW_WORSTENEMY-2=
+D01_START2_NEW_WORSTENEMY-2=(Він дістає мене своїм зверхнім тоном і бездоганними оцінками...)
 
 ### (I swear, someday I'm gonna smack his snoot so hard he'll finally have a real reason to cry for his bot mama!...)
-D01_START2_NEW_WORSTENEMY-3=
+D01_START2_NEW_WORSTENEMY-3=(Присягаюся, колись так заціджу йому по носу, що він нарешті матиме справжню причину рюмсати за мамою-ботом...!)
 
 ### (Wait... what am I saying?...)
-D01_START2_NEW_WORSTENEMY-4=
+D01_START2_NEW_WORSTENEMY-4=(Стривай...що я кажу...?)
 
 # NB: Lexicon word in Ukrainian for "Klay": "Клей"
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### (That's Klay! Not Ott!)
-D01_START2_NEW_WORSTENEMY-5=
+D01_START2_NEW_WORSTENEMY-5=(Це ж Клей! Не Отт!)
 
 ### (Am I mixing them up somehow?...)
-D01_START2_NEW_WORSTENEMY-6=
+D01_START2_NEW_WORSTENEMY-6=(Чи я їх часом не плутаю...?)
 
 ### (Clearly, I'm sleep deprived...)
-D01_START2_NEW_WORSTENEMY-7=
+D01_START2_NEW_WORSTENEMY-7=(Явно, я недосипаю...)
 
 #----------------------------------------------------
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### (We face hardships constantly in the Slums, but there's one thing I know...)
-D01_START2_NEW_GUARDIANANGEL-1=
+D01_START2_NEW_GUARDIANANGEL-1=(У Нетрях біда за бідою, але одне я знаю точно...)
 
 ### (He's always there for me...)
-D01_START2_NEW_GUARDIANANGEL-2=
+D01_START2_NEW_GUARDIANANGEL-2=(Він завжди поруч...)
 
 ### (And the same goes the other way around, actually. I guess we're each other's guardian angels?)
-D01_START2_NEW_GUARDIANANGEL-3=
+D01_START2_NEW_GUARDIANANGEL-3=(І навпаки, власне. Мабуть, ми одне одному янголи-охоронці?)
 
 ### (Wow. Pretty deep thoughts for so early in the morning.)
-D01_START2_NEW_GUARDIANANGEL-4=
+D01_START2_NEW_GUARDIANANGEL-4=(Ого. Глибокі думки, як на такий ранок.)
 
 #----------------------------------------------------
 # Graff
 ### (I can't help but feel sorry for him.)
-D01_START2_NEW_POORTHING-1=
+D01_START2_NEW_POORTHING-1=(Мені мимоволі його шкода.)
 
 
 ### (Not only must he feel so lonely, with his genetic anomaly being so rare...)
-D01_START2_NEW_POORTHING-2=
+D01_START2_NEW_POORTHING-2=(Він же мусить почуватися самотнім - його генетична аномалія така рідкісна...)
 
 ### (But everyone avoids his gaze. He's physically unable to stand up for himself.)
-D01_START2_NEW_POORTHING-3=
+D01_START2_NEW_POORTHING-3=(А всі уникають його погляду. Він фізично не годен постояти за себе.)
 
 ### (He's the little runt of his family...)
-D01_START2_NEW_POORTHING-4=
+D01_START2_NEW_POORTHING-4=(Він у своїй родині найменший заморок...)
 
 ### (Somehow, I feel the same way... maybe that's why I feel connected to him.)
-D01_START2_NEW_POORTHING-5=
+D01_START2_NEW_POORTHING-5=(Чомусь я почуваюся так само...може, тому й відчуваю з ним зв'язок.)
 
 #----------------------------------------------------
 # Graff
 ### (!...)
-D01_START2_NEW_LOVER-1=
+D01_START2_NEW_LOVER-1=(...!)
 
 
 # Graff
 ### ...
-D01_START2_NEW_LOVER-2=
+D01_START2_NEW_LOVER-2=...
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### You okay, Graff?
-D01_START2_NEW_LOVER-3=
+D01_START2_NEW_LOVER-3=Ти як, Граффе?
 
 
 # Ott
 ### Lemme guess. Knowing you, I'd say you're dreading this special day.
-D01_START2_NEW_LOVER-4=
+D01_START2_NEW_LOVER-4=Дай вгадаю. Знаючи тебе, скажу: на цей особливий день ти чекаєш із жахом.
 
 
 # Graff
 ### Uh... Well...
-D01_START2_NEW_LOVER-5=
+D01_START2_NEW_LOVER-5=Ем...ну...
 
 
 #----------------------------------------------------
 ### (Oh yes.)
-D01_START2_NEW_DELICIOUSCAKE-1=
+D01_START2_NEW_DELICIOUSCAKE-1=(О так.)
 
 ### (An irresistible cinnamon roll...)
-D01_START2_NEW_DELICIOUSCAKE-2=
+D01_START2_NEW_DELICIOUSCAKE-2=(Нездоланна булочка з корицею...)
 
 ### (A golden crust swirled with gooey cinnamon-sugar, melting into every bite... topped with sweet, creamy icing that melts on my tongue...)
-D01_START2_NEW_DELICIOUSCAKE-3=
+D01_START2_NEW_DELICIOUSCAKE-3=(Золота кірочка з тягучою корицею й цукром, тане з кожним укусом...а зверху - солодка кремова глазур, що тане на язиці...)
 
 ### (...)
-D01_START2_NEW_DELICIOUSCAKE-4=
+D01_START2_NEW_DELICIOUSCAKE-4=(...)
 
 ### (I... really shouldn't have skipped breakfast this morning...)
-D01_START2_NEW_DELICIOUSCAKE-5=
+D01_START2_NEW_DELICIOUSCAKE-5=(Мені...точно не варто було пропускати сніданок...)
 
 #----------------------------------------------------
 # Graff
 ### Good guess.
-D01_START2_NEW_AFTER1-1=
+D01_START2_NEW_AFTER1-1=Влучно.
 
 
 # Graff
 ### It's so crowded. Looks like the whole class is here.
-D01_START2_NEW_AFTER1-2=
+D01_START2_NEW_AFTER1-2=Тут так людно. Схоже, весь клас зібрався.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Director": "директорка"
 ### Yep. The director is about to make an announcement.
-D01_START2_NEW_AFTER1-3=
+D01_START2_NEW_AFTER1-3=Ага. Директорка зараз дещо оголосить.
 
 
 # Ott
 ### Too bad there's only four chairs. Everyone else has to stand up!
-D01_START2_NEW_AFTER1-4=
+D01_START2_NEW_AFTER1-4=Шкода, що стільців лише чотири. Решті доводиться стояти!
 
 
 # Graff
 ### We're sooo privileged.
-D01_START2_NEW_AFTER1-5=
+D01_START2_NEW_AFTER1-5=Ми такі-і привілейовані.
 
 
 # Ott
 ### We would be, if HE wasn't in our group.
-D01_START2_NEW_AFTER1-6=
+D01_START2_NEW_AFTER1-6=Були б, якби ВІН не був у нашій групі.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Klay": "Клей"
 ### Klay?
-D01_START2_NEW_AFTER1-7=
+D01_START2_NEW_AFTER1-7=Клей?
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Director": "директорка"
 ### Easy to pull strings when you're the Director's only son.
-D01_START2_NEW_AFTER1-8=
+D01_START2_NEW_AFTER1-8=Легко тягнути за ниточки, коли ти єдиний син Директорки.
 
 
 # Ott
 ### Still. That shouldn't stop him from being nicer.
-D01_START2_NEW_AFTER1-9=
+D01_START2_NEW_AFTER1-9=Все одно. Це не заважає йому бути привітнішим.
 
 
 # Graff
 ### Better avoid contact with him.
-D01_START2_NEW_AFTER1-10=
+D01_START2_NEW_AFTER1-10=Краще з ним не стикатися.
 
 
 # Klay
 ### Hey, I'll pretend I didn't hear you guys.
-D01_START2_NEW_AFTER1-11=
+D01_START2_NEW_AFTER1-11=Гей, я вдаватиму, що вас не чув.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Drumers": "мешканці Верхів"
 # NB: Lexicon word in Ukrainian for "Drumer": "мешканець Верхів"
 ### Well, the others aren't following the specific courses to become Drumers.
-D01_START2_NEW_AFTER1-12=
+D01_START2_NEW_AFTER1-12=Ну, інші не ходять на спеціальні курси, щоб стати мешканцями Верхів.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "The Dome": "Купол"
 ### I don't get it. Who wouldn't want the opportunity to live safe under the dome instead of this...
-D01_START2_NEW_AFTER1-13=
+D01_START2_NEW_AFTER1-13=Не розумію. Хто б не хотів жити в безпеці під Куполом, а не в цьому...
 
 
 # Graff
 ### This...
-D01_START2_NEW_AFTER1-14=
+D01_START2_NEW_AFTER1-14=Цьому...
 
 
 # Ott
 ### Crappy land?
-D01_START2_NEW_AFTER1-15=
+D01_START2_NEW_AFTER1-15=Клятій землі?
 
 
 # Graff
 ### Pretty much.
-D01_START2_NEW_AFTER1-16=
+D01_START2_NEW_AFTER1-16=Десь так.
 
 
 # Klay
 ### Hey, since when are you two so based?!
-D01_START2_NEW_AFTER1-17=
+D01_START2_NEW_AFTER1-17=Гей, відколи це ви двоє такі круті?!
 
 
 # Graff
 ### I thought you were pretending not to hear us?
-D01_START2_NEW_AFTER1-18=
+D01_START2_NEW_AFTER1-18=А я думав, ти вдаєш, що нас не чуєш.
 
 
 # Ott
 ### We won't be stuck here that much longer. Just a few more months...and we'll finally have our place!
-D01_START2_NEW_AFTER1-19=
+D01_START2_NEW_AFTER1-19=Ми не застрягнемо тут надовго. Ще кілька місяців...і в нас нарешті буде своє місце!
 
 
 # Graff
 ### Hopefully.
-D01_START2_NEW_AFTER1-20=
+D01_START2_NEW_AFTER1-20=Сподіваюся.
 
 
 # Ott
 ### Oh, come on. Show some enthusiasm! Your evaluations are consistently great!
-D01_START2_NEW_AFTER1-21=
+D01_START2_NEW_AFTER1-21=Ну ж бо. Хоч трохи ентузіазму! Твої оцінювання завжди чудові!
 
 
 # Ott
 ### Better than mine, anyway...
-D01_START2_NEW_AFTER1-22=
+D01_START2_NEW_AFTER1-22=Утім, кращі за мої...
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### You'll pass, Ott.
-D01_START2_NEW_AFTER1-23=
+D01_START2_NEW_AFTER1-23=Ти пройдеш, Отте.
 
 
 # Ott
 ### You can't know that.
-D01_START2_NEW_AFTER1-24=
+D01_START2_NEW_AFTER1-24=Ти не можеш цього знати.
 
 
 # Graff
 ### I know you.
-D01_START2_NEW_AFTER1-25=
+D01_START2_NEW_AFTER1-25=Я тебе знаю.
 
 
 # Ott
 ### ...
-D01_START2_NEW_AFTER1-26=
+D01_START2_NEW_AFTER1-26=...
 
 
 # Bunnykid
 # NB: Lexicon word in Ukrainian for "Director": "директорка"
 ### Shut up, guys! The Director is here!
-D01_START2_NEW_AFTER1-27=
+D01_START2_NEW_AFTER1-27=Тихо, хлопці! Директорка йде!
 
 
 #----------------------------------------------------
 # Director
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 ### Dear students of Consciousness Center S1.
-D01_START3-1=
+D01_START3-1=Шановні учні Центру Свідомості S1.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 # NB: Lexicon word in Ukrainian for "Atlasia": "Атлазія"
 ### As you know, tomorrow is <col=BLUE>Natal Untail</col>. The supreme holiday of Atlasia.
-D01_START3-2=
+D01_START3-2=Як ви знаєте, завтра <col=BLUE>Безхвосте Різдво</col>. Найвище свято Атлазії.
 
 
 # Director
 ### Celebrating our traditions is important in our society.
-D01_START3-3=
+D01_START3-3=У нашому суспільстві важливо шанувати традиції.
 
 
 # Director
 ### It is a mark of your integration, and proof of your desire to combine your skills into a unified whole. The collective intelligence.
-D01_START3-4=
+D01_START3-4=Це ознака вашої інтеграції та доказ бажання поєднати свої навички в єдине ціле. Колективний інтелект.
 
 
 # Director
 ### Therefore, it has been decided that this year would be special.
-D01_START3-5=
+D01_START3-5=Тож вирішено, що цей рік буде особливим.
 
 
 # Foxkid
 ### Special? How?
-D01_START3-6=
+D01_START3-6=Особливим? Як?
 
 
 # Director
 ### You will be evaluated on your perform...
-D01_START3-7=
+D01_START3-7=Вас оцінюватимуть за ваші досяг...
 
 
 ### (Jabber...should have seen it coming...)
-D01_START3-8=
+D01_START3-8=(Балачки...треба було передбачити...)
 
 # Director
 ### <font=emergency>SILENCE!</font>
-D01_START3-9=
+D01_START3-9=<font=emergency>МОВЧАТИ!</font>
 
 
 # Ott
 ### (Ouch, my ears!)
-D01_START3-10=
+D01_START3-10=(Ой, мої вуха!)
 
 
 # Graff
 ### (Good thing she doesn't use that shriek often...)
-D01_START3-11=
+D01_START3-11=(Добре, що вона не часто так верещить...)
 
 
 # Director
 ### As I was saying, you will be evaluated to ensure the proper execution of the celebration.
-D01_START3-12=
+D01_START3-12=Як я й казала, вас оцінюватимуть, щоб свято пройшло як належить.
 
 
 # Director
 ### Do not worry! Only a score of zero on your evaluation would get you eliminated.
-D01_START3-13=
+D01_START3-13=Не хвилюйтеся! Вас усунуть, лише якщо отримаєте нуль.
 
 
 # Graff
 ### ...
-D01_START3-14=
+D01_START3-14=...
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### Let me remind you the grand meaning of <col=BLUE>Natal Untail</col>.
-D01_START3-15=
+D01_START3-15=Нагадаю вам великий сенс <col=BLUE>Безхвостого Різдва</col>.
 
 
 # Director
 ### Efficiency, accuracy, and individuality. These are the three words you should strive for.
-D01_START3-16=
+D01_START3-16=Ефективність, точність та індивідуальність. Ось три слова, до яких вам варто прагнути.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### Starting from teen age and until adult age, on <col=BLUE>Natal Untail</col> day, you must earn enough to pay for one item.
-D01_START3-17=
+D01_START3-17=Від підліткового віку й до повноліття в день <col=BLUE>Безхвостого Різдва</col> ви маєте заробити на одну річ.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### Your money, or more precisely, your Unis accounts, are reset to zero. Parent and friend transfers are strictly controlled.
-D01_START3-18=
+D01_START3-18=Ваші гроші, точніше ваші рахунки Юні, обнуляються. Перекази від батьків і друзів суворо контролюють.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 ### It can't be relatives of your Consciousness Center friends, either.
-D01_START3-19=
+D01_START3-19=Це не можуть бути й родичі ваших друзів із Центру Свідомості.
 
 
 # Foxkid
 # NB: Lexicon word in Ukrainian for "Klay": "Клей"
 ### Too bad for you, Klay! No cheating this time.
-D01_START3-20=
+D01_START3-20=Не пощастить тобі, Клею! Цього разу без шахрайства.
 
 
 # Klay
 ### Tsk. I don't need that!
-D01_START3-21=
+D01_START3-21=Ць. Мені це не потрібно!
 
 
 # Director
 ### Terry.
-D01_START3-22=
+D01_START3-22=Террі.
 
 
 # Foxkid
 ### Sorry...
-D01_START3-23=
+D01_START3-23=Перепрошую...
 
 
 # Director
 ### This single item must be a precious gift to yourself.
-D01_START3-24=
+D01_START3-24=Ця єдина річ має бути дорогоцінним подарунком собі.
 
 
 # Director
 ### The best gift you could ever want, with a value within the limits of what you've earned.
-D01_START3-25=
+D01_START3-25=Найкращий подарунок, який забажаєте, - у межах заробленого.
 
 
 # Director
 ### This tradition allows you a preliminary experience to find your usefulness in society.
-D01_START3-26=
+D01_START3-26=Ця традиція дає вам перший досвід віднайти свою користь у суспільстві.
 
 
 # Director
 ### Your motivation to earn something good should shine through your work.
-D01_START3-27=
+D01_START3-27=Ваше прагнення заробити щось добре має проступати крізь вашу працю.
 
 
 # Bunnykid
 ### What if I don't need anything?
-D01_START3-28=
+D01_START3-28=А якщо мені нічого не треба?
 
 
 # Director
 ### This is good. Sparing earth's resources will always be rewarded...
-D01_START3-29=
+D01_START3-29=Це добре. Бережливість щодо земних ресурсів завжди винагороджується...
 
 
 # Bunnykid
 ### Easy peasy! Loophole found.
-D01_START3-30=
+D01_START3-30=Легкотня! Знайшов лазівку.
 
 
 # Director
 ### ...except during this special day.
-D01_START3-31=
+D01_START3-31=...крім цього особливого дня.
 
 
 # Bunnykid
 ### Darn.
-D01_START3-32=
+D01_START3-32=Тьху.
 
 
 # Director
 ### Everyone needs something. Listen to your inner self.
-D01_START3-33=
+D01_START3-33=Кожному щось потрібне. Слухайте свій внутрішній голос.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### In ancient times, citizens celebrated <col=BLUE>Natal Untail</col> in a very different fashion.
-D01_START3-34=
+D01_START3-34=У давнину громадяни святкували <col=BLUE>Безхвосте Різдво</col> геть інакше.
 
 
 # Director
 ### They purchased presents for family and friends.
-D01_START3-35=
+D01_START3-35=Вони купували подарунки родині й друзям.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Meety-Me": "Голограф"
 ### From a flower pot to a new Meety-Me system...anything physical could serve as a present.
-D01_START3-36=
+D01_START3-36=Від вазона до нової системи Голограф...будь-що матеріальне могло бути подарунком.
 
 
 # Director
 ### They also spent countless amounts of valuable energy on lighting for decorations. The direct benefits on humans were vastly underwhelming when put into relation with their immense waste of energy.
-D01_START3-37=
+D01_START3-37=Вони також витрачали безліч дорогоцінної енергії на освітлення прикрас. Пряма користь для людей була мізерною порівняно з колосальними витратами енергії.
 
 
 # Director
 ### While good for the economy, it contributed to further degradation of the planet. And we suffer the effects to this very day.
-D01_START3-38=
+D01_START3-38=Хоч це й було добре для економіки, воно сприяло подальшій деградації планети. І ми досі потерпаємо від наслідків.
 
 
 # Director
 ### Our land cannot afford us being irresponsible anymore.
-D01_START3-39=
+D01_START3-39=Наша земля не витримає нашої безвідповідальності.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Drumers": "мешканці Верхів"
 # NB: Lexicon word in Ukrainian for "Drumer": "мешканець Верхів"
 ### (Yeah, right...as if the Drumers aren't still wasting resources buying stupid things...)
-D01_START3-40=
+D01_START3-40=(Атож...наче мешканці Верхів досі не марнують ресурси на дурниці...)
 
 
 # Director
 ### Finally, the big family and friend reunions they organized often resulted in arguments.
-D01_START3-41=
+D01_START3-41=Нарешті, великі зібрання родини й друзів, які вони влаштовували, часто оберталися сварками.
 
 
 # Director
 ### What started as a moment of joy ended all too often in depression and break-ups.
-D01_START3-42=
+D01_START3-42=Те, що починалося як радість, надто часто закінчувалося пригніченням і розривами.
 
 
 # Director
 ### A few centuries ago, the tradition was in danger of being abandoned altogether.
-D01_START3-43=
+D01_START3-43=Кілька століть тому традиції загрожувало повне забуття.
 
 
 # Director
 ### The government in-place decided to make substantial changes to accomodate the current situation of the country, and rectified every aspect.
-D01_START3-44=
+D01_START3-44=Тодішня влада вирішила внести істотні зміни відповідно до ситуації в країні й виправила кожен аспект.
 
 
 # Director
 ### Now, it was focused on the individual self and real needs. More suitable, both for you and your environment.
-D01_START3-45=
+D01_START3-45=Відтоді вона зосереджена на самій людині та її справжніх потребах. Доречніше і для вас, і для довкілля.
 
 
 # Director
 ### Is that clear to all of you?
-D01_START3-46=
+D01_START3-46=Усім зрозуміло?
 
 
 #----------------------------------------------------
 # Graff
 ### Erm...
-D01_START3_NEW_YES-1=
+D01_START3_NEW_YES-1=Ем...
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Yes, Graff?
-D01_START3_NEW_YES-2=
+D01_START3_NEW_YES-2=Так, Граффе?
 
 
 #----------------------------------------------------
 # Graff
 ### I...erm...
-D01_START3_NEW2_STUTTER-1=
+D01_START3_NEW2_STUTTER-1=Я...ем...
 
 
 # Graff
 ### Ha...
-D01_START3_NEW2_STUTTER-2=
+D01_START3_NEW2_STUTTER-2=Ха...
 
 
 # Director
 ### Please be clearer.
-D01_START3_NEW2_STUTTER-3=
+D01_START3_NEW2_STUTTER-3=Будь ласка, чіткіше.
 
 
 # Graff
 ### But...I...
-D01_START3_NEW2_STUTTER-4=
+D01_START3_NEW2_STUTTER-4=Але...я...
 
 
 # Graff
 ### Well...
-D01_START3_NEW2_STUTTER-5=
+D01_START3_NEW2_STUTTER-5=Ну...
 
 
 # Director
 ### Minus 10 points for wasting the entire class's time.
-D01_START3_NEW2_STUTTER-6=
+D01_START3_NEW2_STUTTER-6=Мінус 10 очок за змарнований час усього класу.
 
 
 # Graff
 ### Sigh...
-D01_START3_NEW2_STUTTER-7=
+D01_START3_NEW2_STUTTER-7=Ох...
 
 
 # Klay
 ### Wow! You're even worse than usual.
-D01_START3_NEW2_STUTTER-8=
+D01_START3_NEW2_STUTTER-8=Ого! Ти гірший, ніж завжди.
 
 
 #----------------------------------------------------
 # Graff
 # NB: Lexicon word in Ukrainian for "Klay": "Клей"
 ### Klay is going to cheat!
-D01_START3_NEW2_BLAMEKLAY-1=
+D01_START3_NEW2_BLAMEKLAY-1=Клей шахраюватиме!
 
 
 # Klay
 ### The heck?!
-D01_START3_NEW2_BLAMEKLAY-2=
+D01_START3_NEW2_BLAMEKLAY-2=Якого біса?!
 
 
 # Director
 ### Do you have any proof, or is this just a baseless assumption?
-D01_START3_NEW2_BLAMEKLAY-3=
+D01_START3_NEW2_BLAMEKLAY-3=У тебе є докази, чи це лише безпідставне припущення?
 
 
 # Graff
 ### He's your son! He always does!
-D01_START3_NEW2_BLAMEKLAY-4=
+D01_START3_NEW2_BLAMEKLAY-4=Він твій син! Він завжди так робить!
 
 
 # Director
 ### ...
-D01_START3_NEW2_BLAMEKLAY-5=
+D01_START3_NEW2_BLAMEKLAY-5=...
 
 
 # Graff
 ### But it's true! Come on, everyone, you know I'm right!
-D01_START3_NEW2_BLAMEKLAY-6=
+D01_START3_NEW2_BLAMEKLAY-6=Але це правда! Ну ж бо, люди, ви ж знаєте, що я маю рацію!
 
 
 # Ott
 ### ...
-D01_START3_NEW2_BLAMEKLAY-7=
+D01_START3_NEW2_BLAMEKLAY-7=...
 
 
 ### The whole class: ...
-D01_START3_NEW2_BLAMEKLAY-8=
+D01_START3_NEW2_BLAMEKLAY-8=Увесь клас: ...
 
 # Director
 ### Minus 20 points for making false accusations.
-D01_START3_NEW2_BLAMEKLAY-9=
+D01_START3_NEW2_BLAMEKLAY-9=Мінус 20 очок за безпідставні звинувачення.
 
 
 # Graff
 ### ...
-D01_START3_NEW2_BLAMEKLAY-10=
+D01_START3_NEW2_BLAMEKLAY-10=...
 
 
 #----------------------------------------------------
 # Graff
 ### I appreciated the explanation. It was very clear, concise, and I cherished every word.
-D01_START3_NEW2_COMPLIMENT-1=
+D01_START3_NEW2_COMPLIMENT-1=Я високо оцінив пояснення. Воно було дуже чітке, стисле, і я плекав кожне слово.
 
 
 # Graff
 ### Thank you, professor!
-D01_START3_NEW2_COMPLIMENT-2=
+D01_START3_NEW2_COMPLIMENT-2=Дякую, професорко!
 
 
 # Director
 ### How nice!
-D01_START3_NEW2_COMPLIMENT-3=
+D01_START3_NEW2_COMPLIMENT-3=Як мило!
 
 
 # Director
 ### However, your obvious attempt to manipulate the review process has been duly noted.
-D01_START3_NEW2_COMPLIMENT-4=
+D01_START3_NEW2_COMPLIMENT-4=Однак твою очевидну спробу маніпулювати оцінюванням належно зафіксовано.
 
 
 # Director
 ### Minus 5 points.
-D01_START3_NEW2_COMPLIMENT-5=
+D01_START3_NEW2_COMPLIMENT-5=Мінус 5 очок.
 
 
 # Graff
 ### But... but!...
-D01_START3_NEW2_COMPLIMENT-6=
+D01_START3_NEW2_COMPLIMENT-6=Але...але...!
 
 
 # Klay
 ### ...
-D01_START3_NEW2_COMPLIMENT-7=
+D01_START3_NEW2_COMPLIMENT-7=...
 
 
 # Graff
 ### Stop it right now.
-D01_START3_NEW2_COMPLIMENT-8=
+D01_START3_NEW2_COMPLIMENT-8=Припини негайно.
 
 
 # Klay
 ### Who, me? I didn't say anything!
-D01_START3_NEW2_COMPLIMENT-9=
+D01_START3_NEW2_COMPLIMENT-9=Хто, я? Я нічого не казав!
 
 
 #----------------------------------------------------
@@ -815,1913 +815,1913 @@ D01_START3_NEW2_COMPLIMENT-9=
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### So! You have until tomorrow evening to earn Unis through labor.
-D01_START3_NEW_AFTER-1=
+D01_START3_NEW_AFTER-1=Отже! До завтрашнього вечора ви маєте заробити Юні працею.
 
 
 # Director
 ### No friends or family involved. Find your own job today.
-D01_START3_NEW_AFTER-2=
+D01_START3_NEW_AFTER-2=Без друзів і родини. Знайдіть собі роботу сьогодні.
 
 
 # Director
 ### Then, buy yourself the best gift you can think of.
-D01_START3_NEW_AFTER-3=
+D01_START3_NEW_AFTER-3=А потім купіть собі найкращий подарунок, який зможете придумати.
 
 
 # Director
 ### Please read and respect the rules. A copy has been sent to your phones.
-D01_START3_NEW_AFTER-4=
+D01_START3_NEW_AFTER-4=Прочитайте й дотримуйтеся правил. Копію надіслано вам на телефони.
 
 
 # Director
 ### Disqualification could result in your eviction. It is not worth trying to cheat the system.
-D01_START3_NEW_AFTER-5=
+D01_START3_NEW_AFTER-5=Дискваліфікація може коштувати вам даху над головою. Обманювати систему не варто.
 
 
 # Director
 ### Again, keep in mind: accuracy, efficiency and individuality. It must be something personal and useful to you.
-D01_START3_NEW_AFTER-6=
+D01_START3_NEW_AFTER-6=Ще раз наголошу: точність, ефективність та індивідуальність. Річ має бути особистою й корисною для вас.
 
 
 #----------------------------------------------------
 # Director
 ### Any questions?
-D01_START_END-1=
+D01_START_END-1=Якісь запитання?
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Drums": "Верхи"
 ### Can we access the Drums to find a job or purchase the gift?
-D01_START_END-2=
+D01_START_END-2=Можна піти на Верхи по роботу чи по подарунок?
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### Sorry. Only the Slums.
-D01_START_END-3=
+D01_START_END-3=Перепрошую. Лише Нетрі.
 
 
 # Ott
 ### Of course...
-D01_START_END-4=
+D01_START_END-4=Авжеж...
 
 
 # Director
 ### Anyone else?
-D01_START_END-5=
+D01_START_END-5=Ще хтось?
 
 
 # Director
 ### Good. We'll meet again here in the evening.
-D01_START_END-6=
+D01_START_END-6=Добре. Зустрінемося тут увечері.
 
 
 # Director
 ### Students, please leave the facility now.
-D01_START_END-7=
+D01_START_END-7=Учні, прошу залишити заклад.
 
 
 #----------------------------------------------------
 # Graff
 ### Great. With everything that's been happening lately, I don't have a clue where to even look for a job.
-D01_START_END2-1=
+D01_START_END2-1=Чудово. З усім, що останнім часом коїться, я навіть не уявляю, де шукати роботу.
 
 
 # Ott
 ### Same for me, really...We have a bad leak from the rain storm yesterday.
-D01_START_END2-2=
+D01_START_END2-2=У мене так само...У нас сильно протікає після вчорашньої зливи.
 
 
 # Ott
 ### I was supposed to help Mom and Dad fix it, but...
-D01_START_END2-3=
+D01_START_END2-3=Я мав допомогти мамі й татові з цим, але...
 
 
 # Graff
 ### ...studies are the priority.
-D01_START_END2-4=
+D01_START_END2-4=...навчання понад усе.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### I could tell Brok to come help.
-D01_START_END2-5=
+D01_START_END2-5=Я міг би попросити Брока допомогти.
 
 
 # Ott
 ### Naaah, you know my dad. He's too proud to have help.
-D01_START_END2-6=
+D01_START_END2-6=Та ні, ти ж знаєш мого тата. Він занадто гордий, щоб узяти поміч.
 
 
 # Klay
 ### Bye, suckers.
-D01_START_END2-7=
+D01_START_END2-7=Бувайте, лохи.
 
 
 # Bunnykid
 # NB: Lexicon word in Ukrainian for "Klay": "Клей"
 ### Where are you going, Klay?
-D01_START_END2-8=
+D01_START_END2-8=Куди це ти, Клею?
 
 
 # Bunnykid
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### Just so I know what corner of the Slums to avoid.
-D01_START_END2-9=
+D01_START_END2-9=Просто щоб знати, якого кварталу Нетрів уникати.
 
 
 # Klay
 ### Then it'll be my pleasure to not tell you.
-D01_START_END2-10=
+D01_START_END2-10=Тоді мені буде приємно не сказати.
 
 
 # Bunnykid
 ### Urgh.
-D01_START_END2-11=
+D01_START_END2-11=Тьху.
 
 
 # Graff
 ### Typical.
-D01_START_END2-12=
+D01_START_END2-12=Як завжди.
 
 
 # Graff
 ### Hey, how about going together?
-D01_START_END2-13=
+D01_START_END2-13=Гей, може, підемо разом?
 
 
 # Ott
 ### Sorry, the rules are clear. We need to do this on our own.
-D01_START_END2-14=
+D01_START_END2-14=Вибач, правила чіткі. Це треба робити самому.
 
 
 # Ott
 ### Besides, I'm still worried about our apartment, so I was gonna stop there first anyway.
-D01_START_END2-15=
+D01_START_END2-15=До того ж я досі хвилююся за квартиру, тож усе одно хотів спершу заглянути туди.
 
 
 # Graff
 ### Alright.
-D01_START_END2-16=
+D01_START_END2-16=Гаразд.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Later, Ott!
-D01_START_END2-17=
+D01_START_END2-17=До зустрічі, Отте!
 
 
 #----------------------------------------------------
 # Graff
 ### ...
-D01_APARTMENT1-1=
+D01_APARTMENT1-1=...
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### Zero Uni...
-D01_APARTMENT1-2=
+D01_APARTMENT1-2=Нуль Юні...
 
 
 #----------------------------------------------------
 # Graff
 ### Huh. Guess I zoned out...I'm already back at my apartment.
-D01_APARTMENT2-1=
+D01_APARTMENT2-1=Хм. Мабуть, я задумався...уже біля своєї квартири.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Ads": "Реклами"
 ### Let's see those ads.
-D01_APARTMENT2-2=
+D01_APARTMENT2-2=Гляньмо на Реклами.
 
 
 # Graff
 ### "Looking for a trash collector and residue cleaner at the old structure..."
-D01_APARTMENT2-3=
+D01_APARTMENT2-3="Потрібен прибиральник сміття й залишків біля старої споруди..."
 
 
 # Graff
 ### Urgh, no.
-D01_APARTMENT2-4=
+D01_APARTMENT2-4=Фу, ні.
 
 
 # Graff
 ### "Hairdresser assistant."
-D01_APARTMENT2-5=
+D01_APARTMENT2-5="Асистент перукарки."
 
 
 # Graff
 ### That one's too far...and this one...
-D01_APARTMENT2-6=
+D01_APARTMENT2-6=Ця занадто далеко...а ця...
 
 
 ### (Door opens)
-D01_APARTMENT2-7=
+D01_APARTMENT2-7=(Двері відчиняються)
 
 # Brok
 ### Ooof!
-D01_APARTMENT2-8=
+D01_APARTMENT2-8=Ух!
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### Brok!!! Watch out! You almost ran me over!
-D01_APARTMENT2-9=
+D01_APARTMENT2-9=Броку!!! Обережно! Ти мало мене не збив!
 
 
 # Brok
 ### Sorry! Thought you were at school.
-D01_APARTMENT2-10=
+D01_APARTMENT2-10=Вибач! Думав, ти в школі.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 ### Not school. Consciousness Center.
-D01_APARTMENT2-11=
+D01_APARTMENT2-11=Не в школі. У Центрі Свідомості.
 
 
 # Brok
 ### Yeah, yeah. What'chya doin' here?
-D01_APARTMENT2-12=
+D01_APARTMENT2-12=Ага, ага. Що ти тут робиш?
 
 
 # Graff
 ### What day is it?
-D01_APARTMENT2-13=
+D01_APARTMENT2-13=Який сьогодні день?
 
 
 # Brok
 ### Huh?...
-D01_APARTMENT2-14=
+D01_APARTMENT2-14=Га...?
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Drumers": "мешканці Верхів"
 # NB: Lexicon word in Ukrainian for "Drumer": "мешканець Верхів"
 ### Oh! Yeah... That thing for narcissistic Drumers.
-D01_APARTMENT2-15=
+D01_APARTMENT2-15=А! Ага...Та штука для самозакоханих мешканців Верхів.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### <col=BLUE>Natal Untail</col> isn't narcissistic, and it's for everyone.
-D01_APARTMENT2-16=
+D01_APARTMENT2-16=<col=BLUE>Безхвосте Різдво</col> - не самозакоханість, воно для всіх.
 
 
 # Graff
 ### The goal is to elevate ourselves in society and respect the land we've been...
-D01_APARTMENT2-17=
+D01_APARTMENT2-17=Мета - піднестися в суспільстві й шанувати землю, яку ми...
 
 
 # Brok
 ### You're smart, son. Don't buy into that crap.
-D01_APARTMENT2-18=
+D01_APARTMENT2-18=Ти розумний, синку. Не ведися на цю дурню.
 
 
 # Graff
 ### ...
-D01_APARTMENT2-19=
+D01_APARTMENT2-19=...
 
 
 # Brok
 ### Aaaanyway, gotta fly. That door won't fix itself, and I'm already late so my client's gonna kill me...
-D01_APARTMENT2-20=
+D01_APARTMENT2-20=Ну, мені час бігти. Двері самі не полагодяться, а я вже спізнююся, тож клієнт мене вб'є...
 
 
 # Brok
 ### Wanna come?
-D01_APARTMENT2-21=
+D01_APARTMENT2-21=Хочеш зі мною?
 
 
 # Graff
 ### We're supposed to find our job by ourselves...
-D01_APARTMENT2-22=
+D01_APARTMENT2-22=Ми маємо знайти роботу самі...
 
 
 # Brok
 ### You can always keep me company on the road.
-D01_APARTMENT2-23=
+D01_APARTMENT2-23=Ти завжди можеш скласти мені компанію в дорозі.
 
 
 # Brok
 ### Nothing like going out in the streets to land a gig. Keep both of your feline eyes wide open!
-D01_APARTMENT2-24=
+D01_APARTMENT2-24=Нема кращого способу знайти роботу, ніж вийти на вулицю. Тримай котячі очі широко розплющеними!
 
 
 # Graff
 ### Alright.
-D01_APARTMENT2-25=
+D01_APARTMENT2-25=Гаразд.
 
 
 #----------------------------------------------------
 # Graff
 ### (Sigh)
-D01_OUTSIDE1-1=
+D01_OUTSIDE1-1=(Зітхання)
 
 
 # Brok
 ### What's wrong?
-D01_OUTSIDE1-2=
+D01_OUTSIDE1-2=Що таке?
 
 
 # Graff
 ### Dunno...I have the shivers.
-D01_OUTSIDE1-3=
+D01_OUTSIDE1-3=Не знаю...мене морозить.
 
 
 # Brok
 ### It's getting colder this season. Well, sort of.
-D01_OUTSIDE1-4=
+D01_OUTSIDE1-4=Цього сезону холоднішає. Ну, нібито.
 
 
 # Brok
 ### Hey, maybe we'll get snow this year!
-D01_OUTSIDE1-5=
+D01_OUTSIDE1-5=Гей, може, цього року буде сніг!
 
 
 # Graff
 ### Snow?...
-D01_OUTSIDE1-6=
+D01_OUTSIDE1-6=Сніг...?
 
 
 # Brok
 ### You don't remember?
-D01_OUTSIDE1-7=
+D01_OUTSIDE1-7=Не пам'ятаєш?
 
 
 # Brok
 ### Once in a while, when the temperature gets low enough, water particles in the air change into ice.
-D01_OUTSIDE1-8=
+D01_OUTSIDE1-8=Іноді, коли температура достатньо низька, частинки води в повітрі перетворюються на лід.
 
 
 # Brok
 ### Then they fall from the sky, forming little crystals that pile up into white powder.
-D01_OUTSIDE1-9=
+D01_OUTSIDE1-9=Тоді вони падають із неба, утворюючи дрібні кристалики, що збираються в білий порошок.
 
 
 # Graff
 ### Sounds like sand rains.
-D01_OUTSIDE1-10=
+D01_OUTSIDE1-10=Схоже на піщані дощі.
 
 
 # Brok
 ### Yeah, but less threatening! And much prettier.
-D01_OUTSIDE1-11=
+D01_OUTSIDE1-11=Ага, але менш загрозливо! І значно гарніше.
 
 
 # Graff
 ### I...would love to see that.
-D01_OUTSIDE1-12=
+D01_OUTSIDE1-12=Я...хотів би це побачити.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Atlasia": "Атлазія"
 ### I wish you could. Atlasia hasn't seen snow in years.
-D01_OUTSIDE1-13=
+D01_OUTSIDE1-13=Хотів би, щоб ти побачив. В Атлазії снігу не було роками.
 
 
 # Brok
 ### Used to be more often. You must have...
-D01_OUTSIDE1-14=
+D01_OUTSIDE1-14=Колись бувало частіше. Ти, мабуть...
 
 
 ### (Roar in the distance)
-D01_OUTSIDE1-15=
+D01_OUTSIDE1-15=(Ревіння здалеку)
 
 #----------------------------------------------------
 # Graff
 ### What was that?!
-D01_OUTSIDE2-1=
+D01_OUTSIDE2-1=Що це було?!
 
 
 # Brok
 ### Errrr...Nothing good, I assume.
-D01_OUTSIDE2-2=
+D01_OUTSIDE2-2=Е-е-е...нічого доброго, гадаю.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### But hey, that's life in the Slums!
-D01_OUTSIDE2-3=
+D01_OUTSIDE2-3=Але гей, таке життя в Нетрях!
 
 
 # Brok
 ### Let's just press on and...
-D01_OUTSIDE2-4=
+D01_OUTSIDE2-4=Ходімо далі й...
 
 
 ### (Phone ringing)
-D01_OUTSIDE2-5=
+D01_OUTSIDE2-5=(Телефон дзвонить)
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### That's Shay...
-D01_OUTSIDE2-6=
+D01_OUTSIDE2-6=Це Шей...
 
 
 # Graff
 ### Who?
-D01_OUTSIDE2-7=
+D01_OUTSIDE2-7=Хто?
 
 
 # Brok
 ### "Hey, what's up?"
-D01_OUTSIDE2-8=
+D01_OUTSIDE2-8="Гей, як справи?"
 
 
 ### (Shouts in the phone)
-D01_OUTSIDE2-9=
+D01_OUTSIDE2-9=(Кричить у слухавку)
 
 # Brok
 ### "O...kay?..."
-D01_OUTSIDE2-10=
+D01_OUTSIDE2-10="О...гаразд...?"
 
 
 ### (Hangs up)
-D01_OUTSIDE2-11=
+D01_OUTSIDE2-11=(Кладе слухавку)
 
 # Brok
 ### Seems urgent. Gotta go.
-D01_OUTSIDE2-12=
+D01_OUTSIDE2-12=Схоже, терміново. Мушу бігти.
 
 
 # Graff
 ### But...hey! I was supposed to...
-D01_OUTSIDE2-13=
+D01_OUTSIDE2-13=Але...гей! Я ж мав...
 
 
 # Brok
 ### Remember! Keep both eyes open!
-D01_OUTSIDE2-14=
+D01_OUTSIDE2-14=Пам'ятай! Тримай очі розплющеними!
 
 
 #----------------------------------------------------
 # Graff
 ### There he goes.
-D01_OUTSIDE3-1=
+D01_OUTSIDE3-1=Ото вже побіг.
 
 
 # Graff
 ### He runs pretty fast, all things considered...
-D01_OUTSIDE3-2=
+D01_OUTSIDE3-2=Він бігає досить швидко, з огляду на все...
 
 
 # Graff
 ### ...
-D01_OUTSIDE3-3=
+D01_OUTSIDE3-3=...
 
 
 # Graff
 ### No point staying here.
-D01_OUTSIDE3-4=
+D01_OUTSIDE3-4=Стояти тут немає сенсу.
 
 
 #----------------------------------------------------
 ### Instinctively, my feet carried me to a very familiar place.
-D01_OUTSIDE3_NEW_OTTPLACE-1=
+D01_OUTSIDE3_NEW_OTTPLACE-1=Інстинктивно ноги понесли мене в дуже знайоме місце.
 
 #----------------------------------------------------
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### A half-collapsed building, once a student residence, now home to several families...including Ott's.
-D01_OUTSIDE3_NEW_OTTPLACE2-1=
+D01_OUTSIDE3_NEW_OTTPLACE2-1=Напіврозвалена будівля - колись студентський гуртожиток, тепер прихисток для кількох родин...зокрема Оттової.
 
 ### As soon as I arrived, I saw his mom, Nela, wearing boots and a raincoat.
-D01_OUTSIDE3_NEW_OTTPLACE2-2=
+D01_OUTSIDE3_NEW_OTTPLACE2-2=Я щойно прийшов і одразу побачив його маму Нелу в чоботях і дощовику.
 
 # Nela
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Hey there! Graff, right?
-D01_OUTSIDE3_NEW_OTTPLACE2-3=
+D01_OUTSIDE3_NEW_OTTPLACE2-3=Привіт! Графф, еге ж?
 
 
 # Graff
 ### Hello! Erm...
-D01_OUTSIDE3_NEW_OTTPLACE2-4=
+D01_OUTSIDE3_NEW_OTTPLACE2-4=Вітаю! Ем...
 
 
 # Nela
 ### Aren't you supposed to be looking for a small job?
-D01_OUTSIDE3_NEW_OTTPLACE2-5=
+D01_OUTSIDE3_NEW_OTTPLACE2-5=Хіба ти не маєш шукати якусь дрібну роботу?
 
 
 # Graff
 ### I am. I didn't really plan anything, so...
-D01_OUTSIDE3_NEW_OTTPLACE2-6=
+D01_OUTSIDE3_NEW_OTTPLACE2-6=Маю. Я нічого не планував, тож...
 
 
 # Nela
 ### I see. Let me think...
-D01_OUTSIDE3_NEW_OTTPLACE2-7=
+D01_OUTSIDE3_NEW_OTTPLACE2-7=Зрозуміло. Дай подумати...
 
 
 ### Then a chubby warthog suddenly appeared, clothes soaked and carrying tools.
-D01_OUTSIDE3_NEW_OTTPLACE2-8=
+D01_OUTSIDE3_NEW_OTTPLACE2-8=Тоді раптом з'явився гладкий бородавочник - одяг мокрий, у руках інструменти.
 
 # Clint
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ah, Ott's friend!
-D01_OUTSIDE3_NEW_OTTPLACE2-9=
+D01_OUTSIDE3_NEW_OTTPLACE2-9=А, Оттів друг!
 
 
 # Clint
 ### How about helping us with the roof repair?
-D01_OUTSIDE3_NEW_OTTPLACE2-10=
+D01_OUTSIDE3_NEW_OTTPLACE2-10=Може, допоможеш нам із ремонтом даху?
 
 
 # Graff
 ### Normally I would, but... I'm sorry...
-D01_OUTSIDE3_NEW_OTTPLACE2-11=
+D01_OUTSIDE3_NEW_OTTPLACE2-11=Зазвичай я б допоміг, але...перепрошую...
 
 
 # Graff
 ### The rules say "No friends or family involved." I don't think this would work...
-D01_OUTSIDE3_NEW_OTTPLACE2-12=
+D01_OUTSIDE3_NEW_OTTPLACE2-12=Правила кажуть: "Без друзів і родини". Не думаю, що це спрацює...
 
 
 # Clint
 ### Oh. My bad, you're right.
-D01_OUTSIDE3_NEW_OTTPLACE2-13=
+D01_OUTSIDE3_NEW_OTTPLACE2-13=О. Моя провина, ти маєш рацію.
 
 
 # Clint
 ### Sorry, my mistake could have made you fail.
-D01_OUTSIDE3_NEW_OTTPLACE2-14=
+D01_OUTSIDE3_NEW_OTTPLACE2-14=Вибач, через мою помилку ти міг би провалитися.
 
 
 # Graff
 ### No problem at all!
-D01_OUTSIDE3_NEW_OTTPLACE2-15=
+D01_OUTSIDE3_NEW_OTTPLACE2-15=Та нічого страшного!
 
 
 # Nela
 ### I wish I could help, but right now I can't think of anyone who might need assistance.
-D01_OUTSIDE3_NEW_OTTPLACE2-16=
+D01_OUTSIDE3_NEW_OTTPLACE2-16=Я б радо допомогла, але зараз не пригадаю нікого, кому потрібна поміч.
 
 
 # Nela
 ### Maybe try the market district?
-D01_OUTSIDE3_NEW_OTTPLACE2-17=
+D01_OUTSIDE3_NEW_OTTPLACE2-17=Може, спробуй на ринку?
 
 
 # Graff
 ### I'm pretty sure most people already had that idea but... why not.
-D01_OUTSIDE3_NEW_OTTPLACE2-18=
+D01_OUTSIDE3_NEW_OTTPLACE2-18=Певен, більшість уже так і зробила, але...чому б і ні.
 
 
 # Nela
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Well, I wish you and Ott good luck!
-D01_OUTSIDE3_NEW_OTTPLACE2-19=
+D01_OUTSIDE3_NEW_OTTPLACE2-19=Ну, хай щастить вам з Оттом!
 
 
 # Clint
 ### Yeah! You've got this, boys!
-D01_OUTSIDE3_NEW_OTTPLACE2-20=
+D01_OUTSIDE3_NEW_OTTPLACE2-20=Так! Ви впораєтеся, хлопці!
 
 
 # Graff
 ### Sure!
-D01_OUTSIDE3_NEW_OTTPLACE2-21=
+D01_OUTSIDE3_NEW_OTTPLACE2-21=Звісно!
 
 
 #----------------------------------------------------
 ### I left and started walking again...
-D01_OUTSIDE3_NEW_AFTER-1=
+D01_OUTSIDE3_NEW_AFTER-1=Я пішов і знову рушив...
 
 ### ...Okay... I got this...
-D01_OUTSIDE3_NEW_AFTER-2=
+D01_OUTSIDE3_NEW_AFTER-2=...Гаразд...я впораюся...
 
 ### The market area? Where was it again...
-D01_OUTSIDE3_NEW_AFTER-3=
+D01_OUTSIDE3_NEW_AFTER-3=Ринок? Де він був...
 
 #----------------------------------------------------
 # Graff
 ### I wandered around the streets.
-D01_OUTSIDE4-1=
+D01_OUTSIDE4-1=Я тинявся вулицями.
 
 
 # Graff
 ### Near the edges of crumbling underground housings, I encountered toddlers playing in the sand with what I'll simply describe as trash.
-D01_OUTSIDE4-2=
+D01_OUTSIDE4-2=Поблизу занепалих підземних будинків я натрапив на малюків: вони гралися в піску з чимось, що я назву просто сміттям.
 
 
 # Graff
 ### Adults busy running around, others with a dazed smile as if they took drugs and weren't in their right minds.
-D01_OUTSIDE4-3=
+D01_OUTSIDE4-3=Дорослі гасали туди-сюди, інші всміхалися безтямно, наче набралися дурману й не при своєму розумі.
 
 
 # Graff
 ### In any case, nobody paid attention to me, and I seriously doubted they had anything to offer me.
-D01_OUTSIDE4-4=
+D01_OUTSIDE4-4=Однак ніхто не звертав на мене уваги, і я серйозно сумнівався, що вони мають мені що запропонувати.
 
 
 # Graff
 ### But eventually...
-D01_OUTSIDE4-5=
+D01_OUTSIDE4-5=Але зрештою...
 
 
 #----------------------------------------------------
 ### Yes.
-D01_OUTSIDE3_NEW_BACKAPARTMENT-1=
+D01_OUTSIDE3_NEW_BACKAPARTMENT-1=Так.
 
 ### There's no better place than the comfort of home, and right now... comfort is exactly what I need.
-D01_OUTSIDE3_NEW_BACKAPARTMENT-2=
+D01_OUTSIDE3_NEW_BACKAPARTMENT-2=Немає кращого місця, ніж затишок дому, а зараз... затишок мені просто необхідний.
 
 ### Surely I'll get an idea if I just walk back and do some serious thinking.
-D01_OUTSIDE3_NEW_BACKAPARTMENT-3=
+D01_OUTSIDE3_NEW_BACKAPARTMENT-3=Певно, ідея прийде, якщо я повернуся додому й серйозно подумаю.
 
 # Graff
 ### ...
-D01_OUTSIDE3_NEW_BACKAPARTMENT-4=
+D01_OUTSIDE3_NEW_BACKAPARTMENT-4=...
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Triweb": "Тривеб"
 ### Well... maybe I'll check the Triweb.
-D01_OUTSIDE3_NEW_BACKAPARTMENT-5=
+D01_OUTSIDE3_NEW_BACKAPARTMENT-5=Що ж... може, загляну в Тривеб.
 
 
 #----------------------------------------------------
 ### I leaped into my bed and booted my small computer.
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-1=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-1=Я стрибнув у ліжко й увімкнув свій маленький комп'ютер.
 
 # Graff
 ### (Sigh) This thing is sooo slow to start...
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-2=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-2=(Зітхання) Ця штука вмикається тааак довго...
 
 
 # Graff
 ### (Yawn) Better get this over with...
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-3=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-3=(Позіхання) Краще вже з цим покінчити...
 
 
 # Graff
 ### I'll begin by...
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-4=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-4=Почну з...
 
 
 # Graff
 ### By...
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-5=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-5=З...
 
 
 # Graff
 ### Catching up...sleep...
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-6=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-6=Наздоганяти... сон...
 
 
 # Graff
 ### Just a bit...
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-7=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-7=Ще трошки...
 
 
 # Graff
 ### Yes.
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-8=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-8=Так.
 
 
 # Graff
 ### Good plan.
-D01_OUTSIDE3_NEW_BACKAPARTMENT2-9=
+D01_OUTSIDE3_NEW_BACKAPARTMENT2-9=Гарний план.
 
 
 #----------------------------------------------------
 ### ...
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-1=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-1=...
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff!!!
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-2=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-2=Граффе!!!
 
 
 # Graff
 ### Huh?!
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-3=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-3=Га?!
 
 
 # Graff
 ### Don't startle me like that! I almost had a heart attack!
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-4=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-4=Не лякай мене так! У мене серце мало не зупинилося!
 
 
 # Ott
 ### Tell me you bought yourself a gift! Please!
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-5=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-5=Скажи, що ти купив собі подарунок! Будь ласка!
 
 
 # Graff
 ### I... what?!
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-6=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-6=Я... що?!
 
 
 # Ott
 ### The whole class was there... and you... weren't...
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-7=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-7=Увесь клас був там... а тебе... не було...
 
 
 ### Oh no.
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-8=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-8=О ні.
 
 # Graff
 ### What time is it?
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-9=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-9=Котра година?
 
 
 # Ott
 ### 7 PM...
-D01_OUTSIDE3_NEW_BACKAPARTMENT3-10=
+D01_OUTSIDE3_NEW_BACKAPARTMENT3-10=Сьома вечора...
 
 
 #----------------------------------------------------
 ### No no no no...
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-1=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-1=Ні-ні-ні-ні...
 
 ### I... overslept... just a tad... I couldn't...
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-2=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-2=Я... проспав... трошки... я не зміг...
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Director": "директорка"
 ### I must go see the Director! Now!
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-3=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-3=Мені треба до Директорки! Негайно!
 
 
 # Director
 ### No need. I am already here.
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-4=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-4=Не потрібно. Я вже тут.
 
 
 # Graff
 ### What?! How?!
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-5=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-5=Що?! Як?!
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff. My duty is to inform you.
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-6=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-6=Граффе. Мій обов'язок - тебе повідомити.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 ### By slacking off and not even trying in the slightest, you have officially violated rule 11 of the Consciousness Center.
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-7=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-7=Ухиляючись від роботи й навіть не спробувавши, ти офіційно порушив правило 11 Центру Свідомості.
 
 
 # Graff
 ### B... but!
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-8=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-8=А... але!
 
 
 # Director
 ### I am sorry. You are an immense disappointment.
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-9=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-9=Мені шкода. Ти величезне розчарування.
 
 
 # Director
 ### I now fear my master in cryo-state is going to force-reset his memory to erase this disaster.
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-10=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-10=Тепер я боюся, що мій господар у кріосні змушений буде примусово перезавантажити пам'ять, щоб стерти цю катастрофу.
 
 
 # Graff
 ### What are you even babbling about?!
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-11=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-11=Про що ви взагалі балакаєте?!
 
 
 # Director
 ### But do not worry.
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-12=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-12=Але не хвилюйся.
 
 
 # Director
 ### According to my stats, your best fit would be a job at the Tri-NecroVerse, for the remembrance of defuncts....
-D01_OUTSIDE3_NEW_BACKAPARTMENT4-13=
+D01_OUTSIDE3_NEW_BACKAPARTMENT4-13=За моїми даними, найкраще тобі підійде робота в Три-НекроВсесвіті, у вшануванні померлих...
 
 
 #----------------------------------------------------
 ### This is a nightmare!
-D01_OUTSIDE3_NEW_BACKAPARTMENT5-1=
+D01_OUTSIDE3_NEW_BACKAPARTMENT5-1=Це кошмар!
 
 ### My whole student career... no, my whole future is over...
-D01_OUTSIDE3_NEW_BACKAPARTMENT5-2=
+D01_OUTSIDE3_NEW_BACKAPARTMENT5-2=Уся моя кар'єра учня... ні, усе моє майбутнє, кінець...
 
 ### All because of one tiny mistake?!
-D01_OUTSIDE3_NEW_BACKAPARTMENT5-3=
+D01_OUTSIDE3_NEW_BACKAPARTMENT5-3=І все через одну дрібну помилку?!
 
 ### Someone must be watching and laughing at me right now... and I'm not paranoid! I just know it!
-D01_OUTSIDE3_NEW_BACKAPARTMENT5-4=
+D01_OUTSIDE3_NEW_BACKAPARTMENT5-4=Хтось зараз дивиться на мене й сміється... і я не параноїк! Я просто знаю!
 
 ### I'll wake up...
-D01_OUTSIDE3_NEW_BACKAPARTMENT5-5=
+D01_OUTSIDE3_NEW_BACKAPARTMENT5-5=Я прокинюся...
 
 ### Yes. There's no way I'll let this be a...!
-D01_OUTSIDE3_NEW_BACKAPARTMENT5-6=
+D01_OUTSIDE3_NEW_BACKAPARTMENT5-6=Так. Я нізащо не дозволю цьому стати...!
 
 #----------------------------------------------------
 ### ...
-D01_OUTSIDE3_NEW_DARKALLEY-1=
+D01_OUTSIDE3_NEW_DARKALLEY-1=...
 
 ### There's no one in sight and yet...
-D01_OUTSIDE3_NEW_DARKALLEY-2=
+D01_OUTSIDE3_NEW_DARKALLEY-2=Довкола ні душі, і все ж...
 
 ### I'm being watched. I'm certain of it.
-D01_OUTSIDE3_NEW_DARKALLEY-3=
+D01_OUTSIDE3_NEW_DARKALLEY-3=За мною стежать. Я впевнений.
 
 ### I tried to control myself. Walk straight ahead, young man. Don't raise your eyes.
-D01_OUTSIDE3_NEW_DARKALLEY-4=
+D01_OUTSIDE3_NEW_DARKALLEY-4=Я намагався тримати себе в руках. Іди прямо, юначе. Не підводь очей.
 
 ### ...
-D01_OUTSIDE3_NEW_DARKALLEY-5=
+D01_OUTSIDE3_NEW_DARKALLEY-5=...
 
 # Graff
 ### I made it.
-D01_OUTSIDE3_NEW_DARKALLEY-6=
+D01_OUTSIDE3_NEW_DARKALLEY-6=Я дістався.
 
 
 #----------------------------------------------------
 ### I finally raised my eyes...
-D01_OUTSIDE3_NEW_DARKALLEY2-1=
+D01_OUTSIDE3_NEW_DARKALLEY2-1=Нарешті я підвів очі...
 
 ### Only to meet, face to face, a rodent of some kind.
-D01_OUTSIDE3_NEW_DARKALLEY2-2=
+D01_OUTSIDE3_NEW_DARKALLEY2-2=І побачив просто перед собою якогось гризуна.
 
 # Hacker
 ### !...
-D01_OUTSIDE3_NEW_DARKALLEY2-3=
+D01_OUTSIDE3_NEW_DARKALLEY2-3=...!
 
 
 # Hacker
 ### Move out! They're after me!
-D01_OUTSIDE3_NEW_DARKALLEY2-4=
+D01_OUTSIDE3_NEW_DARKALLEY2-4=Відійди! Вони за мною!
 
 
 # Graff
 ### Who?
-D01_OUTSIDE3_NEW_DARKALLEY2-5=
+D01_OUTSIDE3_NEW_DARKALLEY2-5=Хто?
 
 
 # Hacker
 ### Dang it!
-D01_OUTSIDE3_NEW_DARKALLEY2-6=
+D01_OUTSIDE3_NEW_DARKALLEY2-6=Трясця!
 
 
 #----------------------------------------------------
 ### The strange mouse disappeared from my sight before my brain could process it.
-D01_OUTSIDE3_NEW_DARKALLEY3-1=
+D01_OUTSIDE3_NEW_DARKALLEY3-1=Дивний миш зник з очей раніше, ніж я встиг щось збагнути.
 
 ### Wait... someone's... after him?...
-D01_OUTSIDE3_NEW_DARKALLEY3-2=
+D01_OUTSIDE3_NEW_DARKALLEY3-2=Стривай... хтось... за ним...?
 
 ### Footsteps.
-D01_OUTSIDE3_NEW_DARKALLEY3-3=
+D01_OUTSIDE3_NEW_DARKALLEY3-3=Кроки.
 
 ### I didn't think twice. I dashed toward another path leading out of this area, running as fast as my paws could carry me.
-D01_OUTSIDE3_NEW_DARKALLEY3-4=
+D01_OUTSIDE3_NEW_DARKALLEY3-4=Я не думав двічі. Кинувся до іншої стежки з цього району й біг так швидко, як несли лапи.
 
 #----------------------------------------------------
 # Graff
 ### Well, that was a bust... but at least I made it out alive.
-D01_OUTSIDE3_NEW_DARKALLEY4B-1=
+D01_OUTSIDE3_NEW_DARKALLEY4B-1=Що ж, вийшов пшик... але хоч живим вибрався.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### Sometimes that's the best you can hope for in the Slums...
-D01_OUTSIDE3_NEW_DARKALLEY4B-2=
+D01_OUTSIDE3_NEW_DARKALLEY4B-2=Іноді в Нетрях на більше не сподівайся...
 
 
 #----------------------------------------------------
 ### Without realizing it, I had arrived in Sector 56X.
-D01_OUTSIDE3_NEW_DARKALLEY4-1=
+D01_OUTSIDE3_NEW_DARKALLEY4-1=Не помітивши й сам, я опинився в секторі 56X.
 
 #----------------------------------------------------
 # Graff
 ### Great. Already in the poorest area. That decomposing stench of garbage doesn't lie.
-D01_SECTOR56X_1-1=
+D01_SECTOR56X_1-1=Чудово. Уже в найбіднішому районі. Цей гнилий сморід сміття не збреше.
 
 
 # Graff
 ### There goes all my chances of making any money...
-D01_SECTOR56X_1-2=
+D01_SECTOR56X_1-2=Отак мої шанси щось заробити й розтанули...
 
 
 # Flower
 ### Hello, young man.
-D01_SECTOR56X_1-3=
+D01_SECTOR56X_1-3=Вітаю, юначе.
 
 
 # Graff
 ### ...
-D01_SECTOR56X_1-4=
+D01_SECTOR56X_1-4=...
 
 
 # Graff
 ### Hello.
-D01_SECTOR56X_1-5=
+D01_SECTOR56X_1-5=Вітаю.
 
 
 # Graff
 ### Aren't you one of those believers?
-D01_SECTOR56X_1-6=
+D01_SECTOR56X_1-6=Хіба ви не з тих вірян?
 
 
 # Flower
 ### Oh, yes.
-D01_SECTOR56X_1-7=
+D01_SECTOR56X_1-7=О, так.
 
 
 # Flower
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### I am currently setting up my stall. <col=BOLD>Natal Tail</col> is a crucial day for all of us!
-D01_SECTOR56X_1-8=
+D01_SECTOR56X_1-8=Я саме розставляю прилавок. <col=BOLD>Хвостате Різдво</col>! Це важливий день для всіх нас!
 
 
 # Graff
 ### And for your business, I bet...
-D01_SECTOR56X_1-9=
+D01_SECTOR56X_1-9=І для вашого бізнесу, певно...
 
 
 # Flower
 ### Admittedly yes! Let's praise the almighty for this opportunity to help us celebrate his birth once more.
-D01_SECTOR56X_1-10=
+D01_SECTOR56X_1-10=Зізнаюся, так! Прославмо Всемогутнього за нагоду ще раз допомогти нам відсвяткувати його народження.
 
 
 # Graff
 ### His birth? Wait, did you say Natal <col=BLUE>Tail?</col>...
-D01_SECTOR56X_1-11=
+D01_SECTOR56X_1-11=Його народження? Стривайте, ви сказали Хвостате <col=BLUE>Різдво?</col>...
 
 
 # Flower
 ### Oh my, it appears you're lacking Untailism lessons.
-D01_SECTOR56X_1-12=
+D01_SECTOR56X_1-12=Ох, схоже, тобі бракує уроків безхвостя.
 
 
 # Graff
 ### I dozed off during those...
-D01_SECTOR56X_1-13=
+D01_SECTOR56X_1-13=Я на них дрімав...
 
 
 # Flower
 ### Well, it's never too late.
-D01_SECTOR56X_1-14=
+D01_SECTOR56X_1-14=Що ж, ніколи не пізно.
 
 
 # Flower
 ### What would you say about helping me clean and install my articles, while I'll read you some Un-Tales pages?
-D01_SECTOR56X_1-15=
+D01_SECTOR56X_1-15=Що скажеш, якщо допоможеш мені витерти й розставити крам, а я тим часом почитаю тобі кілька сторінок Безхвостих Історій?
 
 
 # Graff
 ### Would I earn something? I'm actually looking for a job.
-D01_SECTOR56X_1-16=
+D01_SECTOR56X_1-16=Я щось зароблю? Я насправді шукаю роботу.
 
 
 # Flower
 ### Talai Lugdei!
-D01_SECTOR56X_1-17=
+D01_SECTOR56X_1-17=Талай Лугдей!
 
 
 # Flower
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### All young lads are following the new <col=BLUE>Natal Untail</col> tradition.
-D01_SECTOR56X_1-18=
+D01_SECTOR56X_1-18=Усі юнаки тепер дотримуються нової традиції <col=BLUE>Безхвостого Різдва</col>.
 
 
 # Flower
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### How about this: I'll give you 10 Unis for each client that comes and buys something.
-D01_SECTOR56X_1-19=
+D01_SECTOR56X_1-19=Ось що: я дам тобі 10 Юні за кожного покупця, хто прийде й щось купить.
 
 
 # Graff
 ### That's...
-D01_SECTOR56X_1-20=
+D01_SECTOR56X_1-20=Це...
 
 
 # Graff
 ### (A risk that nobody comes and buys this junk. I mean, who would?)
-D01_SECTOR56X_1-21=
+D01_SECTOR56X_1-21=(Ризик, що ніхто не прийде й не купить це барахло. Ну хто б купив?)
 
 
 # Flower
 ### Think about it. The better you install and decorate, the cleaner the stall, and the more chances someone will buy.
-D01_SECTOR56X_1-22=
+D01_SECTOR56X_1-22=Подумай. Чим краще розставиш і прикрасиш, чим чистіший прилавок, тим більше шансів, що хтось купить.
 
 
 # Flower
 ### Your motivation will be indirectly rewarded!
-D01_SECTOR56X_1-23=
+D01_SECTOR56X_1-23=Твою мотивацію винагородять опосередковано!
 
 
 # Graff
 ### I...guess so.
-D01_SECTOR56X_1-24=
+D01_SECTOR56X_1-24=Мабуть... так.
 
 
 # Flower
 ### You'll do a fine job! Our protector always rewards the youth.
-D01_SECTOR56X_1-25=
+D01_SECTOR56X_1-25=Ти впораєшся! Наш захисник завжди винагороджує молодь.
 
 
 # Graff
 ### (I may regret this...)
-D01_SECTOR56X_1-26=
+D01_SECTOR56X_1-26=(Можливо, я про це пошкодую...)
 
 
 #----------------------------------------------------
 # Graff
 ### (...)
-D01_SECTOR56X_1_NEW_REFUSE-1=
+D01_SECTOR56X_1_NEW_REFUSE-1=(...)
 
 
 # Flower
 ### Wait!
-D01_SECTOR56X_1_NEW_REFUSE-2=
+D01_SECTOR56X_1_NEW_REFUSE-2=Стривай!
 
 
 # Flower
 ### Don't run away!
-D01_SECTOR56X_1_NEW_REFUSE-3=
+D01_SECTOR56X_1_NEW_REFUSE-3=Не тікай!
 
 
 # Flower
 ### ...
-D01_SECTOR56X_1_NEW_REFUSE-4=
+D01_SECTOR56X_1_NEW_REFUSE-4=...
 
 
 # Flower
 ### Oh, pfft. And here I thought I'd found a sucker to do free work.
-D01_SECTOR56X_1_NEW_REFUSE-5=
+D01_SECTOR56X_1_NEW_REFUSE-5=Ох, тьху. А я вже думала, що знайшла дурня на безплатну роботу.
 
 
 # Flower
 ### Let's pray the almighty sends us another lost soul to exploit.
-D01_SECTOR56X_1_NEW_REFUSE-6=
+D01_SECTOR56X_1_NEW_REFUSE-6=Помолімося, щоб Всемогутній послав нам ще одну заблудлу душу, яку можна використати.
 
 
 #----------------------------------------------------
 # Graff
 ### On my way to get this stinky stall out of my sight, I suddenly realized...
-D01_SECTOR56X_1_NEW_REFUSE2-1=
+D01_SECTOR56X_1_NEW_REFUSE2-1=Прямуючи геть, аби цей смердючий прилавок зник з очей, я раптом збагнув...
 
 
 ### Did I screw this up? Was this my only chance to make money today?
-D01_SECTOR56X_1_NEW_REFUSE2-2=
+D01_SECTOR56X_1_NEW_REFUSE2-2=Я все зіпсував? Це був мій єдиний шанс заробити сьогодні?
 
 ### Yes. Yes, it was.
-D01_SECTOR56X_1_NEW_REFUSE2-3=
+D01_SECTOR56X_1_NEW_REFUSE2-3=Так. Саме так.
 
 ### As it turns out, I'd spent the whole day chasing small jobs. All for nothing.
-D01_SECTOR56X_1_NEW_REFUSE2-4=
+D01_SECTOR56X_1_NEW_REFUSE2-4=Виявилося, я цілий день ганявся за дрібними підробітками. Усе марно.
 
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### It was as if I had blocked myself from the Natal Tail spirit, and some invisible force shut me off from any opportunity.
-D01_SECTOR56X_1_NEW_REFUSE2-5=
+D01_SECTOR56X_1_NEW_REFUSE2-5=Ніби я сам відрізав себе від духу Хвостатого Різдва, і якась невидима сила закрила від мене всі можливості.
 
 ### At the last minute, tail between my legs, I returned to the stall.
-D01_SECTOR56X_1_NEW_REFUSE2-6=
+D01_SECTOR56X_1_NEW_REFUSE2-6=Останньої миті, підібгавши хвоста, я повернувся до прилавка.
 
 # NB: Lexicon word in Ukrainian for "Merchant": "крамарка"
 ### Too late. The merchant was gone.
-D01_SECTOR56X_1_NEW_REFUSE2-7=
+D01_SECTOR56X_1_NEW_REFUSE2-7=Запізно. Крамарки вже не було.
 
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Brok and Ott tried to cheer me up, but I knew...
-D01_SECTOR56X_1_NEW_REFUSE2-8=
+D01_SECTOR56X_1_NEW_REFUSE2-8=Брок і Отт намагалися мене підбадьорити, але я знав...
 
 ### This was all my fault. My lack of trust.
-D01_SECTOR56X_1_NEW_REFUSE2-9=
+D01_SECTOR56X_1_NEW_REFUSE2-9=Це була моя провина. Моя недовіра.
 
 ### No miracle for me. After this, my morale declined, my grades gradually slipped, and I never graduated.
-D01_SECTOR56X_1_NEW_REFUSE2-10=
+D01_SECTOR56X_1_NEW_REFUSE2-10=Жодного дива для мене. Після цього я занепав духом, оцінки потроху посипалися, і я так і не закінчив навчання.
 
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### Now I'm stuck with Brok, doing small jobs in the Slums... for the rest of my life!
-D01_SECTOR56X_1_NEW_REFUSE2-11=
+D01_SECTOR56X_1_NEW_REFUSE2-11=Тепер я застряг із Броком на дрібних роботах у Нетрях... до кінця життя!
 
 ### Well, maybe that's not so bad?...
-D01_SECTOR56X_1_NEW_REFUSE2-12=
+D01_SECTOR56X_1_NEW_REFUSE2-12=Хоча, може, це не так уже й погано...?
 
 ### Although, for the sake of this story, it means...
-D01_SECTOR56X_1_NEW_REFUSE2-13=
+D01_SECTOR56X_1_NEW_REFUSE2-13=Хоча для цієї історії це означає...
 
 #----------------------------------------------------
 # Graff
 ### Alright then.
-D01_SECTOR56X_1_NEW_ACCEPT-1=
+D01_SECTOR56X_1_NEW_ACCEPT-1=Гаразд.
 
 
 #----------------------------------------------------
 # Graff
 ### I started helping with the stall. I had no idea what I was doing, but I tried my best.
-D01_SECTOR56X_2-1=
+D01_SECTOR56X_2-1=Я взявся допомагати з прилавком. Гадки не мав, що роблю, але старався як міг.
 
 
 # Graff
 ### Meanwhile, the lady started telling me more about her interpretation of the old tradition...which got me intrigued.
-D01_SECTOR56X_2-2=
+D01_SECTOR56X_2-2=Тим часом жінка почала розповідати мені більше про своє розуміння старої традиції... і це мене зацікавило.
 
 
 #----------------------------------------------------
 # Flower
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### <col=BOLD>Natal Tail</col> was all about love and sharing.
-D01_SECTOR56X_2B-1=
+D01_SECTOR56X_2B-1=<col=BOLD>Хвостате Різдво</col> було про любов і щедрість.
 
 
 # Flower
 ### Each year, children impatiently waited for this special day.
-D01_SECTOR56X_2B-2=
+D01_SECTOR56X_2B-2=Щороку діти нетерпляче чекали на цей особливий день.
 
 
 # Flower
 ### Parents would cut a pine tree and place it in the center of their home.
-D01_SECTOR56X_2B-3=
+D01_SECTOR56X_2B-3=Батьки зрубували сосну й ставили її в центрі оселі.
 
 
 # Graff
 ### Oh, is that why you're selling little trees?
-D01_SECTOR56X_2B-4=
+D01_SECTOR56X_2B-4=О, то ось чому ви продаєте оці маленькі деревця?
 
 
 # Flower
 ### Yes! Aren't they cute?
-D01_SECTOR56X_2B-5=
+D01_SECTOR56X_2B-5=Так! Правда ж, вони милі?
 
 
 # Graff
 ### A little.
-D01_SECTOR56X_2B-6=
+D01_SECTOR56X_2B-6=Трохи.
 
 
 # Flower
 ### They decorated them with little balls and garlands, but the beauty came from the tree itself.
-D01_SECTOR56X_2B-7=
+D01_SECTOR56X_2B-7=Їх прикрашали кульками й гірляндами, але краса йшла від самого дерева.
 
 
 # Graff
 ### Oh, and those...
-D01_SECTOR56X_2B-8=
+D01_SECTOR56X_2B-8=О, а оці...
 
 
 # Flower
 ### Snow globes.
-D01_SECTOR56X_2B-9=
+D01_SECTOR56X_2B-9=Снігові кулі.
 
 
 # Flower
 ### They capture how it was like, comfy and warm at home when it was freezing and snowing outside.
-D01_SECTOR56X_2B-10=
+D01_SECTOR56X_2B-10=Вони передають, як було затишно й тепло вдома, коли надворі морозило й ішов сніг.
 
 
 # Flower
 ### And when you shake them...
-D01_SECTOR56X_2B-11=
+D01_SECTOR56X_2B-11=А коли їх струснути...
 
 
 # Graff
 ### I see. So that's snow...
-D01_SECTOR56X_2B-12=
+D01_SECTOR56X_2B-12=Зрозуміло. То це сніг...
 
 
 # Flower
 ### Kids loved making snowmen when they were lucky enough to get snow!
-D01_SECTOR56X_2B-13=
+D01_SECTOR56X_2B-13=Діти любили ліпити сніговиків, коли їм щастило зі снігом!
 
 
 # Graff
 ### Lucky ones indeed.
-D01_SECTOR56X_2B-14=
+D01_SECTOR56X_2B-14=Справді щасливчики.
 
 
 # Flower
 ### Santail was a magical entity wearing red, looking like an old bear with a white beard.
-D01_SECTOR56X_2B-15=
+D01_SECTOR56X_2B-15=Сантахвіст був чарівною істотою в червоному, схожою на старого ведмедя з білою бородою.
 
 
 # Flower
 # NB: Lexicon word in Ukrainian for "The Untail": "Безхвостя (релігія) / Безхвостий (бог)"
 ### It is said that the Untail sends him to Earth once every year to bring joy to children around the world.
-D01_SECTOR56X_2B-16=
+D01_SECTOR56X_2B-16=Кажуть, Безхвостий щороку посилає його на Землю, щоб принести радість дітям усього світу.
 
 
 # Flower
 ### At midnight, he enters homes to drop his presents around the pine tree while everyone is asleep.
-D01_SECTOR56X_2B-17=
+D01_SECTOR56X_2B-17=Опівночі він заходить до осель і кладе подарунки під сосну, поки всі сплять.
 
 
 # Graff
 ### Wouldn't that be...privacy violation?...Was he actually a thief?
-D01_SECTOR56X_2B-18=
+D01_SECTOR56X_2B-18=Хіба це не... порушення приватності...? Він часом не злодій?
 
 
 # Flower
 ### Not at all. Nobody minded, as he was a benevolent spirit who would never harm anyone.
-D01_SECTOR56X_2B-19=
+D01_SECTOR56X_2B-19=Анітрохи. Ніхто не заперечував, бо він добрий дух і нікому не завдав би шкоди.
 
 
 # Flower
 ### And if kids hung little socks on their chimney, Santail put candies in them.
-D01_SECTOR56X_2B-20=
+D01_SECTOR56X_2B-20=А якщо діти вішали на димар шкарпетки, Сантахвіст клав у них цукерки.
 
 
 # Graff
 ### What a swell guy.
-D01_SECTOR56X_2B-21=
+D01_SECTOR56X_2B-21=Ну й славний дядько.
 
 
 # Flower
 ### The next morning, children would gather up and open their presents with all their family.
-D01_SECTOR56X_2B-22=
+D01_SECTOR56X_2B-22=Наступного ранку діти збиралися й розгортали подарунки всією родиною.
 
 
 # Flower
 ### Tell me. What magic is there about buying your own gift?
-D01_SECTOR56X_2B-23=
+D01_SECTOR56X_2B-23=Скажи. Яка ж тут магія: купити подарунок самому собі?
 
 
 # Graff
 ### Well...plain logic. No one but me could get the best present for myself.
-D01_SECTOR56X_2B-24=
+D01_SECTOR56X_2B-24=Ну... проста логіка. Ніхто, крім мене, не знайде мені найкращого подарунка.
 
 
 # Flower
 ### You'd be surprised.
-D01_SECTOR56X_2B-25=
+D01_SECTOR56X_2B-25=Ти б здивувався.
 
 
 # Flower
 ### Sometimes, your closest friends and family can know yourself better than you do.
-D01_SECTOR56X_2B-26=
+D01_SECTOR56X_2B-26=Іноді найближчі друзі й родина знають тебе краще, ніж ти сам.
 
 
 # Flower
 ### Children sent Santail a list of the gifts they wanted the most, of course, but he never needed it.
-D01_SECTOR56X_2B-27=
+D01_SECTOR56X_2B-27=Діти, звісно, надсилали Сантахвісту список найбажаніших подарунків, але він йому ніколи не був потрібен.
 
 
 # Flower
 ### Santail always knew what was best.
-D01_SECTOR56X_2B-28=
+D01_SECTOR56X_2B-28=Сантахвіст завжди знав, що краще.
 
 
 # Graff
 ### Huh...Sounds like a god.
-D01_SECTOR56X_2B-29=
+D01_SECTOR56X_2B-29=Ха... Скидається на бога.
 
 
 # Flower
 ### Of a sort.
-D01_SECTOR56X_2B-30=
+D01_SECTOR56X_2B-30=Свого роду.
 
 
 # Flower
 ### But that misses the point.
-D01_SECTOR56X_2B-31=
+D01_SECTOR56X_2B-31=Але це не головне.
 
 
 # Flower
 ### It wasn't all about the gifts. Sharing time with loved ones was the most important thing.
-D01_SECTOR56X_2B-32=
+D01_SECTOR56X_2B-32=Річ була не лише в подарунках. Найважливішим був час, проведений із близькими.
 
 
 # Flower
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### It is incorrect to say <col=BLUE>Natal Untail</col>, as our lord and savior, was actually born with a tail.
-D01_SECTOR56X_2B-33=
+D01_SECTOR56X_2B-33=Неправильно казати <col=BLUE>Безхвосте Різдво</col>, адже наш Господь і Спаситель насправді народився з хвостом.
 
 
 # Flower
 ### I understand the motivation behind the new tradition, but...
-D01_SECTOR56X_2B-34=
+D01_SECTOR56X_2B-34=Я розумію, чим керувалися творці нової традиції, але...
 
 
 # Flower
 ### It makes me sad. We've deviated so much from the original spirit.
-D01_SECTOR56X_2B-35=
+D01_SECTOR56X_2B-35=Мені від цього сумно. Ми так далеко відійшли від первісного духу.
 
 
 # Flower
 ### I am convinced all those changes are the reason why we haven't seen Santail for so long.
-D01_SECTOR56X_2B-36=
+D01_SECTOR56X_2B-36=Я переконана: саме через ці зміни ми так давно не бачили Сантахвіста.
 
 
 # Graff
 ### ...
-D01_SECTOR56X_2B-37=
+D01_SECTOR56X_2B-37=...
 
 
 # Flower
 ### You know, miracles do happen.
-D01_SECTOR56X_2B-38=
+D01_SECTOR56X_2B-38=Знаєш, дива таки трапляються.
 
 
 # Flower
 ### I was wishing for help this morning, and here you are!
-D01_SECTOR56X_2B-39=
+D01_SECTOR56X_2B-39=Уранці я просила про допомогу, і ось ти!
 
 
 # Graff
 ### That's not even a coincidence, much less a miracle. All of us students are looking for a job today.
-D01_SECTOR56X_2B-40=
+D01_SECTOR56X_2B-40=Це навіть не збіг, а тим паче не диво. Усі учні сьогодні шукають роботу.
 
 
 # Flower
 ### If you say so. Personally, I believe.
-D01_SECTOR56X_2B-41=
+D01_SECTOR56X_2B-41=Як скажеш. Я особисто вірю.
 
 
 # Flower
 ### If you wish for something hard enough, it can happen.
-D01_SECTOR56X_2B-42=
+D01_SECTOR56X_2B-42=Якщо дуже чогось бажати, воно може здійснитися.
 
 
 # Graff
 ### Right...If it's that easy, guess I'll try someday.
-D01_SECTOR56X_2B-43=
+D01_SECTOR56X_2B-43=Ага... Якщо це так просто, то, може, і я колись спробую.
 
 
 #----------------------------------------------------
 # Graff
 ### So...
-D01_SECTOR56X_3-1=
+D01_SECTOR56X_3-1=Отже...
 
 
 # Graff
 ### Little trees, snow globes, Santail statues, decorations...and I assume those little packages are...
-D01_SECTOR56X_3-2=
+D01_SECTOR56X_3-2=Деревця, снігові кулі, статуетки Сантахвіста, прикраси... а ці маленькі пакунки, гадаю, це...
 
 
 # Flower
 ### Presents!
-D01_SECTOR56X_3-3=
+D01_SECTOR56X_3-3=Подарунки!
 
 
 # Graff
 ### You're selling all the symbols from the old tradition!
-D01_SECTOR56X_3-4=
+D01_SECTOR56X_3-4=Ви продаєте всі символи старої традиції!
 
 
 # Flower
 ### I am!
-D01_SECTOR56X_3-5=
+D01_SECTOR56X_3-5=Так!
 
 
 # Graff
 ### That's pretty. I'll take some pictures. Wanna show to all my friends!
-D01_SECTOR56X_3-6=
+D01_SECTOR56X_3-6=Гарно. Я пофотографую. Хочу показати всім друзям!
 
 
 # Graff
 ### I mean...my friend.
-D01_SECTOR56X_3-7=
+D01_SECTOR56X_3-7=Тобто... другові.
 
 
 # Flower
 ### Feel free!
-D01_SECTOR56X_3-8=
+D01_SECTOR56X_3-8=Звісно, фотографуй!
 
 
 ### (Shutter sound)
-D01_SECTOR56X_3-9=
+D01_SECTOR56X_3-9=(Клацання затвора)
 
 #----------------------------------------------------
 # Graff
 ### The golden Santail statue is gorgeous.
-D01_SECTOR56X_4-1=
+D01_SECTOR56X_4-1=Золота статуетка Сантахвіста просто чудова.
 
 
 # Flower
 ### Isn't it? This is the highlight of my stand!
-D01_SECTOR56X_4-2=
+D01_SECTOR56X_4-2=Правда? Це окраса мого прилавка!
 
 
 # Flower
 ### It is invaluable, so I always keep it close to me. Please look after it.
-D01_SECTOR56X_4-3=
+D01_SECTOR56X_4-3=Вона безцінна, тому я завжди тримаю її біля себе. Прошу, пильнуй її.
 
 
 # Graff
 ### Sure.
-D01_SECTOR56X_4-4=
+D01_SECTOR56X_4-4=Гаразд.
 
 
 # Graff
 ### Hey, looks like we have our first client!
-D01_SECTOR56X_4-5=
+D01_SECTOR56X_4-5=Гей, здається, у нас перший покупець!
 
 
 # Flower
 ### Hello, sir. Would you like anything?
-D01_SECTOR56X_4-6=
+D01_SECTOR56X_4-6=Вітаю, добродію. Бажаєте чогось?
 
 
 # Redpanda
 ### Just looking. We don't often get religious stalls around here.
-D01_SECTOR56X_4-7=
+D01_SECTOR56X_4-7=Просто дивлюся. У нас тут нечасто бувають релігійні прилавки.
 
 
 # Redpanda
 ### Where's your church?
-D01_SECTOR56X_4-8=
+D01_SECTOR56X_4-8=А де ваша церква?
 
 
 # Flower
 ### Oh, it's not mine. I'm the pastoral assistant.
-D01_SECTOR56X_4-9=
+D01_SECTOR56X_4-9=О, вона не моя. Я помічниця пастиря.
 
 
 # Flower
 ### It's just a bit further down this street.
-D01_SECTOR56X_4-10=
+D01_SECTOR56X_4-10=Вона трохи далі по цій вулиці.
 
 
 # Redpanda
 ### I see.
-D01_SECTOR56X_4-11=
+D01_SECTOR56X_4-11=Зрозуміло.
 
 
 # Redpanda
 ### Well, good luck.
-D01_SECTOR56X_4-12=
+D01_SECTOR56X_4-12=Що ж, хай щастить.
 
 
 # Flower
 ### Danante!
-D01_SECTOR56X_4-13=
+D01_SECTOR56X_4-13=Дананте!
 
 
 # Graff
 ### ...
-D01_SECTOR56X_4-14=
+D01_SECTOR56X_4-14=...
 
 
 # Graff
 ### Too bad. They didn't buy anything.
-D01_SECTOR56X_4-15=
+D01_SECTOR56X_4-15=Шкода. Нічого не купили.
 
 
 # Flower
 ### Have faith. More people will notice. You did a wonderful job!
-D01_SECTOR56X_4-16=
+D01_SECTOR56X_4-16=Май віру. Люди помітять. Ти чудово впорався!
 
 
 # Graff
 ### Let's hope so...
-D01_SECTOR56X_4-17=
+D01_SECTOR56X_4-17=Сподіваймося...
 
 
 #----------------------------------------------------
 # Graff
 ### Three hours later...we did get a few buyers.
-D01_SECTOR56X_5-1=
+D01_SECTOR56X_5-1=За три години... кілька покупців таки знайшлося.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### Good enough to earn me 60 Unis.
-D01_SECTOR56X_5-2=
+D01_SECTOR56X_5-2=Достатньо, щоб я заробив 60 Юні.
 
 
 # Graff
 ### I was cleaning the stand again. Powder used to simulate snow had spread messily on the table.
-D01_SECTOR56X_5-3=
+D01_SECTOR56X_5-3=Я знову протирав прилавок. Порошок, що імітував сніг, неохайно розсипався по столу.
 
 
 # Graff
 ### When...
-D01_SECTOR56X_5-4=
+D01_SECTOR56X_5-4=Коли...
 
 
 #----------------------------------------------------
 # Hippo
 ### Excuse me.
-D01_SECTOR56X_6-1=
+D01_SECTOR56X_6-1=Перепрошую.
 
 
 # Graff
 ### Hey!...
-D01_SECTOR56X_6-2=
+D01_SECTOR56X_6-2=Гей...!
 
 
 # Graff
 ### That woman...she bumped right into me.
-D01_SECTOR56X_6-3=
+D01_SECTOR56X_6-3=Та жінка... вона врізалася прямо в мене.
 
 
 # Flower
 ### Oh no!
-D01_SECTOR56X_6-4=
+D01_SECTOR56X_6-4=О ні!
 
 
 # Flower
 ### My golden Santail! She's stolen it!
-D01_SECTOR56X_6-5=
+D01_SECTOR56X_6-5=Мій золотий Сантахвіст! Вона його вкрала!
 
 
 # Graff
 ### What?
-D01_SECTOR56X_6-6=
+D01_SECTOR56X_6-6=Що?
 
 
 # Flower
 ### I told you to look after it! What did you do?!
-D01_SECTOR56X_6-7=
+D01_SECTOR56X_6-7=Я ж просила тебе пильнувати її! Що ти наробив?!
 
 
 # Graff
 ### I...put it to the side of the table to clean...
-D01_SECTOR56X_6-8=
+D01_SECTOR56X_6-8=Я... відклав її на край столу, щоб протерти...
 
 
 #----------------------------------------------------
 # Graff
 ### I was stunned, frozen in place.
-D01_SECTOR56X_NEW_DONOTHING-1=
+D01_SECTOR56X_NEW_DONOTHING-1=Я закляк на місці.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Merchant": "крамарка"
 ### When I came back to my senses, the merchant had her eyes on me.
-D01_SECTOR56X_NEW_DONOTHING-2=
+D01_SECTOR56X_NEW_DONOTHING-2=Коли я отямився, крамарка дивилася просто на мене.
 
 
 # Graff
 ### ...with a not-so-happy expression.
-D01_SECTOR56X_NEW_DONOTHING-3=
+D01_SECTOR56X_NEW_DONOTHING-3=...з не надто щасливим виразом.
 
 
 # Flower
 ### My most precious asset! Gone!
-D01_SECTOR56X_NEW_DONOTHING-4=
+D01_SECTOR56X_NEW_DONOTHING-4=Найцінніше, що я мала! Зникло!
 
 
 # Flower
 ### You!
-D01_SECTOR56X_NEW_DONOTHING-5=
+D01_SECTOR56X_NEW_DONOTHING-5=Ти!
 
 
 # Graff
 ### Me?!
-D01_SECTOR56X_NEW_DONOTHING-6=
+D01_SECTOR56X_NEW_DONOTHING-6=Я?!
 
 
 # Flower
 ### This is all your fault!
-D01_SECTOR56X_NEW_DONOTHING-7=
+D01_SECTOR56X_NEW_DONOTHING-7=Це все через тебе!
 
 
 # Graff
 ### I... I'm sorry...
-D01_SECTOR56X_NEW_DONOTHING-8=
+D01_SECTOR56X_NEW_DONOTHING-8=Я... мені шкода...
 
 
 # Graff
 ### Wait, what are you doing?
-D01_SECTOR56X_NEW_DONOTHING-9=
+D01_SECTOR56X_NEW_DONOTHING-9=Стривайте, що ви робите?
 
 
 # Flower
 ### Getting a refund.
-D01_SECTOR56X_NEW_DONOTHING-10=
+D01_SECTOR56X_NEW_DONOTHING-10=Повертаю свої гроші.
 
 
 # Flower
 ### That won't cover a hundredth of its value, but I have to get my money back somehow.
-D01_SECTOR56X_NEW_DONOTHING-11=
+D01_SECTOR56X_NEW_DONOTHING-11=Це не покриє й сотої частини її вартості, але гроші я мушу якось повернути.
 
 
 # Graff
 ### But... but! I did the work!
-D01_SECTOR56X_NEW_DONOTHING-12=
+D01_SECTOR56X_NEW_DONOTHING-12=Але... але! Я ж працював!
 
 
 # Flower
 ### Good for you. Now observe the result.
-D01_SECTOR56X_NEW_DONOTHING-13=
+D01_SECTOR56X_NEW_DONOTHING-13=Молодець. А тепер подивися на результат.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### I'm not the thief! What about the Natal Tail spirit?!
-D01_SECTOR56X_NEW_DONOTHING-14=
+D01_SECTOR56X_NEW_DONOTHING-14=Я не злодій! А як же дух Хвостатого Різдва?!
 
 
 # Flower
 ### Begone! Danantoell!
-D01_SECTOR56X_NEW_DONOTHING-15=
+D01_SECTOR56X_NEW_DONOTHING-15=Геть! Данантоель!
 
 
 # Graff
 ### Aww...
-D01_SECTOR56X_NEW_DONOTHING-16=
+D01_SECTOR56X_NEW_DONOTHING-16=Ох...
 
 
 #----------------------------------------------------
 # Graff
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### (And just like that, I flunked Natal Untail Day.)
-D01_SECTOR56X_DONOTHING2-1=
+D01_SECTOR56X_DONOTHING2-1=(І отак я провалив Безхвосте Різдво.)
 
 
 # Graff
 ### (Suddenly, I couldn't feel the spirit of this special day anymore... which meant I failed to meet the required criteria.)
-D01_SECTOR56X_DONOTHING2-2=
+D01_SECTOR56X_DONOTHING2-2=(Раптом я вже не відчував духу цього особливого дня... а це означало, що я не виконав потрібних умов.)
 
 
 # Graff
 ### (How could things go so wrong, so fast?...)
-D01_SECTOR56X_DONOTHING2-3=
+D01_SECTOR56X_DONOTHING2-3=(Як усе могло піти так зле і так швидко...?)
 
 
 #----------------------------------------------------
 # Graff
 ### I could still see the thief, so I sprinted straight ahead.
-D01_SECTOR56X_NEW_STARTRUN-1=
+D01_SECTOR56X_NEW_STARTRUN-1=Злодійку ще було видно, тож я рвонув прямо вперед.
 
 
 # Graff
 ### Luckily, I'm a cat and she was a hippo.
-D01_SECTOR56X_NEW_STARTRUN-2=
+D01_SECTOR56X_NEW_STARTRUN-2=На щастя, я кіт, а вона бегемот.
 
 
 # Graff
 ### I managed to catch up to her and, without thinking, tackled her.
-D01_SECTOR56X_NEW_STARTRUN-3=
+D01_SECTOR56X_NEW_STARTRUN-3=Я наздогнав її й, не думаючи, збив із ніг.
 
 
 # Hippo
 ### Aaarrgh!
-D01_SECTOR56X_NEW_STARTRUN-4=
+D01_SECTOR56X_NEW_STARTRUN-4=Аааргх!
 
 
 # Graff
 ### The situation wasn't pretty. She fell onto a rock and her leg was bleeding.
-D01_SECTOR56X_NEW_STARTRUN-5=
+D01_SECTOR56X_NEW_STARTRUN-5=Виглядало це негарно. Вона впала на камінь і розбила ногу до крові.
 
 
 # Graff
 ### Nothing too serious, thankfully, but I felt responsible anyway.
-D01_SECTOR56X_NEW_STARTRUN-6=
+D01_SECTOR56X_NEW_STARTRUN-6=На щастя, нічого страшного, але я все одно почувався винним.
 
 
 # Graff
 ### I'm sorry! I...
-D01_SECTOR56X_NEW_STARTRUN-7=
+D01_SECTOR56X_NEW_STARTRUN-7=Перепрошую! Я...
 
 
 # Graff
 ### No, this wasn't the time for an apology. Where was that valuable statue?
-D01_SECTOR56X_NEW_STARTRUN-8=
+D01_SECTOR56X_NEW_STARTRUN-8=Ні, зараз не час перепрошувати. Де та коштовна статуетка?
 
 
 # Graff
 ### Before I could set my eyes on it, a shadow crept behind me.
-D01_SECTOR56X_NEW_STARTRUN-9=
+D01_SECTOR56X_NEW_STARTRUN-9=Не встиг я її побачити, як за спиною насунулася тінь.
 
 
 # Graff
 ### The overwhelming shadow of a policeman bear.
-D01_SECTOR56X_NEW_STARTRUN-10=
+D01_SECTOR56X_NEW_STARTRUN-10=Величезна тінь ведмедя-поліцейського.
 
 
 # RJ
 ### What's going on here?!
-D01_SECTOR56X_NEW_STARTRUN-11=
+D01_SECTOR56X_NEW_STARTRUN-11=Шо тут коїться?!
 
 
 # Graff
 ### Sir! She stole that!
-D01_SECTOR56X_NEW_STARTRUN-12=
+D01_SECTOR56X_NEW_STARTRUN-12=Добродію! Вона це вкрала!
 
 
 ### The bear had already retrieved the statue.
-D01_SECTOR56X_NEW_STARTRUN-13=
+D01_SECTOR56X_NEW_STARTRUN-13=Ведмідь уже підібрав статуетку.
 
 ### Judging from the thickness of those arms, none of us would ever be able to snatch it from him, that was for sure.
-D01_SECTOR56X_NEW_STARTRUN-14=
+D01_SECTOR56X_NEW_STARTRUN-14=Зважаючи на товщину тих рук, ніхто з нас не вирвав би її в нього, це точно.
 
 ### Not that I wanted to. I needed money, but stealing was out of the question.
-D01_SECTOR56X_NEW_STARTRUN-15=
+D01_SECTOR56X_NEW_STARTRUN-15=Не те щоб я хотів. Мені потрібні були гроші, але про крадіжку не йшлося.
 
 #----------------------------------------------------
 # NB: Lexicon word in Ukrainian for "Merchant": "крамарка"
 ### He forcefully brought us both back to the merchant, who was relieved...
-D01_SECTOR56X_6B-1=
+D01_SECTOR56X_6B-1=Він силоміць привів нас обох до крамарки, і та полегшено зітхнула...
 
 ### For a short while anyway.
-D01_SECTOR56X_6B-2=
+D01_SECTOR56X_6B-2=Щоправда, ненадовго.
 
 # RJ
 ### (Sneezes) A-tcha!!!
-D01_SECTOR56X_6B-3=
+D01_SECTOR56X_6B-3=(Чхає) Апчхи!!!
 
 
 # RJ
 ### Oh no, here comes my allergy again...
-D01_SECTOR56X_6B-4=
+D01_SECTOR56X_6B-4=О ні, знову моя алергія...
 
 
 # RJ
 ### So this is yours.
-D01_SECTOR56X_6B-5=
+D01_SECTOR56X_6B-5=Отже, це ваше.
 
 
 # Flower
 ### Danante! The almighty shall find a way to honor you on this holy day!
-D01_SECTOR56X_6B-6=
+D01_SECTOR56X_6B-6=Дананте! Всемогутній знайде спосіб віддячити вам у цей святий день!
 
 
 # Hippo
 ### ...can't believe I was caught by a kitten...
-D01_SECTOR56X_6B-7=
+D01_SECTOR56X_6B-7=...не вірю, що мене зловило кошеня...
 
 
 # Graff
 ### A sudden pat on my shoulder made me shiver.
-D01_SECTOR56X_6B-8=
+D01_SECTOR56X_6B-8=Раптовий поплеск по плечу змусив мене здригнутися.
 
 
 # RJ
 ### Good job, boy.
-D01_SECTOR56X_6B-9=
+D01_SECTOR56X_6B-9=Молодець, хлопче.
 
 
 #----------------------------------------------------
 # Graff
 ### I moved away instantly to avoid his touch.
-D01_SECTOR56X_6C-1=
+D01_SECTOR56X_6C-1=Я відразу відсахнувся, щоб уникнути його дотику.
 
 
 # Graff
 ### He didn't understand why, and to be frank, I didn't either.
-D01_SECTOR56X_6C-2=
+D01_SECTOR56X_6C-2=Він не зрозумів чому, і, чесно кажучи, я теж.
 
 
 # Graff
 ### A part of me truly appreciated the big, comforting paw on my shoulder.
-D01_SECTOR56X_6C-3=
+D01_SECTOR56X_6C-3=Частина мене щиро раділа тій великій, заспокійливій лапі на плечі.
 
 
 # Graff
 ### No, it was more than that. It was exactly what I needed at this moment.
-D01_SECTOR56X_6C-4=
+D01_SECTOR56X_6C-4=Ні, це було більше. Це було саме те, чого я потребував у цю мить.
 
 
 # Graff
 ### Yet...another part of me screamed deep inside.
-D01_SECTOR56X_6C-5=
+D01_SECTOR56X_6C-5=І все ж... інша частина мене кричала десь усередині.
 
 
 # Graff
 ### This was out of my control.
-D01_SECTOR56X_6C-6=
+D01_SECTOR56X_6C-6=Це було поза моїм контролем.
 
 
 # RJ
 ### (Sneezes) A-tcha!
-D01_SECTOR56X_6C-7=
+D01_SECTOR56X_6C-7=(Чхає) Апчхи!
 
 
 # Graff
 ### ...
-D01_SECTOR56X_6C-8=
+D01_SECTOR56X_6C-8=...
 
 
 # RJ
 ### Hey, madam.
-D01_SECTOR56X_6C-9=
+D01_SECTOR56X_6C-9=Гей, пані.
 
 
 # Flower
 ### Yes, good sir?
-D01_SECTOR56X_6C-10=
+D01_SECTOR56X_6C-10=Так, добродію?
 
 
 # RJ
 ### This stall of yours.
-D01_SECTOR56X_6C-11=
+D01_SECTOR56X_6C-11=Оцей ваш прилавок.
 
 
 # RJ
 ### It was declared?
-D01_SECTOR56X_6C-12=
+D01_SECTOR56X_6C-12=Він задекларований?
 
 
 # RJ
 # NB: Lexicon word in Ukrainian for "Merchant": "крамарка"
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### This part of the Slums. Not supposed to have merchants.
-D01_SECTOR56X_6C-13=
+D01_SECTOR56X_6C-13=Ця частина Нетрів. Тут не має бути крамарів.
 
 
 # Flower
 ### I...
-D01_SECTOR56X_6C-14=
+D01_SECTOR56X_6C-14=Я...
 
 
 # Flower
 ### Well, I mean...
-D01_SECTOR56X_6C-15=
+D01_SECTOR56X_6C-15=Ну, тобто...
 
 
 # Graff
 ### Clearly, her business wasn't in order.
-D01_SECTOR56X_6C-16=
+D01_SECTOR56X_6C-16=Очевидно, з її справами було не все гаразд.
 
 
 # RJ
 # NB: Lexicon word in Ukrainian for "Chief": "шеф"
 ### Need to check all this with the chief.
-D01_SECTOR56X_6C-17=
+D01_SECTOR56X_6C-17=Треба все це перевірити з шефом.
 
 
 # RJ
 ### Gonna take a while. Everyone, stay...
-D01_SECTOR56X_6C-18=
+D01_SECTOR56X_6C-18=Це затягнеться. Усі залишайтеся...
 
 
 # Graff
 ### I didn't let him finish. This was my call to scamper off like a scolded cat.
-D01_SECTOR56X_6C-19=
+D01_SECTOR56X_6C-19=Я не дав йому договорити. Це був мій знак чкурнути, як покараний кіт.
 
 
 # RJ
 ### Hey, boy! Wait!
-D01_SECTOR56X_6C-20=
+D01_SECTOR56X_6C-20=Гей, хлопче! Стій!
 
 
 # RJ
 ### (Sneezes) Aaa-tcha!
-D01_SECTOR56X_6C-21=
+D01_SECTOR56X_6C-21=(Чхає) А-апчхи!
 
 
 # RJ
 ### (Sigh...I'm so tired today.)
-D01_SECTOR56X_6C-22=
+D01_SECTOR56X_6C-22=(Зітхання... я сьогодні такий втомлений.)
 
 
 # RJ
 ### (If only I had a colleague...or a friend...)
-D01_SECTOR56X_6C-23=
+D01_SECTOR56X_6C-23=(Якби ж у мене був напарник... чи друг...)
 
 
 #----------------------------------------------------
 # Graff
 ### The clock was ticking. There was no way I could afford to waste the rest of my day here.
-D01_SECTOR56X_6D-1=
+D01_SECTOR56X_6D-1=Час ішов. Я ніяк не міг дозволити собі згаяти тут решту дня.
 
 
 # Graff
 ### I felt terrible. That was a disaster.
-D01_SECTOR56X_6D-2=
+D01_SECTOR56X_6D-2=Мені було гірко. Це була катастрофа.
 
 
 # Graff
 ### I was responsible for the statue getting stolen in the first place. I didn't even think when I moved it.
-D01_SECTOR56X_6D-3=
+D01_SECTOR56X_6D-3=Я був винен, що статуетку вкрали. Я навіть не подумав, коли її переставляв.
 
 
 # Graff
 ### I accidentally hurt someone. A thief, yes, but the sight of her blood was still fresh in my mind. I hated it.
-D01_SECTOR56X_6D-4=
+D01_SECTOR56X_6D-4=Я ненавмисно поранив людину. Злодійку, так, але вигляд її крові досі стояв у мене перед очима. Я ненавидів це.
 
 
 # Graff
 ### I ran away from a police officer. What will that bear do if I run into him again?
-D01_SECTOR56X_6D-5=
+D01_SECTOR56X_6D-5=Я втік від поліціянта. Що зробить той ведмідь, якщо я знову на нього натраплю?
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "The Untail": "Безхвостя (релігія) / Безхвостий (бог)"
 ### And in the end, I may have caused trouble to the Untail believer, who was nice enough to me.
-D01_SECTOR56X_6D-6=
+D01_SECTOR56X_6D-6=А ще я, виходить, завдав клопоту вірянці Безхвостого, яка була до мене доброю.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### All I had was 60 Unis.
-D01_SECTOR56X_6D-7=
+D01_SECTOR56X_6D-7=У мене було лише 60 Юні.
 
 
 # Graff
 ### Couldn't hope to purchase anything worthwhile with such a pitiful amount.
-D01_SECTOR56X_6D-8=
+D01_SECTOR56X_6D-8=На таку жалюгідну суму годі й сподіватися купити щось путнє.
 
 
 # Graff
 ### Without thinking, my legs led me back in front of my building.
-D01_SECTOR56X_6D-9=
+D01_SECTOR56X_6D-9=Не думаючи, ноги самі привели мене до під'їзду мого будинку.
 
 
 # Graff
 ### It didn't take me long to figure out what was coming next...
-D01_SECTOR56X_6D-10=
+D01_SECTOR56X_6D-10=Я швидко збагнув, що буде далі...
 
 
 #----------------------------------------------------
