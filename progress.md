@@ -116,5 +116,5 @@ Status of every file of the translation, with one column per stage:
 | T01  | Done                | Done          |
 | T02  | Done                | Done          |
 | T03  | Done                | Done          |
-| T04  | Done                | To Do         |
-| T99  | To Do               | To Do         |
+| T04  | Done                | Done          |
+| T99  | Done                | Done          |

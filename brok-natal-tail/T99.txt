@@ -42,758 +42,758 @@
 
 # Kins
 ### Hey, Boss!
-D99_ENDSCENE_RATS-1=
+D99_ENDSCENE_RATS-1=Гей, шефе!
 
 
 # Kins
 ### How come Reed gets ta sleep on a mattress?! S'no fair!
-D99_ENDSCENE_RATS-2=
+D99_ENDSCENE_RATS-2=А шо, Рід тепер спить на матраці?! Це нечесно!
 
 
 # Chiefrat
 ### What? What's that about?!
-D99_ENDSCENE_RATS-3=
+D99_ENDSCENE_RATS-3=Шо? Про шо це ти?!
 
 
 # Kins
 ### Says he found one under da Pipe Mail.
-D99_ENDSCENE_RATS-4=
+D99_ENDSCENE_RATS-4=Каже, знайшов під Поштоматом.
 
 
 # Chiefrat
 ### So? Ya think it got sent through the Pipe for him?! Ha!
-D99_ENDSCENE_RATS-5=
+D99_ENDSCENE_RATS-5=І шо? Думаєш, його для нього через Поштомат прислали?! Ха!
 
 
 # Kins
 ### Well...yeah?
-D99_ENDSCENE_RATS-6=
+D99_ENDSCENE_RATS-6=Ну... так?
 
 
 # Chiefrat
 ### (Sigh)
-D99_ENDSCENE_RATS-7=
+D99_ENDSCENE_RATS-7=(Зітхає)
 
 
 # Chiefrat
 ### Reed!
-D99_ENDSCENE_RATS-8=
+D99_ENDSCENE_RATS-8=Ріде!
 
 
 # Rat
 # NB: Lexicon word in Ukrainian for "Chief": "шеф"
 ### ...yeah, Chief?
-D99_ENDSCENE_RATS-9=
+D99_ENDSCENE_RATS-9=...ага, шефе?
 
 
 # Chiefrat
 ### Gimme that.
-D99_ENDSCENE_RATS-10=
+D99_ENDSCENE_RATS-10=Дай-но сюди.
 
 
 # Rat
 ### What, hey!!!
-D99_ENDSCENE_RATS-11=
+D99_ENDSCENE_RATS-11=Шо?! Гей!!!
 
 
 # Rat
 ### Dat's no fair, Boss.
-D99_ENDSCENE_RATS-12=
+D99_ENDSCENE_RATS-12=Це нечесно, шефе.
 
 
 # Rat
 ### Ya already got a bed. With sheets and a mattress and everything.
-D99_ENDSCENE_RATS-13=
+D99_ENDSCENE_RATS-13=У тебе ж уже є ліжко. З простирадлом, матрацом і всім.
 
 
 # Chiefrat
 ### Me is me, an' all of ya are yous.
-D99_ENDSCENE_RATS-14=
+D99_ENDSCENE_RATS-14=Я - це я, а всі ви - то ви.
 
 
 # Chiefrat
 ### Ya can't be the only guy privileged. That's a source of conflicts.
-D99_ENDSCENE_RATS-15=
+D99_ENDSCENE_RATS-15=Не можеш ти один бути привілейованим. Це джерело конфліктів.
 
 
 # Rat
 ### But it was left for me!
-D99_ENDSCENE_RATS-16=
+D99_ENDSCENE_RATS-16=Але ж його для мене залишили!
 
 
 # Chiefrat
 ### Ha ha ha! Oh yeah?! Prove it!
-D99_ENDSCENE_RATS-17=
+D99_ENDSCENE_RATS-17=Ха-ха-ха! О так?! Доведи!
 
 
 # Rat
 ### I...
-D99_ENDSCENE_RATS-18=
+D99_ENDSCENE_RATS-18=Я...
 
 
 # Rat
 ### Okay, so if all da guys get a mattress, dat'd be okay, right?
-D99_ENDSCENE_RATS-19=
+D99_ENDSCENE_RATS-19=Добре, а як шо всі отримають матрац, то це буде нормально, так?
 
 
 # Kins
 ### Ha! As if that could happen.
-D99_ENDSCENE_RATS-20=
+D99_ENDSCENE_RATS-20=Ха! Ніби таке буває.
 
 
 # Dart
 # NB: Lexicon word in Ukrainian for "Chief": "шеф"
 ### Hey, Chief!
-D99_ENDSCENE_RATS-21=
+D99_ENDSCENE_RATS-21=Гей, шефе!
 
 
 # Dart
 ### There's now a whole lotta mattresses there!
-D99_ENDSCENE_RATS-22=
+D99_ENDSCENE_RATS-22=Там тепер ціла купа матраців!
 
 
 # Chiefrat
 ### What the...!
-D99_ENDSCENE_RATS-23=
+D99_ENDSCENE_RATS-23=Шо за...!
 
 
 # Rat
 ### Dis must be a <col=BLUE>Natal</col> miracle!
-D99_ENDSCENE_RATS-24=
+D99_ENDSCENE_RATS-24=Це справжнє <col=BLUE>різдвяне</col> чудо!
 
 
 #----------------------------------------------------
 # Wes
 ### Why the long face, officer?
-D99_ENDSCENE_POLICE-1=
+D99_ENDSCENE_POLICE-1=Чого похнюпився, офіцере?
 
 
 # RJ
 ### The others. All took vacations for the <col=BLUE>Natal</col> period.
-D99_ENDSCENE_POLICE-2=
+D99_ENDSCENE_POLICE-2=Інші. Усі взяли відпустки на <col=BLUE>різдвяний</col> тиждень.
 
 
 # RJ
 ### The only one left...is me. And you.
-D99_ENDSCENE_POLICE-3=
+D99_ENDSCENE_POLICE-3=Залишився тільки один... це я. І ти.
 
 
 # RJ
 ### I always work. Because I'm useful. I love my job.
-D99_ENDSCENE_POLICE-4=
+D99_ENDSCENE_POLICE-4=Я завжди на роботі. Бо я корисний. Я люблю свою роботу.
 
 
 # RJ
 ### But...it's lonely.
-D99_ENDSCENE_POLICE-5=
+D99_ENDSCENE_POLICE-5=Але... самотньо.
 
 
 # Wes
 ### Well, let me introduce you to your new colleague.
-D99_ENDSCENE_POLICE-6=
+D99_ENDSCENE_POLICE-6=Ну, дозволь представити тобі нового колегу.
 
 
 # Tribotcop
 ### Hello!
-D99_ENDSCENE_POLICE-7=
+D99_ENDSCENE_POLICE-7=Вітаю!
 
 
 # RJ
 # NB: Lexicon word in Ukrainian for "Tribot": "Трибот"
 ### A Tribot?!
-D99_ENDSCENE_POLICE-8=
+D99_ENDSCENE_POLICE-8=Трибот?!
 
 
 # Wes
 ### It will assist you well on duty. Way more efficient than any of us humans.
-D99_ENDSCENE_POLICE-9=
+D99_ENDSCENE_POLICE-9=Він добре тобі допомагатиме на службі. Набагато ефективніший за будь-кого з нас, людей.
 
 
 # RJ
 ### Huh...if you say so?
-D99_ENDSCENE_POLICE-10=
+D99_ENDSCENE_POLICE-10=Га... як скажеш?
 
 
 # Wes
 ### Glad to help. I'll get back to my office.
-D99_ENDSCENE_POLICE-11=
+D99_ENDSCENE_POLICE-11=Радий допомогти. Я повернуся до себе в кабінет.
 
 
 # RJ
 ### You never leave this place, do you?
-D99_ENDSCENE_POLICE-12=
+D99_ENDSCENE_POLICE-12=Ви ніколи не виходите звідси, так?
 
 
 # Wes
 ### This is the lot of us all in the police.
-D99_ENDSCENE_POLICE-13=
+D99_ENDSCENE_POLICE-13=Така вже доля всіх нас у поліції.
 
 
 # Tribotcop
 ### Pleased to meet you. I have work to do. Leaving now.
-D99_ENDSCENE_POLICE-14=
+D99_ENDSCENE_POLICE-14=Радий знайомству. Маю роботу. Вже йду.
 
 
 # Tribotcop
 ### Catch you later, big furry human.
-D99_ENDSCENE_POLICE-15=
+D99_ENDSCENE_POLICE-15=Побачимось, велика волохата людино.
 
 
 # RJ
 ### ...
-D99_ENDSCENE_POLICE-16=
+D99_ENDSCENE_POLICE-16=...
 
 
 # RJ
 ### ...
-D99_ENDSCENE_POLICE-17=
+D99_ENDSCENE_POLICE-17=...
 
 
 ### (Phone call)
-D99_ENDSCENE_POLICE-18=
+D99_ENDSCENE_POLICE-18=(Телефонний дзвінок)
 
 # RJ
 ### Oh!
-D99_ENDSCENE_POLICE-19=
+D99_ENDSCENE_POLICE-19=О!
 
 
 # RJ
 # NB: Lexicon word in Ukrainian for "Sin": "Сін"
 ### Sin!
-D99_ENDSCENE_POLICE-20=
+D99_ENDSCENE_POLICE-20=Сін!
 
 
 # Sin
 ### Hi, my man!
-D99_ENDSCENE_POLICE-21=
+D99_ENDSCENE_POLICE-21=Привіт, друже!
 
 
 # Sin
 ### Wait, are you still at the police department? This late on <col=BLUE>Natal</col> week?!
-D99_ENDSCENE_POLICE-22=
+D99_ENDSCENE_POLICE-22=Стривай, ти досі у відділку поліції? Так пізно на <col=BLUE>різдвяному</col> тижні?!
 
 
 # RJ
 ### Yeah...
-D99_ENDSCENE_POLICE-23=
+D99_ENDSCENE_POLICE-23=Так...
 
 
 # Sin
 ### We'd love to have you at our home for a special evening!
-D99_ENDSCENE_POLICE-24=
+D99_ENDSCENE_POLICE-24=Ми б дуже хотіли бачити тебе в нас вдома на особливий вечір!
 
 
 # RJ
 ### We?
-D99_ENDSCENE_POLICE-25=
+D99_ENDSCENE_POLICE-25=Ми?
 
 
 # Sin
 ### Me and the two loves of my life, of course!
-D99_ENDSCENE_POLICE-26=
+D99_ENDSCENE_POLICE-26=Я і дві любові всього мого життя, звісно!
 
 
 # Nela
 ### Girl voice (Hi, mister big bear! You're so cute!)
-D99_ENDSCENE_POLICE-27=
+D99_ENDSCENE_POLICE-27=Голос дівчинки (Привіт, пане великий ведмедю! Ти такий милий!)
 
 
 # RJ
 ### Oh! Hello, lil' one!
-D99_ENDSCENE_POLICE-28=
+D99_ENDSCENE_POLICE-28=О! Привіт, мала!
 
 
 # Nela
 ### Girl voice (I wanna cuddle him like my teddy bear! Can I, can I, Daddy?)
-D99_ENDSCENE_POLICE-29=
+D99_ENDSCENE_POLICE-29=Голос дівчинки (Я хочу обіймати його, як свого плюшевого ведмедика! Можна, можна, татку?)
 
 
 # Sin
 ### Oh, Honey! He'll be our guest! You don't cuddle guests!
-D99_ENDSCENE_POLICE-30=
+D99_ENDSCENE_POLICE-30=О, сонечко! Він буде нашим гостем! Гостей не обіймають!
 
 
 # Sin
 ### See, you really have to come now or you'll make a little girl reaaally sad.
-D99_ENDSCENE_POLICE-31=
+D99_ENDSCENE_POLICE-31=Бач, тобі тепер точно треба прийти, бо засмутиш малу дуже-дуже.
 
 
 # RJ
 # NB: Lexicon word in Ukrainian for "Chief": "шеф"
 ### But...I said to the Chief...
-D99_ENDSCENE_POLICE-32=
+D99_ENDSCENE_POLICE-32=Але... я ж сказав шефові...
 
 
 # Sin
 ### Come on, man! This will be fun!
-D99_ENDSCENE_POLICE-33=
+D99_ENDSCENE_POLICE-33=Ну ж бо, друже! Буде весело!
 
 
 # Sin
 ### We'll have dinner, a lot of drinks, and we've got a gift for you!
-D99_ENDSCENE_POLICE-34=
+D99_ENDSCENE_POLICE-34=Ми повечеряємо, вип'ємо добряче, і в нас є для тебе подарунок!
 
 
 # RJ
 ### Deal!
-D99_ENDSCENE_POLICE-35=
+D99_ENDSCENE_POLICE-35=Домовились!
 
 
 # RJ
 ### Thanks, man! You're my best friend!
-D99_ENDSCENE_POLICE-36=
+D99_ENDSCENE_POLICE-36=Дякую, друже! Ти мій найкращий друг!
 
 
 # Sin
 ### Same!
-D99_ENDSCENE_POLICE-37=
+D99_ENDSCENE_POLICE-37=Взаємно!
 
 
 #----------------------------------------------------
 # Guard
 ### Hey, guys!
-D99_ENDSCENE_LAB-1=
+D99_ENDSCENE_LAB-1=Гей, народ!
 
 
 # Guard
 ### Come here! Got something to tell ya!
-D99_ENDSCENE_LAB-2=
+D99_ENDSCENE_LAB-2=Ходіть сюди! Мушу вам дещо сказати!
 
 
 # Guard
 ### ...
-D99_ENDSCENE_LAB-3=
+D99_ENDSCENE_LAB-3=...
 
 
 ### (Presses button)
-D99_ENDSCENE_LAB-4=
+D99_ENDSCENE_LAB-4=(Натискає кнопку)
 
 # Tribotcop
 ### <font=emergency>Emergency. Contamination in the lab.</font>
-D99_ENDSCENE_LAB-5=
+D99_ENDSCENE_LAB-5=<font=emergency>Тривога. Забруднення в лабораторії.</font>
 
 
 # Tribotcop
 ### <font=emergency>All personnel must exit immediately.</font>
-D99_ENDSCENE_LAB-6=
+D99_ENDSCENE_LAB-6=<font=emergency>Усім працівникам негайно вийти.</font>
 
 
 # Mink
 ### What?! What's going on!
-D99_ENDSCENE_LAB-7=
+D99_ENDSCENE_LAB-7=Що?! Що тут діється?!
 
 
 # Hush
 # NB: Lexicon word in Ukrainian for "Mink": "д-р Мінк"
 ### You again, Mink? What have you done this time?!
-D99_ENDSCENE_LAB-8=
+D99_ENDSCENE_LAB-8=Знову ти, Мінку? Що ти накоїв цього разу?!
 
 
 # Guard
 ### Hey, hey! Calm down! Everything's fine!
-D99_ENDSCENE_LAB-9=
+D99_ENDSCENE_LAB-9=Гей, гей! Заспокойтеся! Все гаразд!
 
 
 # Hush
 ### Surely, you don't mean...
-D99_ENDSCENE_LAB-10=
+D99_ENDSCENE_LAB-10=Тільки не кажи, що...
 
 
 # Guard
 ### Just needed your attention.
-D99_ENDSCENE_LAB-11=
+D99_ENDSCENE_LAB-11=Мені просто треба було вашої уваги.
 
 
 # Hush
 ### Toying with the Government instruments, I see. I'll add this to your annual report.
-D99_ENDSCENE_LAB-12=
+D99_ENDSCENE_LAB-12=Пустуєш з інструментами Уряду, як бачу. Додам це до твого річного звіту.
 
 
 # Guard
 ### I wouldn't have to if you two would listen to me!
-D99_ENDSCENE_LAB-13=
+D99_ENDSCENE_LAB-13=Я б цього не робив, якби ви двоє мене слухали!
 
 
 # Hush
 ### So...what do you want?
-D99_ENDSCENE_LAB-14=
+D99_ENDSCENE_LAB-14=То... чого ти хочеш?
 
 
 # Guard
 ### Ever heard of this new trendy thing?
-D99_ENDSCENE_LAB-15=
+D99_ENDSCENE_LAB-15=Чули коли-небудь про таку нову модну штуку?
 
 
 # Hush
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### <col=BOLD>Natal Tail</col>?
-D99_ENDSCENE_LAB-16=
+D99_ENDSCENE_LAB-16=<col=BOLD>Хвостате Різдво</col>?
 
 
 # Guard
 ### Well, I brought all kinds of decorations I made myself at home!
-D99_ENDSCENE_LAB-17=
+D99_ENDSCENE_LAB-17=Та я приніс різні прикраси, які сам вдома зробив!
 
 
 # Mink
 ### Is that why you're interrupting our working process?
-D99_ENDSCENE_LAB-18=
+D99_ENDSCENE_LAB-18=Це причина, чому ти перериваєш наш робочий процес?
 
 
 # Mink
 ### Do you realize how much precious time I'll be losing by having my brain readjust?!
-D99_ENDSCENE_LAB-19=
+D99_ENDSCENE_LAB-19=Ти усвідомлюєш, скільки дорогоцінного часу я втрачу, поки мій мозок переналаштується?!
 
 
 # Guard
 ### Yeah, yeah. Ask the Government to take it off my salary.
-D99_ENDSCENE_LAB-20=
+D99_ENDSCENE_LAB-20=Ага, ага. Попросіть Уряд вирахувати це з моєї зарплати.
 
 
 # Guard
 ### Just look!
-D99_ENDSCENE_LAB-21=
+D99_ENDSCENE_LAB-21=Подивіться-но!
 
 
 # Mink
 ### ...
-D99_ENDSCENE_LAB-22=
+D99_ENDSCENE_LAB-22=...
 
 
 # Mink
 ### They're...erm...
-D99_ENDSCENE_LAB-23=
+D99_ENDSCENE_LAB-23=Вони... ем...
 
 
 # Hush
 ### Rubbish?
-D99_ENDSCENE_LAB-24=
+D99_ENDSCENE_LAB-24=Сміття?
 
 
 # Guard
 ### Aww...I did my best.
-D99_ENDSCENE_LAB-25=
+D99_ENDSCENE_LAB-25=Ох... я старався як міг.
 
 
 # Mink
 ### I can improve these! With some neon thermoplasma bulbs, I could transform them to be see-through walls!
-D99_ENDSCENE_LAB-26=
+D99_ENDSCENE_LAB-26=Я можу це вдосконалити! З неоновими термоплазмовими лампочками я зробив би з них прозорі стіни!
 
 
 # Guard
 ### Err...what?
-D99_ENDSCENE_LAB-27=
+D99_ENDSCENE_LAB-27=Е-е... що?
 
 
 # Hush
 # NB: Lexicon word in Ukrainian for "Tidy": "Тайді"
 ### Tidy, please install those garlands before we regret it.
-D99_ENDSCENE_LAB-28=
+D99_ENDSCENE_LAB-28=Тайді, повісь ці гірлянди, поки ми не пожалкували.
 
 
 # Tidy
 ### Yup-yup!
-D99_ENDSCENE_LAB-29=
+D99_ENDSCENE_LAB-29=Ага-ага!
 
 
 # Tidy
 ### Starting the hanging process!
-D99_ENDSCENE_LAB-30=
+D99_ENDSCENE_LAB-30=Починаю процес розвішування!
 
 
 # Hush
 # NB: Lexicon word in Ukrainian for "Tidy": "Тайді"
 ### Good Tidy!
-D99_ENDSCENE_LAB-31=
+D99_ENDSCENE_LAB-31=Молодець, Тайді!
 
 
 # Guard
 ### And that's not all.
-D99_ENDSCENE_LAB-32=
+D99_ENDSCENE_LAB-32=І це ще не все.
 
 
 # Guard
 ### Got gifts for ya, guys!
-D99_ENDSCENE_LAB-33=
+D99_ENDSCENE_LAB-33=Є для вас подарунки, народ!
 
 
 # Mink
 ### You mean...
-D99_ENDSCENE_LAB-34=
+D99_ENDSCENE_LAB-34=Ти хочеш сказати...
 
 
 # Mink
 ### You are going to give me...a present?!
-D99_ENDSCENE_LAB-35=
+D99_ENDSCENE_LAB-35=Ти збираєшся подарувати мені... подарунок?!
 
 
 # Guard
 ### Yeah. That's the spirit of this new thing.
-D99_ENDSCENE_LAB-36=
+D99_ENDSCENE_LAB-36=Ага. Ось такий дух цієї нової штуки.
 
 
 # Guard
 ### Here.
-D99_ENDSCENE_LAB-37=
+D99_ENDSCENE_LAB-37=Ось.
 
 
 # Mink
 ### That's...
-D99_ENDSCENE_LAB-38=
+D99_ENDSCENE_LAB-38=Це...
 
 
 # Mink
 ### I...
-D99_ENDSCENE_LAB-39=
+D99_ENDSCENE_LAB-39=Я...
 
 
 # Guard
 ### Well, if you're at a loss for words, that means I did it right!
-D99_ENDSCENE_LAB-40=
+D99_ENDSCENE_LAB-40=Ну, якщо ви не знаходите слів, значить, я все зробив правильно!
 
 
 # Guard
 ### This one's for you, Dr Hush.
-D99_ENDSCENE_LAB-41=
+D99_ENDSCENE_LAB-41=А цей для вас, докторе Гаше.
 
 
 # Hush
 ### Thank you so much, lad!
-D99_ENDSCENE_LAB-42=
+D99_ENDSCENE_LAB-42=Щиро дякую, хлопче!
 
 
 # Hush
 ### ...
-D99_ENDSCENE_LAB-43=
+D99_ENDSCENE_LAB-43=...
 
 
 # Hush
 ### These are nice...socks.
-D99_ENDSCENE_LAB-44=
+D99_ENDSCENE_LAB-44=Це гарні... шкарпетки.
 
 
 # Guard
 ### I noticed you always wore the same ones!
-D99_ENDSCENE_LAB-45=
+D99_ENDSCENE_LAB-45=Я помітив, що ви завжди в одних і тих самих!
 
 
 # Hush
 ### Well, thanks for...paying attention...
-D99_ENDSCENE_LAB-46=
+D99_ENDSCENE_LAB-46=Ну, дякую за... уважність...
 
 
 # Hush
 ### I'm sorry. I don't have a gift for you.
-D99_ENDSCENE_LAB-47=
+D99_ENDSCENE_LAB-47=Вибач. У мене немає для тебе подарунка.
 
 
 # Mink
 ### Erm...
-D99_ENDSCENE_LAB-48=
+D99_ENDSCENE_LAB-48=Ем...
 
 
 # Mink
 ### I...I have.
-D99_ENDSCENE_LAB-49=
+D99_ENDSCENE_LAB-49=Я... у мене є.
 
 
 # Guard
 ### You have what?
-D99_ENDSCENE_LAB-50=
+D99_ENDSCENE_LAB-50=Що у вас є?
 
 
 # Mink
 ### A gift. For...you.
-D99_ENDSCENE_LAB-51=
+D99_ENDSCENE_LAB-51=Подарунок. Для... тебе.
 
 
 # Guard
 # NB: Lexicon word in Ukrainian for "Mink": "д-р Мінк"
 ### Mink?...You made me a gift?!
-D99_ENDSCENE_LAB-52=
+D99_ENDSCENE_LAB-52=Мінку...? Ви зробили мені подарунок?!
 
 
 # Guard
 ### For real?!
-D99_ENDSCENE_LAB-53=
+D99_ENDSCENE_LAB-53=Справді?!
 
 
 # Mink
 ### ...yes.
-D99_ENDSCENE_LAB-54=
+D99_ENDSCENE_LAB-54=...так.
 
 
 # Mink
 ### I was waiting for the right moment.
-D99_ENDSCENE_LAB-55=
+D99_ENDSCENE_LAB-55=Я чекав на слушний момент.
 
 
 # Guard
 ### Oh my...you wrapped it perfectly!
-D99_ENDSCENE_LAB-56=
+D99_ENDSCENE_LAB-56=Оце так... ви його бездоганно запакували!
 
 
 # Guard
 ### How?!
-D99_ENDSCENE_LAB-57=
+D99_ENDSCENE_LAB-57=Як?!
 
 
 # Mink
 ### Well, I set up a new procedural model for my nanobots specifically trained on videos of packaging.
-D99_ENDSCENE_LAB-58=
+D99_ENDSCENE_LAB-58=Ну, я налаштував нову процедурну модель для своїх наноботів, натреновану спеціально на відео з пакування.
 
 
 # Mink
 ### This took a few days and used 60% of the energy allocated for the lab this month, but the result is magnificent!
-D99_ENDSCENE_LAB-59=
+D99_ENDSCENE_LAB-59=Це забрало кілька днів і 60% енергії, виділеної для лабораторії на цей місяць, але результат приголомшливий!
 
 
 # Hush
 ### You did WHAT?!
-D99_ENDSCENE_LAB-60=
+D99_ENDSCENE_LAB-60=Ти зробив ЩО?!
 
 
 # Mink
 ### I needed a test subject to give this to, and Hush is out of question. So that only leaves you.
-D99_ENDSCENE_LAB-61=
+D99_ENDSCENE_LAB-61=Мені потрібен був піддослідний, кому це подарувати, а щодо Гаша про це не може бути й мови. Тож залишаєшся тільки ти.
 
 
 # Guard
 ### I...I...
-D99_ENDSCENE_LAB-62=
+D99_ENDSCENE_LAB-62=Я... я...
 
 
 # Mink
 ### Oh! You're at a loss for words too!
-D99_ENDSCENE_LAB-63=
+D99_ENDSCENE_LAB-63=О! Ти теж не знаходиш слів!
 
 
 # Mink
 ### The experiment is a success! In your face, Hush!
-D99_ENDSCENE_LAB-64=
+D99_ENDSCENE_LAB-64=Експеримент вдався! Ось тобі, Гаше!
 
 
 # Hush
 # NB: Lexicon word in Ukrainian for "Dr. Hush": "д-р Гаш"
 # NB: Lexicon word in Ukrainian for "Mink": "д-р Мінк"
 ### That's Dr. Hush to you. And this is no competition, Dr. Mink.
-D99_ENDSCENE_LAB-65=
+D99_ENDSCENE_LAB-65=Для тебе я д-р Гаш. І це аж ніяк не змагання, докторе Мінку.
 
 
 # Hush
 # NB: Lexicon word in Ukrainian for "Guard": "охоронець (посада) / вартовий (на варті Верескунів)"
 ### Look what you've done to our poor Guard. He's crying.
-D99_ENDSCENE_LAB-66=
+D99_ENDSCENE_LAB-66=Подивись, що ти зробив із нашим бідолашним охоронцем. Він плаче.
 
 
 # Mink
 ### Huh?!
-D99_ENDSCENE_LAB-67=
+D99_ENDSCENE_LAB-67=Га?!
 
 
 # Guard
 ### I've...never gotten an actual present before...
-D99_ENDSCENE_LAB-68=
+D99_ENDSCENE_LAB-68=Я... ніколи раніше не отримував справжнього подарунка...
 
 
 # Guard
 ### THAAAAANK YOOOOOOU!!!
-D99_ENDSCENE_LAB-69=
+D99_ENDSCENE_LAB-69=ДЯ-Я-Я-КУ-У-У-Ю-Ю!!!
 
 
 # Mink
 ### Woah!
-D99_ENDSCENE_LAB-70=
+D99_ENDSCENE_LAB-70=Овва!
 
 
 # Mink
 ### Please don't kill me!
-D99_ENDSCENE_LAB-71=
+D99_ENDSCENE_LAB-71=Будь ласка, не вбивай мене!
 
 
 # Hush
 # NB: Lexicon word in Ukrainian for "Mink": "д-р Мінк"
 ### Mink. He's hugging you.
-D99_ENDSCENE_LAB-72=
+D99_ENDSCENE_LAB-72=Мінку. Він тебе обіймає.
 
 
 # Mink
 ### Oh...
-D99_ENDSCENE_LAB-73=
+D99_ENDSCENE_LAB-73=О...
 
 
 # Mink
 ### I mean...OH!
-D99_ENDSCENE_LAB-74=
+D99_ENDSCENE_LAB-74=Тобто... О!
 
 
 # Mink
 ### That's...
-D99_ENDSCENE_LAB-75=
+D99_ENDSCENE_LAB-75=Це...
 
 
 # Mink
 ### That's nice, actually.
-D99_ENDSCENE_LAB-76=
+D99_ENDSCENE_LAB-76=Це... насправді приємно.
 
 
 # Hush
 ### Now, how about you two actually open your pres...
-D99_ENDSCENE_LAB-77=
+D99_ENDSCENE_LAB-77=Ну, а тепер ви двоє нарешті відкриєте свої подару...
 
 
 # Mink
 ### NO!
-D99_ENDSCENE_LAB-78=
+D99_ENDSCENE_LAB-78=НІ!
 
 
 # Guard
 ### NO!
-D99_ENDSCENE_LAB-79=
+D99_ENDSCENE_LAB-79=НІ!
 
 
 # Hush
 ### Then what was the point?!
-D99_ENDSCENE_LAB-80=
+D99_ENDSCENE_LAB-80=То в чому ж був сенс?!
 
 
 # Mink
 ### You're just clueless as always, Hush.
-D99_ENDSCENE_LAB-81=
+D99_ENDSCENE_LAB-81=Ти, як завжди, нічого не тямиш, Гаше.
 
 
 # Hush
 ### I give up.
-D99_ENDSCENE_LAB-82=
+D99_ENDSCENE_LAB-82=Я здаюся.
 
 
 #----------------------------------------------------
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### Be sure to check out the main game this is based on, <col=BOLD>BROK the InvestiGator</col>.
-D99_CREDITS_AFTER-1=
+D99_CREDITS_AFTER-1=Обов'язково подивіться на основну гру, на якій заснована ця історія, - <col=BOLD>Брок: Детектив</col>.
 
 ### Share the word about this little Christmas tale with your friends. Posting a review/rating helps too!
-D99_CREDITS_AFTER-2=
+D99_CREDITS_AFTER-2=Розкажіть друзям про цю маленьку різдвяну історію. Відгук чи оцінка теж допомагають!
 
 #----------------------------------------------------
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### And if you enjoyed this, feel free to <col=BOLD>donate</col> a little something! It will be used to make new BROK projects, and you'll get <col=BOLD>15 digital postcards</col> to send to your family and friends.
-D99_CREDITS_AFTER2-1=
+D99_CREDITS_AFTER2-1=А якщо вам сподобалося, можете <col=BOLD>підтримати</col> нас невеличкою сумою! Вона піде на нові проєкти BROK, а ви отримаєте <col=BOLD>15 цифрових листівок</col>, щоб надіслати рідним і друзям.
 
 #----------------------------------------------------
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### By the way, this game was entirely made with the <col=BOLD>BROKVN</col> engine. Did you know you can make your own BROK adventures with it? (and more!)
-D99_CREDITS_AFTER_VNENGINE-1=
+D99_CREDITS_AFTER_VNENGINE-1=До речі, цю гру повністю створено на рушії <col=BOLD>BROKVN</col>. А ви знали, що на ньому можна створити власні пригоди BROK? (і не тільки!)
 
 ### It's simple and you don't need any programming knowledge to start with it. Check it out!
-D99_CREDITS_AFTER_VNENGINE-2=
+D99_CREDITS_AFTER_VNENGINE-2=Це просто, і для початку не потрібно жодних знань із програмування. Спробуйте!
 
 #----------------------------------------------------
 ### You have unlocked <col=BOLD>15 postcards</col> in the extras gallery!
-D99_CREDITS_CONSOLEPOSTCARDS-1=
+D99_CREDITS_CONSOLEPOSTCARDS-1=Ви відкрили <col=BOLD>15 листівок</col> у галереї додатків!
 
 ### If you'd like to print them, you can download them on our website by scanning this QR code.
-D99_CREDITS_CONSOLEPOSTCARDS-2=
+D99_CREDITS_CONSOLEPOSTCARDS-2=Якщо хочете їх роздрукувати, можете завантажити їх на нашому сайті, відсканувавши цей QR-код.
 
 #----------------------------------------------------
 
