@@ -113,6 +113,7 @@
 | Bat           | кажан / кажаниха           |
 | Wolf          | вовк / вовчиця             |
 | Platypus      | качкодзьоб / качкодзьобиха |
+| Reptile       | рептилія                   |
 
 **Світ**
 
@@ -440,6 +441,7 @@
 | Crabcake            | крабове тістечко               |                           |
 | Grub fillet         | філе личинки                   |                           |
 | Nachroachs          | начотаргани                    |                           |
+| Cinnamon roll       | булочка з корицею              |                           |
 
 **Здоров'я**
 
@@ -475,6 +477,7 @@
 | Diructic disorder      | дируктичний розлад          |                       |
 | Clouding vision        | помутніння зору             |                       |
 | Spontaneous combustion | самозаймання                |                       |
+| Miscerigenus syndrome  | синдром місцеригенусу       |                       |
 
 **Керування**
 
@@ -916,7 +919,7 @@
 | Hello?                                          | Агов? / Здоров? / Алло? (телефон)                                                              |
 | Phew...                                         | Фух...                                                                                         |
 | Pheew...                                        | Фу-ух...                                                                                       |
-| Tsk / Pft / Pfft / Ugh / Urgh / Gah / Eww / Meh | Пхе / Тьху / Фу / Тю                                                                           |
+| Tsk / Pft / Pfft / Ugh / Urgh / Gah / Eww / Meh | Пхе / Тьху / Фу / Тю / Ет                                                                      |
 | Psst!                                           | Пс-c!                                                                                          |
 | Poof!                                           | Шух!                                                                                           |
 | Ngggh...!                                       | У-уух...!                                                                                      |
