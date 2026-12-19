@@ -255,7 +255,7 @@
 | First-class citizen       | громадянин першого класу                                                                                           |                                      |
 | First-class crime         | злочин першого ступеня                                                                                             |                                      |
 | Student                   | студент                                                                                                            |                                      |
-| Mixed breed               | мішана порода                                                                                                      |                                      |
+| Half-breed / Mixed breed  | мішана порода                                                                                                      |                                      |
 | Auto-clothes cleaner      | автоматичний очисник одягу                                                                                         |                                      |
 | Daddy                     | татусь                                                                                                             |                                      |
 | Ratty                     | Щурятко                                                                                                            |                                      |
