@@ -54,7 +54,7 @@ D04_GRAFFAPARTMENTBACK1-2=Я більше не міг себе стримати.
 
 # Graff
 ### Are these really the values we're being taught...individualism? Only thinking about ourselves?
-D04_GRAFFAPARTMENTBACK1-3=Невже це справді ті цінності, яких нас учать... індивідуалізм? Думати тільки про себе?
+D04_GRAFFAPARTMENTBACK1-3=Невже це справді ті цінності, яких нас учать... індивідуалізм? Думати лише про себе?
 
 
 # Graff
@@ -64,7 +64,7 @@ D04_GRAFFAPARTMENTBACK1-4=Нам має бути приємно отримува
 
 # Graff
 ### I didn't.
-D04_GRAFFAPARTMENTBACK1-5=А я - ні.
+D04_GRAFFAPARTMENTBACK1-5=Мені не було приємно.
 
 
 # Graff
@@ -85,7 +85,7 @@ D04_GRAFFAPARTMENTBACK1-8=Відколи... стався той нещасний
 # Graff
 # NB: Lexicon word in Ukrainian for "Drums": "Верхи"
 ### That's it...I don't want to go to the Drums.
-D04_GRAFFAPARTMENTBACK1-9=Ось так... Я не хочу на Верхи.
+D04_GRAFFAPARTMENTBACK1-9=Саме так... Я не хочу на Верхи.
 
 
 # Graff
@@ -116,19 +116,19 @@ D04_GRAFFAPARTMENTBACK1-14=Ні... Тобі було б краще без мен
 
 # Graff
 ### Gosh, I even made someone bleed.
-D04_GRAFFAPARTMENTBACK1-15=Боже, я навіть комусь кров пустив.
+D04_GRAFFAPARTMENTBACK1-15=Через мене сьогодні людина поранилася до крові.
 
 
 # Graff
 ### As usual, trying to do the right thing came back at me like a boomerang...
-D04_GRAFFAPARTMENTBACK1-16=Як завжди, спроба зробити правильну річ повернулася до мене бумерангом...
+D04_GRAFFAPARTMENTBACK1-16=Як завжди, спроба зробити правильну річ обернулася катастрофою...
 
 
 #----------------------------------------------------
 # Graff
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Stop, Graff...focus. I said positives!
-D04_GRAFFAPARTMENTBACK1B-1=Стоп, Граффе... зосередься. Я ж казав: позитивне!
+D04_GRAFFAPARTMENTBACK1B-1=Стоп, Граффе... зосередься. Думай про позитивне!
 
 
 # Graff
@@ -164,7 +164,7 @@ D04_GRAFFAPARTMENTBACK1B_NEW_RATGOOD-1=Мені сподобалося допо�
 
 # Graff
 ### In retrospect, although he lied about his species, he really seemed to need that mattress.
-D04_GRAFFAPARTMENTBACK1B_NEW_RATGOOD-2=Заднім числом: хай він і збрехав про свій вид, але матрац йому справді був потрібен.
+D04_GRAFFAPARTMENTBACK1B_NEW_RATGOOD-2=Хай він і збрехав про свій вид, але матрац йому справді був потрібен.
 
 
 # Graff
@@ -175,7 +175,7 @@ D04_GRAFFAPARTMENTBACK1B_NEW_RATGOOD-3=Бідолаха... Шкода, що я �
 #----------------------------------------------------
 # Graff
 ### I actually enjoyed pushing that rat.
-D04_GRAFFAPARTMENTBACK1B_NEW_RATBAD-1=Мені насправді сподобалося штовхнути того щура.
+D04_GRAFFAPARTMENTBACK1B_NEW_RATBAD-1=Мені сподобалося штовхати того щура.
 
 
 # Graff
@@ -185,7 +185,7 @@ D04_GRAFFAPARTMENTBACK1B_NEW_RATBAD-2=Ну... ем... я маю на увазі.
 
 # Graff
 ### It felt really good to be in action. To feel useful.
-D04_GRAFFAPARTMENTBACK1B_NEW_RATBAD-3=Було справді приємно діяти. Відчувати себе потрібним.
+D04_GRAFFAPARTMENTBACK1B_NEW_RATBAD-3=Мені було справді приємно діяти. Відчувати себе потрібним.
 
 
 # Graff
@@ -201,7 +201,7 @@ D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-1=Бажання...
 
 # Flower
 ### "If you wish for something hard enough, it can happen."
-D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-2="Якщо дуже чогось бажати, воно може здійснитися."
+D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-2="Якщо дуже чогось забажаєш, воно може здійснитися."
 
 
 # Graff
@@ -211,7 +211,7 @@ D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-3=Саме так.
 
 # Graff
 ### I don't really know if there's such a god or whatever the Santail is, but...
-D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-4=Я не знаю, чи є такий бог, чи хто там той Сантахвіст, але...
+D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-4=Я не знаю, чи існує бог, чи хто там той Сантахвіст, але...
 
 
 # Graff
@@ -231,7 +231,7 @@ D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-7=Це єдиний подарунок, я�
 
 # Graff
 ### This day is meaningless if I have no one to share it with.
-D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-8=Цей день не має сенсу, якщо немає з ким його розділити.
+D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-8=Цей день не має сенсу, якщо я не можу його ні з ким розділити.
 
 
 # Graff
@@ -267,13 +267,13 @@ D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-14=Не можу змиритися з ду
 
 # Graff
 ### Wait, what a weird thought. I don't even know what snow's like?...
-D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-15=Стривай, що за дивна думка. Я ж навіть не знаю, який на дотик сніг...?
+D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-15=Стривайте, що за дивна думка. Я ж навіть не знаю, який на дотик сніг...?
 
 
 #----------------------------------------------------
 # Graff
 ### Right when I was laughing at the absurdity of it...
-D04_GRAFFAPARTMENTBACK1C-1=Саме тоді, коли я сміявся з цієї безглуздості...
+D04_GRAFFAPARTMENTBACK1C-1=Саме тоді, коли я сміявся з цього безглуздя...
 
 
 ### (Knock, knock)
@@ -293,7 +293,7 @@ D04_GRAFFAPARTMENTBACK2-2=Мабуть, Брок. Звісно, він знов�
 
 # Graff
 ### Just a sec!
-D04_GRAFFAPARTMENTBACK2-3=Одну секундочку!
+D04_GRAFFAPARTMENTBACK2-3=Секундочку!
 
 
 #----------------------------------------------------
@@ -308,7 +308,7 @@ D04_GRAFFAPARTMENTBACK3-2=...!
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott!
-D04_GRAFFAPARTMENTBACK3-3=Отт!
+D04_GRAFFAPARTMENTBACK3-3=Отте!
 
 
 # Ott
@@ -319,7 +319,7 @@ D04_GRAFFAPARTMENTBACK3-4=...Привіт, Граффе.
 
 # Graff
 ### I...I'm sorr-
-D04_GRAFFAPARTMENTBACK3-5=Я... я виба-
+D04_GRAFFAPARTMENTBACK3-5=Я... виба-
 
 
 # Ott
@@ -339,7 +339,7 @@ D04_GRAFFAPARTMENTBACK3-8=Знаєш... я розумію.
 
 # Ott
 ### It wasn't much of a choice.
-D04_GRAFFAPARTMENTBACK3-9=Там і вибору було мало.
+D04_GRAFFAPARTMENTBACK3-9=Там особливо не було вибору.
 
 
 # Graff
@@ -350,7 +350,7 @@ D04_GRAFFAPARTMENTBACK3-10=Це однаково не знімає з мене �
 # Graff
 # NB: Lexicon word in Ukrainian for "Director": "директорка"
 ### I'll tell everything to the Director.
-D04_GRAFFAPARTMENTBACK3-11=Я все розкажу директорці.
+D04_GRAFFAPARTMENTBACK3-11=Я розкажу все директорці.
 
 
 # Ott
@@ -366,12 +366,12 @@ D04_GRAFFAPARTMENTBACK3-13=Не треба! Бо тоді...
 # Graff
 # NB: Lexicon word in Ukrainian for "Drums": "Верхи"
 ### I don't want to go to the Drums anymore.
-D04_GRAFFAPARTMENTBACK3-14=Я більше не хочу на Верхи.
+D04_GRAFFAPARTMENTBACK3-14=Я більше не хочу йти на Верхи.
 
 
 # Graff
 ### Not like this, anyway...not if I had to lie to everyone.
-D04_GRAFFAPARTMENTBACK3-15=Усе одно не так... якщо для цього треба брехати всім.
+D04_GRAFFAPARTMENTBACK3-15=Принаймні, не в такий спосіб... якщо для цього треба всім брехати.
 
 
 #----------------------------------------------------
@@ -488,7 +488,7 @@ D04_GRAFFAPARTMENTBACK3_NEW_NEXT-11=Якщо з усього цього є од�
 
 # Graff
 ### ...we have to share everything, and that includes the blame.
-D04_GRAFFAPARTMENTBACK3_NEW_NEXT-12=...треба ділитися всім, зокрема й провиною.
+D04_GRAFFAPARTMENTBACK3_NEW_NEXT-12=...ми маємо ділитися всім, зокрема й провиною.
 
 
 # Ott
@@ -503,12 +503,12 @@ D04_GRAFFAPARTMENTBACK3_NEW_NEXT-14=Треба було нам усе-таки �
 
 # Ott
 ### Yeah! Although, that wouldn't have changed the outcome. We were both short on money.
-D04_GRAFFAPARTMENTBACK3_NEW_NEXT-15=Ага! Хоч це б нічого й не змінило. Грошей нам обом бракувало.
+D04_GRAFFAPARTMENTBACK3_NEW_NEXT-15=Ага! Хоча це б нічого й не змінило. Грошей нам обом бракувало.
 
 
 # Graff
 ### Well, don't just stand there! Come in!
-D04_GRAFFAPARTMENTBACK3_NEW_NEXT-16=Ну, чого стоїш! Заходь!
+D04_GRAFFAPARTMENTBACK3_NEW_NEXT-16=Ну, чого стоїш? Заходь!
 
 
 #----------------------------------------------------
@@ -526,7 +526,7 @@ D04_GRAFFAPARTMENTBACK4-3=Це був правильний вчинок.
 
 # Graff
 ### ...aaaaand sent.
-D04_GRAFFAPARTMENTBACK4-4=...і надіслано.
+D04_GRAFFAPARTMENTBACK4-4=...і-ііііі надіслано.
 
 
 # Graff
@@ -543,7 +543,7 @@ D04_GRAFFAPARTMENTBACK4-6=...
 
 # Ott
 ### Hey, you're smiling!
-D04_GRAFFAPARTMENTBACK4-7=Гей, ти всміхаєшся!
+D04_GRAFFAPARTMENTBACK4-7=Гей, ти посміхаєшся!
 
 
 # Graff
@@ -553,12 +553,12 @@ D04_GRAFFAPARTMENTBACK4-8=Ага! Хочеш знати чому?
 
 # Graff
 ### It's silly, but...I've been told that if you wish for something hard enough, it can materialize.
-D04_GRAFFAPARTMENTBACK4-9=Це дурниця, але... мені казали, що якщо дуже чогось бажати, воно може матеріалізуватися.
+D04_GRAFFAPARTMENTBACK4-9=Це дурниця, але... мені казали, що якщо дуже чогось забажаєш, воно може здійснитися.
 
 
 # Graff
 ### Well, my wish got granted.
-D04_GRAFFAPARTMENTBACK4-10=Тож моє бажання здійснилося.
+D04_GRAFFAPARTMENTBACK4-10=Отже, моє бажання здійснилося.
 
 
 # Ott
@@ -568,7 +568,7 @@ D04_GRAFFAPARTMENTBACK4-11=Здійснилося? І де ж ти сховав 
 
 # Graff
 ### Ahhh, you're stupid!
-D04_GRAFFAPARTMENTBACK4-12=А-а, ти дурний!
+D04_GRAFFAPARTMENTBACK4-12=А-ах, ти дурненький!
 
 
 # Ott
@@ -578,17 +578,17 @@ D04_GRAFFAPARTMENTBACK4-13=Ха-ха!
 
 # Ott
 ### Incidentally, I learned the same thing too. What are the odds it happened to both of us on the same day?...
-D04_GRAFFAPARTMENTBACK4-14=До речі, я теж дізнався про це саме. Який шанс, що це сталося з нами обома одного дня...?
+D04_GRAFFAPARTMENTBACK4-14=До речі, я теж сьогодні про це дізнався. Який шанс, що це сталося з нами в один день...?
 
 
 # Ott
 ### Well...the day is far from over. Anything you wanna do?
-D04_GRAFFAPARTMENTBACK4-15=Ну... день ще далеко не закінчився. Щось хочеш зробити?
+D04_GRAFFAPARTMENTBACK4-15=Ну... день ще не закінчився. Хочеш щось зробити?
 
 
 # Graff
 ### You know...I've been thinking.
-D04_GRAFFAPARTMENTBACK4-16=Знаєш... я думав.
+D04_GRAFFAPARTMENTBACK4-16=Знаєш... я тут подумав.
 
 
 # Graff
@@ -604,12 +604,12 @@ D04_GRAFFAPARTMENTBACK4-18=Знаю. <col=BLUE>Безхвосте Різдво</
 
 # Graff
 ### This whole tradition is rotten.
-D04_GRAFFAPARTMENTBACK4-19=Уся ця традиція гнила.
+D04_GRAFFAPARTMENTBACK4-19=Уся ця традиція - гнила.
 
 
 # Graff
 ### Earlier today I helped an Untail believer set up her stall.
-D04_GRAFFAPARTMENTBACK4-20=Ще сьогодні я допомагав вірянці Безхвостого розставити її прилавок.
+D04_GRAFFAPARTMENTBACK4-20=Сьогодні я допомагав вірянці Безхвостого встановити прилавок.
 
 
 # Graff
@@ -619,7 +619,7 @@ D04_GRAFFAPARTMENTBACK4-21=Я сфотографував. Дивись!
 
 # Ott
 ### Wow! That is real pretty. I've never seen anything like it!
-D04_GRAFFAPARTMENTBACK4-22=Вау! Це справді гарно. Я ніколи такого не бачив!
+D04_GRAFFAPARTMENTBACK4-22=Вау! Справді гарно. Я ніколи такого не бачив!
 
 
 # Graff
@@ -634,12 +634,12 @@ D04_GRAFFAPARTMENTBACK4-24=Серйозно?! І як ти пропонуєш ц
 
 # Ott
 ### We can't afford to buy all that stuff...
-D04_GRAFFAPARTMENTBACK4-25=Ми не можемо собі дозволити купити все це...
+D04_GRAFFAPARTMENTBACK4-25=Ми не можемо собі дозволити все це купити...
 
 
 # Graff
 ### Well...I've got some ideas!
-D04_GRAFFAPARTMENTBACK4-26=Ну... у мене є ідеї!
+D04_GRAFFAPARTMENTBACK4-26=Ну... у мене є кілька ідей!
 
 
 # Graff
@@ -649,7 +649,7 @@ D04_GRAFFAPARTMENTBACK4-27=Ну ж бо, буде весело!
 
 # Ott
 ### Yeah!
-D04_GRAFFAPARTMENTBACK4-28=Ага!
+D04_GRAFFAPARTMENTBACK4-28=Так!
 
 
 #----------------------------------------------------
@@ -666,12 +666,12 @@ D04_GRAFFAPARTMENTBACK5-2=Ми зібрали мотлох і вирішили �
 
 # Graff
 ### With a bunch of bottle caps and wires, we made some improvised garlands.
-D04_GRAFFAPARTMENTBACK5-3=З купи пляшкових кришок і дротів ми зробили імпровізовані гірлянди.
+D04_GRAFFAPARTMENTBACK5-3=З купи кришок і дротів ми зробили імпровізовані гірлянди.
 
 
 # Graff
 ### With old lightbulbs and strings, we had balls to hang on our future pine tree.
-D04_GRAFFAPARTMENTBACK5-4=Зі старих лампочок і шворок у нас вийшли кульки, щоб повісити на майбутню ялинку.
+D04_GRAFFAPARTMENTBACK5-4=Зі старих лампочок і шнурків у нас вийшли кульки, щоб повісити на майбутню ялинку.
 
 
 # Graff
@@ -688,7 +688,7 @@ D04_GRAFFAPARTMENTBACK5-6=Може, й не доведеться!
 # NB: Lexicon word in Ukrainian for "Tribot": "Трибот"
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott approached the carcass of an old Tribot.
-D04_GRAFFAPARTMENTBACK5-7=Отт підійшов до кістяка старого Трибота.
+D04_GRAFFAPARTMENTBACK5-7=Отт підійшов до каркасу старого Трибота.
 
 
 # Graff
@@ -703,11 +703,11 @@ D04_GRAFFAPARTMENTBACK5-9=Дивись!
 
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott took one of the spray paints he had given me for an art lesson earlier this year.
-D04_GRAFFAPARTMENTBACK5-10=Отт узяв одну з фарб-спреїв, які подарував мені на уроці малювання ще цього року.
+D04_GRAFFAPARTMENTBACK5-10=Отт узяв одну з фарб-спреїв, які подарував мені на уроці малювання цього року.
 
 # Graff
 ### He painted it green from head to toe.
-D04_GRAFFAPARTMENTBACK5-11=Він пофарбував його в зелений згори донизу.
+D04_GRAFFAPARTMENTBACK5-11=Він пофарбував його в зелений колір згори донизу.
 
 
 # Graff
@@ -722,12 +722,12 @@ D04_GRAFFAPARTMENTBACK5-13=Далі ми повтикали палички в р
 
 # Graff
 ### Thankfully, the internal components have been already removed, so it was light enough to carry around!
-D04_GRAFFAPARTMENTBACK5-14=На щастя, внутрішні деталі вже були вилучені, тож воно було досить легким, щоб його носити!
+D04_GRAFFAPARTMENTBACK5-14=На щастя, внутрішні деталі вже були вилучені, тож каркас був досить легким, щоб його носити!
 
 
 # Ott
 ### Oh, got another idea!
-D04_GRAFFAPARTMENTBACK5-15=О, ще одна ідея!
+D04_GRAFFAPARTMENTBACK5-15=О, ще ідея!
 
 
 # Ott
@@ -763,12 +763,12 @@ D04_GRAFFAPARTMENTBACK6-1=Так ми поралися цілу годину.
 
 # Graff
 ### It was one of the happiest moments of my life.
-D04_GRAFFAPARTMENTBACK6-2=Це була одна з найщасливіших митей мого життя.
+D04_GRAFFAPARTMENTBACK6-2=Це був один із найщасливіших моментів мого життя.
 
 
 # Graff
 ### How ironic that it came right after one of the worst.
-D04_GRAFFAPARTMENTBACK6-3=Яка іронія, що вона прийшла одразу після однієї з найгірших.
+D04_GRAFFAPARTMENTBACK6-3=Яка іронія, що він стався одразу після одного з найгірших.
 
 
 # Graff
@@ -795,7 +795,7 @@ D04_GRAFFAPARTMENTBACK6B-2=Гей, малеча, що ви робите з ус�
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### Brok! You're back!
-D04_GRAFFAPARTMENTBACK6B-3=Брок! Ти повернувся!
+D04_GRAFFAPARTMENTBACK6B-3=Броку! Ти повернувся!
 
 
 # Graff
@@ -811,12 +811,12 @@ D04_GRAFFAPARTMENTBACK6B-5=Хвостате... що?
 
 # Ott
 ### Ah, just let us set up everything.
-D04_GRAFFAPARTMENTBACK6B-6=А, дайте нам усе розставити.
+D04_GRAFFAPARTMENTBACK6B-6=А, дозвольте нам усе розставити.
 
 
 # Ott
 ### Oh no! That reminds me!...
-D04_GRAFFAPARTMENTBACK6B-7=Ой лишенько! Я ж згадав...!
+D04_GRAFFAPARTMENTBACK6B-7=Ой-ой! Я згадав...!
 
 
 # Ott
@@ -836,7 +836,7 @@ D04_GRAFFAPARTMENTBACK6B-10=Що...?
 
 # Graff
 ### You mean...you actually...?!
-D04_GRAFFAPARTMENTBACK6B-11=Ти хочеш сказати... ти справді...?!
+D04_GRAFFAPARTMENTBACK6B-11=Хочеш сказати... ти справді...?!
 
 
 # Brok
@@ -852,13 +852,13 @@ D04_GRAFFAPARTMENTBACK6B-13=З потрібним інструментом це 
 
 # Brok
 ### Well, it's a temporary fix, but good enough for now.
-D04_GRAFFAPARTMENTBACK6B-14=Ну, це тимчасово, але наразі цілком згодиться.
+D04_GRAFFAPARTMENTBACK6B-14=Ну, це тимчасове рішення, але наразі цілком згодиться.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff...I don't know what to say!
-D04_GRAFFAPARTMENTBACK6B-15=Граффе... я не знаю, що сказати!
+D04_GRAFFAPARTMENTBACK6B-15=Граффе... я й не знаю, що сказати!
 
 
 # Graff
@@ -881,7 +881,7 @@ D04_GRAFFAPARTMENTBACK6B-18=Нема за що.
 # Brok
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Erm, friend-of-Graff?
-D04_GRAFFAPARTMENTBACK6B-19=Ем... друг Граффа?
+D04_GRAFFAPARTMENTBACK6B-19=Е-е... друже Граффа?
 
 
 # Ott
@@ -915,7 +915,7 @@ D04_GRAFFAPARTMENTBACK7-1=З допомогою Брока ми зайшли щ�
 
 # Graff
 ### We made plenty more to decorate the hall and the front of our building.
-D04_GRAFFAPARTMENTBACK7-2=Ми зробили ще багато чого, щоб прикрасити хол і вхід до нашого будинку.
+D04_GRAFFAPARTMENTBACK7-2=Ми зробили ще багато чого, щоб прикрасити коридор і вхід до нашого будинку.
 
 
 # Graff
@@ -930,7 +930,7 @@ D04_GRAFFAPARTMENTBACK7-4=Готово!
 
 # Brok
 ### Great job, kiddos! This is wonderful!
-D04_GRAFFAPARTMENTBACK7-5=Молодці, малеча! Це чудово!
+D04_GRAFFAPARTMENTBACK7-5=Молодці, малеча! Просто чудово!
 
 
 # Brok
@@ -940,7 +940,7 @@ D04_GRAFFAPARTMENTBACK7-6=Ну, не знаю, як ви, а я вже трох�
 
 # Graff
 ### Unfortunately, it's not like we...
-D04_GRAFFAPARTMENTBACK7-7=На жаль, не сказати, що ми...
+D04_GRAFFAPARTMENTBACK7-7=На жаль, ми не...
 
 
 ### (Knock, knock)
@@ -979,12 +979,12 @@ D04_GRAFFAPARTMENTBACK8-5=Який смачнючий запах!
 
 # Nela
 ### I prepared too many roasted bugs yesterday. With the leak, we had no time to eat properly.
-D04_GRAFFAPARTMENTBACK8-6=Учора я наготувала забагато смажених комах. Через протікання нам не було коли поїсти як слід.
+D04_GRAFFAPARTMENTBACK8-6=Учора я наготувала забагато смажених комах. Через протікання нам не було часу поїсти як слід.
 
 
 # Nela
 ### Plus some dessert. I hope you like Appolze pie?
-D04_GRAFFAPARTMENTBACK8-7=А ще десерт. Сподіваюся, ви любите Аползовий пиріг?
+D04_GRAFFAPARTMENTBACK8-7=А ще є десерт. Сподіваюся, вам до вподоби Аползовий пиріг?
 
 
 # Brok
@@ -1042,7 +1042,7 @@ D04_GRAFFAPARTMENTBACK8-17=Місця небагато, і стільців бр
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### That's the spirit, Brok!
-D04_GRAFFAPARTMENTBACK8-18=Ось це настрій, Броку!
+D04_GRAFFAPARTMENTBACK8-18=Так тримати, Броку!
 
 
 # Brok
@@ -1064,12 +1064,12 @@ D04_GRAFFAPARTMENTBACK9-2=Ми по черзі розповідали істор
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott chose to explain how the best part of his day was helping a robot and a dying man at the Border Post.
-D04_GRAFFAPARTMENTBACK9-3=Отт вирішив розповісти, що найкращим у його дні було допомогти роботу й помираючому чоловікові на прикордонному посту.
+D04_GRAFFAPARTMENTBACK9-3=Отт вирішив розповісти, як найкращими частинами його дня були допомога боту та зустріч з помираючим чоловіком на прикордонному посту.
 
 
 # Ott
 ### I just realized he's homeless now.
-D04_GRAFFAPARTMENTBACK9-4=Я щойно збагнув, що тепер він бездомний.
+D04_GRAFFAPARTMENTBACK9-4=Я щойно збагнув, що тепер він безхатько.
 
 
 # Ott
@@ -1094,12 +1094,12 @@ D04_GRAFFAPARTMENTBACK9-8=Надію!
 
 # Graff
 ### I'll make sure to send a wish his way, if it helps.
-D04_GRAFFAPARTMENTBACK9-9=Я обов'язково спрямую йому бажання, якщо це допоможе.
+D04_GRAFFAPARTMENTBACK9-9=Я побажаю йому всього хорошого, сподіваюся, що це допоможе.
 
 
 # Ott
 ### We can do one together. Always worth a try!
-D04_GRAFFAPARTMENTBACK9-10=Можемо загадати одне разом. Спробувати завжди варто!
+D04_GRAFFAPARTMENTBACK9-10=Можемо загадати це бажання разом. Спробувати варто!
 
 
 #----------------------------------------------------
@@ -1116,12 +1116,11 @@ D04_GRAFFAPARTMENTBACK9_NEW_ALT-2=Ми по черзі ділилися істо
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott chose to talk about how the best part of his day was helping a robot, but also how he regretted not helping a dying man at the Border Post.
-D04_GRAFFAPARTMENTBACK9_NEW_ALT-3=Отт вирішив розповісти, що найкращим у його дні було допомогти роботу, але зізнався, що шкодує, бо не допоміг помираючому чоловікові на прикордонному посту.
-
+D04_GRAFFAPARTMENTBACK9_NEW_ALT-3=Отт вирішив розповісти, як найкращою частиною його дня була допомога боту на прикордонному посту. Але він зізнався, що шкодує, бо не допоміг помираючому чоловікові.
 
 # Clint
 ### I'm disappointed, son.
-D04_GRAFFAPARTMENTBACK9_NEW_ALT-4=Я розчарований, сину.
+D04_GRAFFAPARTMENTBACK9_NEW_ALT-4=Я розчарований, синку.
 
 
 # Ott
@@ -1141,7 +1140,7 @@ D04_GRAFFAPARTMENTBACK9_NEW_ALT-7=Неважливо, великий ти чи �
 
 # Ott
 ### I understand... and I'll pray for his safety.
-D04_GRAFFAPARTMENTBACK9_NEW_ALT-8=Я зрозумів... і молитимуся за його безпеку.
+D04_GRAFFAPARTMENTBACK9_NEW_ALT-8=Я зрозумів... молитимуся за його безпеку.
 
 
 #----------------------------------------------------
@@ -1154,7 +1153,7 @@ D04_GRAFFAPARTMENTBACK10-1=Я вирішив наслідувати Отта й 
 
 # Graff
 ### At the mention of that name, everyone thought I was crazy for helping him.
-D04_GRAFFAPARTMENTBACK10-2=Щойно прозвучало це ім'я, усі вирішили, що я божевільний, раз допоміг йому.
+D04_GRAFFAPARTMENTBACK10-2=Щойно усі це почули, вони вирішили, що я божевільний, бо допоміг йому.
 
 
 # Graff
@@ -1174,7 +1173,7 @@ D04_GRAFFAPARTMENTBACK10-5=Цього особливого дня нам обо�
 
 # Graff
 ### Even if we didn't earn money from them, we got a different, intangible reward.
-D04_GRAFFAPARTMENTBACK10-6=Навіть якщо ми на них не заробили, ми отримали іншу, незриму винагороду.
+D04_GRAFFAPARTMENTBACK10-6=Навіть якщо ми на них не заробили, ми отримали іншу, невидиму винагороду.
 
 
 # Brok
@@ -1235,12 +1234,12 @@ D04_GRAFFAPARTMENTBACK10_NEW_ALT-8=І я за це вдячний, але це �
 # NB: Lexicon word in Ukrainian for "Squealers": "Верескуни"
 # NB: Lexicon word in Ukrainian for "Squealer": "Верескун"
 ### Who cares! He's just one of many Squealers.
-D04_GRAFFAPARTMENTBACK10_NEW_ALT-9=Яка різниця! Він лише один із багатьох Верескунів.
+D04_GRAFFAPARTMENTBACK10_NEW_ALT-9=Яка різниця! Він лише один із безлічі Верескунів.
 
 
 # Brok
 ### My boy, we're going to have a serious talk.
-D04_GRAFFAPARTMENTBACK10_NEW_ALT-10=Мій хлопче, у нас буде серйозна розмова.
+D04_GRAFFAPARTMENTBACK10_NEW_ALT-10=Хлопче, у нас буде серйозна розмова.
 
 
 #----------------------------------------------------
@@ -1299,7 +1298,7 @@ D04_GRAFFAPARTMENTBACK11-3=Усі ми, самі того не усвідомл�
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### I started to notice Ott had been recording videos of our private celebration.
-D04_GRAFFAPARTMENTBACK11-4=Я почав помічати, що Отт знімав відео нашого приватного святкування.
+D04_GRAFFAPARTMENTBACK11-4=Я помітив, що Отт знімав відео нашого приватного святкування.
 
 
 # Graff
@@ -1310,12 +1309,12 @@ D04_GRAFFAPARTMENTBACK11-5=Раптом він вимкнув телефон, і
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff. It's time.
-D04_GRAFFAPARTMENTBACK11-6=Граффе. Час.
+D04_GRAFFAPARTMENTBACK11-6=Граффе. Вже час.
 
 
 # Ott
 ### We owe the truth to our parents.
-D04_GRAFFAPARTMENTBACK11-7=Ми маємо сказати батькам правду.
+D04_GRAFFAPARTMENTBACK11-7=Ми мусимо сказати батькам правду.
 
 
 # Graff
@@ -1446,7 +1445,7 @@ D04_GRAFFAPARTMENTBACK11-31=Гей, я вчинив би так само.
 
 # Clint
 ### Come on, give a hug to your old dad!
-D04_GRAFFAPARTMENTBACK11-32=Давай, обійми свого старого тата!
+D04_GRAFFAPARTMENTBACK11-32=Давай, обійми свого старого!
 
 
 # Ott
@@ -1537,12 +1536,12 @@ D04_GRAFFAPARTMENTBACK12-9=Клей? Що саме ти зробив?
 
 # Klay
 ### ...the right thing, I hope.
-D04_GRAFFAPARTMENTBACK12-10=...сподіваюся, правильно.
+D04_GRAFFAPARTMENTBACK12-10=...сподіваюся, правильну річ.
 
 
 # Director
 ### Let's just say, I have a better understanding of the situation from earlier today.
-D04_GRAFFAPARTMENTBACK12-11=Скажімо так: тепер я краще розумію ситуацію, що сталася сьогодні раніше.
+D04_GRAFFAPARTMENTBACK12-11=Скажімо так: тепер я краще розумію ситуацію, що сталася сьогодні.
 
 
 # Director
@@ -1557,7 +1556,7 @@ D04_GRAFFAPARTMENTBACK12-13=Хоча це й сталося не так, як з
 
 # Director
 ### Therefore, I shall grant you an exception.
-D04_GRAFFAPARTMENTBACK12-14=Тож я надаю вам виняток.
+D04_GRAFFAPARTMENTBACK12-14=Тож я зроблю для вас виняток.
 
 
 # Director
@@ -1568,7 +1567,7 @@ D04_GRAFFAPARTMENTBACK12-15=Ви можете продовжити навчан�
 
 # Ott
 ### For real?!
-D04_GRAFFAPARTMENTBACK12-16=Серйозно?!
+D04_GRAFFAPARTMENTBACK12-16=Справді?!
 
 
 # Klay
@@ -1588,22 +1587,22 @@ D04_GRAFFAPARTMENTBACK12-19=Дякую...
 
 # Graff
 ### I...want this chance.
-D04_GRAFFAPARTMENTBACK12-20=Я... хочу цього шансу.
+D04_GRAFFAPARTMENTBACK12-20=Я... хочу цей шанс.
 
 
 # Director
 ### It won't be easy though. You're not done yet.
-D04_GRAFFAPARTMENTBACK12-21=Але буде нелегко. Ви ще не закінчили.
+D04_GRAFFAPARTMENTBACK12-21=Але це буде нелегко. Ваше навчання ще не завершено.
 
 
 # Clint
 ### Hey, Robot Madam, can you really bend the rules that easily?
-D04_GRAFFAPARTMENTBACK12-22=Гей, Пані Робот, невже ви так просто гнете правила?
+D04_GRAFFAPARTMENTBACK12-22=Гей, пані робот, невже ви так просто можете порушити правила?
 
 
 # Director
 ### No rule was bent. It's solely about the interpretation.
-D04_GRAFFAPARTMENTBACK12-23=Жодного правила не гнули. Усе виключно в інтерпретації.
+D04_GRAFFAPARTMENTBACK12-23=Жодного правила не було порушено. Усе виключно в інтерпретації.
 
 
 # Director
@@ -1638,12 +1637,12 @@ D04_GRAFFAPARTMENTBACK12-29=У всьому.
 
 # Director
 ### Only time will tell.
-D04_GRAFFAPARTMENTBACK12-30=Покаже час.
+D04_GRAFFAPARTMENTBACK12-30=Лише час покаже.
 
 
 # Director
 ### Now, we're not going to be a bother much longer.
-D04_GRAFFAPARTMENTBACK12-31=А тепер ми вас довго не обтяжуватимемо.
+D04_GRAFFAPARTMENTBACK12-31=Ну що ж, ми не будемо вам довго заважати.
 
 
 # Ott
@@ -1663,7 +1662,7 @@ D04_GRAFFAPARTMENTBACK12-34=Ви обоє.
 
 # Klay
 ### Urgh. You guys are way too corny and smelly in here.
-D04_GRAFFAPARTMENTBACK12-35=Фу. Ви тут надто вже солодкаві й смердючі.
+D04_GRAFFAPARTMENTBACK12-35=Фу. Ви тут вже надто солодкі й смердючі.
 
 
 # Klay
@@ -1679,12 +1678,12 @@ D04_GRAFFAPARTMENTBACK12-37=Не хвилюйся! Я дам тобі гарни
 # Brok
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff!...Don't disrespect this scrawny lion boy.
-D04_GRAFFAPARTMENTBACK12-38=Граффе...! Не зневажай цього кощавого левонька.
+D04_GRAFFAPARTMENTBACK12-38=Граффе...! Не зневажай цього худорлявого хлопчика-пуму.
 
 
 # Klay
 ### Scrawny?! I'll show you scrawny!...
-D04_GRAFFAPARTMENTBACK12-39=Кощавий?! Я тобі покажу кощавого...!
+D04_GRAFFAPARTMENTBACK12-39=Худорлявий?! Я тобі зараз покажу худорлявого...!
 
 
 # Graff
@@ -1695,13 +1694,13 @@ D04_GRAFFAPARTMENTBACK12-40=Ой, та годі! У тебе немає жодн
 
 # Klay
 ### Hmmph! Just you wait...
-D04_GRAFFAPARTMENTBACK12-41=Хмф! Ну, постривай...
+D04_GRAFFAPARTMENTBACK12-41=Гм-мф! Ну, постривай...
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Klay": "Клей"
 ### Klay. You are factually a scrawny mountain lion.
-D04_GRAFFAPARTMENTBACK12-42=Клею. Ти, фактично, кощава пума.
+D04_GRAFFAPARTMENTBACK12-42=Клею. Ти, фактично, худорлява пума.
 
 
 # Klay
@@ -1722,7 +1721,7 @@ D04_GRAFFAPARTMENTBACK13-2=А коли все було сказано й зро�
 
 # Ott
 ### This was great.
-D04_GRAFFAPARTMENTBACK13-3=Було чудово.
+D04_GRAFFAPARTMENTBACK13-3=Це було чудово.
 
 
 # Graff
@@ -1742,7 +1741,7 @@ D04_GRAFFAPARTMENTBACK13-6=(Зітхання) Шкода тебе розчаро
 
 # Brok
 ### It's not like anyone could generate snow at will.
-D04_GRAFFAPARTMENTBACK13-7=Не те щоб хтось міг створювати сніг на бажання.
+D04_GRAFFAPARTMENTBACK13-7=Не те щоб хтось міг створювати сніг за бажанням.
 
 
 # Graff
@@ -1763,17 +1762,17 @@ D04_GRAFFAPARTMENTBACK13-10=Ну, мабуть, Шей могла б. Вона �
 
 # Brok
 ### Hey, wait...maybe we can after all!
-D04_GRAFFAPARTMENTBACK13-11=Гей, стривай... може, ми все-таки зможемо!
+D04_GRAFFAPARTMENTBACK13-11=Гей, стривайте... може, нам все-таки вдасться!
 
 
 # Brok
 ### The gun!
-D04_GRAFFAPARTMENTBACK13-12=Пістолет...!
+D04_GRAFFAPARTMENTBACK13-12=Пістолет!
 
 
 # Graff
 ### What gun?
-D04_GRAFFAPARTMENTBACK13-13=Який пістолет...?
+D04_GRAFFAPARTMENTBACK13-13=Який пістолет?
 
 
 # Brok
@@ -1795,13 +1794,13 @@ D04_GRAFFAPARTMENTBACK14-1=Брок дістав велику зброю, схо
 
 # Graff
 ### We all followed him as he picked the mattress up, only to watch him tear a hole in it.
-D04_GRAFFAPARTMENTBACK14-2=Ми всі пішли за ним, коли він підняв матрац, і лише дивилися, як він прорвав у ньому дірку.
+D04_GRAFFAPARTMENTBACK14-2=Ми всі пішли за ним, коли він підняв матрац, і дивились, як він прорвав у ньому дірку.
 
 
 #----------------------------------------------------
 # Graff
 ### Whoa! Hey, you're destroying it!
-D04_GRAFFAPARTMENTBACK14B-1=Ого! Гей, ти його псуєш!
+D04_GRAFFAPARTMENTBACK14B-1=О! Гей, ти його псуєш!
 
 
 # Brok
@@ -1822,7 +1821,7 @@ D04_GRAFFAPARTMENTBACK14C-1=...!
 
 # Brok
 ### That actually worked!
-D04_GRAFFAPARTMENTBACK14C-2=Це справді спрацювало!
+D04_GRAFFAPARTMENTBACK14C-2=Справді спрацювало!
 
 
 # Brok
@@ -1832,17 +1831,17 @@ D04_GRAFFAPARTMENTBACK14C-3=Це... це просто як сніг!
 
 # Graff
 ### The particles fell onto us, gently, as though time itself had begun to move in slow motion.
-D04_GRAFFAPARTMENTBACK14C-4=Частинки лагідно опадали на нас, ніби сам час почав рухатися в уповільненому темпі.
+D04_GRAFFAPARTMENTBACK14C-4=Частинки лагідно опадали над нами, ніби сам час почав рухатися в уповільненому темпі.
 
 
 # Ott
 ### Wow!
-D04_GRAFFAPARTMENTBACK14C-5=Вау!
+D04_GRAFFAPARTMENTBACK14C-5=Ого!
 
 
 # Brok
 ### Well, it's not exactly the same, not as cold or...
-D04_GRAFFAPARTMENTBACK14C-6=Ну, це не зовсім те саме, не такий холодний і...
+D04_GRAFFAPARTMENTBACK14C-6=Ну, це не зовсім те саме, він не такий холодний і...
 
 
 # Graff
@@ -1853,7 +1852,7 @@ D04_GRAFFAPARTMENTBACK14C-7=Тихо, Брок.
 
 # Graff
 ### Let me...let's just enjoy this.
-D04_GRAFFAPARTMENTBACK14C-8=Дай... давай просто насолодимося цим.
+D04_GRAFFAPARTMENTBACK14C-8=Дозволь... ми насолодимося цим.
 
 
 # Graff
@@ -1864,18 +1863,18 @@ D04_GRAFFAPARTMENTBACK14C-9=Отт узяв телефон і почав зні�
 
 # Klay
 ### Mom. Should we tell'em?...
-D04_GRAFFAPARTMENTBACK14C-10=Мамо. Може, їм сказати...?
+D04_GRAFFAPARTMENTBACK14C-10=Мамо. Може, скажемо їм...?
 
 
 # Director
 ### Not yet.
-D04_GRAFFAPARTMENTBACK14C-11=Ще ні.
+D04_GRAFFAPARTMENTBACK14C-11=Ще зарано.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### The Slums deserve to experience it, too.
-D04_GRAFFAPARTMENTBACK14C-12=Нетрі теж заслуговують пережити це.
+D04_GRAFFAPARTMENTBACK14C-12=Нетрі теж заслуговують це відчути.
 
 
 #----------------------------------------------------
@@ -1897,7 +1896,7 @@ D04_GRAFFAPARTMENTBACK15-3=...бракує ще однієї частини <col
 
 # Brok
 ### Explain?
-D04_GRAFFAPARTMENTBACK15-4=Пояснюй.
+D04_GRAFFAPARTMENTBACK15-4=Поясниш?
 
 
 # Graff
@@ -1907,7 +1906,7 @@ D04_GRAFFAPARTMENTBACK15-5=Подарунки!
 
 # Klay
 ### Hey, I already bought myself something.
-D04_GRAFFAPARTMENTBACK15-6=Гей, я вже собі дещо купив.
+D04_GRAFFAPARTMENTBACK15-6=Гей, я собі вже дещо купив.
 
 
 # Graff
@@ -1980,7 +1979,7 @@ D04_GRAFFAPARTMENTBACK15-19=Дуже тобі дякую.
 
 # Ott
 ### Maybe it can play games?
-D04_GRAFFAPARTMENTBACK15-20=Може, на ньому можна грати в ігри?
+D04_GRAFFAPARTMENTBACK15-20=А на ньому можна грати в ігри?
 
 
 # Ott
@@ -1996,7 +1995,7 @@ D04_GRAFFAPARTMENTBACK15-22=Звісно!
 
 # Clint
 ### I see...
-D04_GRAFFAPARTMENTBACK15-23=Розумію...
+D04_GRAFFAPARTMENTBACK15-23=Зрозуміло...
 
 
 # Clint
@@ -2006,7 +2005,7 @@ D04_GRAFFAPARTMENTBACK15-24=Синку, я тобі теж такий куплю
 
 # Ott
 ### Really? You would?!
-D04_GRAFFAPARTMENTBACK15-25=Справді? Ти б купив?!
+D04_GRAFFAPARTMENTBACK15-25=Справді? Ти це зробиш?!
 
 
 # Clint
@@ -2017,7 +2016,7 @@ D04_GRAFFAPARTMENTBACK15-26=Не сьогодні, але...
 # Clint
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### If you keep working hard, it's a promise. Consider this a late <col=BOLD>Natal Tail</col> gift to you.
-D04_GRAFFAPARTMENTBACK15-27=Якщо й далі старанно працюватимеш - обіцяю. Вважай, це твій запізнілий подарунок до <col=BOLD>Хвостатого Різдва</col>.
+D04_GRAFFAPARTMENTBACK15-27=Якщо й далі старанно працюватимеш - обіцяю. Вважай, це буде твій пізній подарунок до <col=BOLD>Хвостатого Різдва</col>.
 
 
 # Graff
@@ -2038,7 +2037,7 @@ D04_GRAFFAPARTMENTBACK15-30=Але... тату.
 
 # Ott
 ### If you have to use that money for something more important, that's okay.
-D04_GRAFFAPARTMENTBACK15-31=Якщо тобі доведеться витратити ті гроші на щось важливіше, то все гаразд.
+D04_GRAFFAPARTMENTBACK15-31=Якщо тобі треба буде витратити ті гроші на щось важливіше, то все гаразд.
 
 
 # Clint
@@ -2107,7 +2106,7 @@ D04_GRAFFAPARTMENTBACK16-10=Я певен, ти з нас найбільше в�
 
 # Director
 ### I cannot deny that.
-D04_GRAFFAPARTMENTBACK16-11=Я не можу цього заперечити.
+D04_GRAFFAPARTMENTBACK16-11=Не можу цього заперечити.
 
 
 # Klay
@@ -2132,17 +2131,17 @@ D04_GRAFFAPARTMENTBACK16-15=Дякую, мабуть...
 
 # Graff
 ### Holy...did I really hear what I think I did?
-D04_GRAFFAPARTMENTBACK16-16=Оце так... я справді почув те, що мені здалося?
+D04_GRAFFAPARTMENTBACK16-16=Оце так... я справді це почув, чи мені здалося?
 
 
 # Ott
 ### I heard it too!
-D04_GRAFFAPARTMENTBACK16-17=Я теж це почув!
+D04_GRAFFAPARTMENTBACK16-17=Я теж почув!
 
 
 # Klay
 ### It's called being polite, you dummies.
-D04_GRAFFAPARTMENTBACK16-18=Це називається ввічливістю, дурні.
+D04_GRAFFAPARTMENTBACK16-18=Це називається "ввічливість", дурні.
 
 
 # Klay
@@ -2177,7 +2176,7 @@ D04_GRAFFAPARTMENTBACK16-24=Гаразд, годі. Я зрозумів.
 
 # Klay
 ### After all, my natural scent is amazing. Don't need this.
-D04_GRAFFAPARTMENTBACK16-25=Зрештою, мій природний запах чудовий. Не потребую цього.
+D04_GRAFFAPARTMENTBACK16-25=Зрештою, мій природний запах чудовий. Я цього не потребую.
 
 
 # Graff
@@ -2204,7 +2203,7 @@ D04_GRAFFAPARTMENTBACK16-29=Щиро дякую, Клею!
 
 # Klay
 ### ...I'm outta here.
-D04_GRAFFAPARTMENTBACK16-30=...я йду.
+D04_GRAFFAPARTMENTBACK16-30=...я йду звідси.
 
 
 # Director
@@ -2224,30 +2223,30 @@ D04_GRAFFAPARTMENTBACK16-33=...
 
 # Graff
 ### He loves that piggybank.
-D04_GRAFFAPARTMENTBACK16-34=Він любить ту скарбничку.
+D04_GRAFFAPARTMENTBACK16-34=Йому сподобалася та скарбничка.
 
 
 # Ott
 ### Sure does. Look how hard he was holding onto it!
-D04_GRAFFAPARTMENTBACK16-35=Ще б пак. Бачив, як міцно він її тримав!
+D04_GRAFFAPARTMENTBACK16-35=Ще б пак. Бачив, як міцно він її тримав?
 
 
 #----------------------------------------------------
 # Graff
 ### After they left, we continued the improvised gifting.
-D04_GRAFFAPARTMENTBACK17-1=Після їхнього відходу ми продовжили імпровізоване дарування.
+D04_GRAFFAPARTMENTBACK17-1=Після того, як вони пішли, ми продовжили імпровізований обмін подарунками.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Among other things, I gave Ott a poster of the MasterTweaks. We were both fans of this musical group.
-D04_GRAFFAPARTMENTBACK17-2=Зокрема, я подарував Отту плакат "МастерТвікс". Ми обидва були фанами цього музичного гурту.
+D04_GRAFFAPARTMENTBACK17-2=Зокрема, я подарував Оттові плакат "МастерТвікс". Ми обидва були фанатами цього музичного гурту.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### I didn't really have anything to give to Brok, but he said he only wanted to see me happy.
-D04_GRAFFAPARTMENTBACK17-3=Мені не було чого подарувати Броку, але він сказав, що хоче лише бачити мене щасливим.
+D04_GRAFFAPARTMENTBACK17-3=Мені не було чого подарувати Брокові, але він сказав, що лише хоче бачити мене щасливим.
 
 
 # Graff
@@ -2258,7 +2257,7 @@ D04_GRAFFAPARTMENTBACK17-4=Я все одно щось йому знайду н�
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### We were going to call it an evening and Ott was leaving with his parents.
-D04_GRAFFAPARTMENTBACK17-5=Ми вже збиралися завершувати вечір, і Отт ішов додому з батьками.
+D04_GRAFFAPARTMENTBACK17-5=Ми вже збиралися завершувати вечір, і Отт хотів піти додому з батьками.
 
 
 #----------------------------------------------------
@@ -2269,7 +2268,7 @@ D04_GRAFFAPARTMENTBACK17B-1=Настала ніч, але вона прийшл�
 
 # Graff
 ### Curious inhabitants from our building noticed the bright decorations and were attracted like flies to a flame.
-D04_GRAFFAPARTMENTBACK17B-2=Цікаві мешканці нашого будинку помітили яскраві прикраси, і їх привабило, мов мух до світла.
+D04_GRAFFAPARTMENTBACK17B-2=Зацікавлені мешканці нашого будинку помітили яскраві прикраси, і їх привабило сюди, мов мух до світла.
 
 
 # Graff
@@ -2279,7 +2278,7 @@ D04_GRAFFAPARTMENTBACK17B-3=Тож ми якийсь час пояснювали
 
 # Graff
 ### Soon, people from the next block came to visit, and then more from further away.
-D04_GRAFFAPARTMENTBACK17B-4=Невдовзі прийшли люди з сусіднього будинку, а потім іще більше - здалеку.
+D04_GRAFFAPARTMENTBACK17B-4=Невдовзі прийшли люди з сусіднього будинку, а потім ще здалеку.
 
 
 # Graff
@@ -2290,7 +2289,7 @@ D04_GRAFFAPARTMENTBACK17B-5=Зрештою вони зняли відео наш
 
 # Graff
 ### The word was spreading, going viral.
-D04_GRAFFAPARTMENTBACK17B-6=Звістка розходилася, ставала вірусною.
+D04_GRAFFAPARTMENTBACK17B-6=Звістка поширювалася, набираючи популярність.
 
 
 # Graff
@@ -2301,7 +2300,7 @@ D04_GRAFFAPARTMENTBACK17B-7=Ми з Оттом провели останні г�
 
 # Graff
 ### We gave silly tips for making the decorations, which folks eventually considered as a tutorial.
-D04_GRAFFAPARTMENTBACK17B-8=Ми давали безглузді поради щодо виготовлення прикрас, які зрештою сприйняли як посібник.
+D04_GRAFFAPARTMENTBACK17B-8=Ми давали безглузді поради щодо виготовлення прикрас, які зрештою інші сприйняли як посібник.
 
 
 # Graff
@@ -2312,7 +2311,7 @@ D04_GRAFFAPARTMENTBACK17B-9=В іншому відео ми використал
 
 # Graff
 ### Why sharing was important to us. How gifts to others were much more rewarding than keeping them to ourselves.
-D04_GRAFFAPARTMENTBACK17B-10=Чому для нас важливо ділитися. Як подарунки іншим приносять значно більше радості, ніж те, що тримаєш собі.
+D04_GRAFFAPARTMENTBACK17B-10=Чому нам так важливо ділитися і чому подарунки іншим приносять набагато більше радості, ніж речі, куплені для себе.
 
 
 # Graff
@@ -2323,7 +2322,7 @@ D04_GRAFFAPARTMENTBACK17B-11=Наступного дня наше відео з�
 # Graff
 # NB: Lexicon word in Ukrainian for "Slumer": "мешканець Нетрів / нетрівець"
 ### Slumer kids reproduced our decorations and soon the sector was filled with them.
-D04_GRAFFAPARTMENTBACK17B-12=Діти нетрівців відтворили наші прикраси, і невдовзі весь сектор був ними всіяний.
+D04_GRAFFAPARTMENTBACK17B-12=Діти-нетрівці відтворили наші прикраси, і невдовзі весь сектор був ними всіяний.
 
 
 # Graff
@@ -2334,13 +2333,13 @@ D04_GRAFFAPARTMENTBACK17B-13=Того дня більшість із тих, х�
 
 # Graff
 ### ...promising that the next year, they would get them something more personal.
-D04_GRAFFAPARTMENTBACK17B-14=...обіцяючи, що наступного року подарують їм щось особистіше.
+D04_GRAFFAPARTMENTBACK17B-14=...обіцяючи, що наступного року подарують їм щось більш особисте.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### Two days after, it was the whole Slums. Our video was reaching hundreds of thousands of views.
-D04_GRAFFAPARTMENTBACK17B-15=За два дні - це були вже всі Нетрі. Наше відео наближалося до сотень тисяч переглядів.
+D04_GRAFFAPARTMENTBACK17B-15=За два дні це охопило вже всі Нетрі. Наше відео наближалося до сотень тисяч переглядів.
 
 
 # Graff
@@ -2348,7 +2347,7 @@ D04_GRAFFAPARTMENTBACK17B-15=За два дні - це були вже всі Н
 # NB: Lexicon word in Ukrainian for "Drums": "Верхи"
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### Basically, the entire Slums population that was connected to the Triweb experienced it, and it started expanding to the Drums.
-D04_GRAFFAPARTMENTBACK17B-16=Загалом це пережило все населення Нетрів, підключене до Тривебу, і воно почало поширюватися на Верхи.
+D04_GRAFFAPARTMENTBACK17B-16=По суті, це свято відчуло усе населення Нетрів, підключене до Тривебу. Згодом воно почало поширюватися й на Верхи.
 
 
 # Graff
@@ -2365,7 +2364,7 @@ D04_GRAFFAPARTMENTBACK17B-18=Брок вирішив трохи часу пох�
 
 # Graff
 ### One kid or two accidentally swallowed some of the fibers.
-D04_GRAFFAPARTMENTBACK17B-19=Одна чи двоє дітей випадково ковтнули трохи волокон.
+D04_GRAFFAPARTMENTBACK17B-19=Одна-дві дитини випадково ковтнули трохи волокон.
 
 
 # Graff
@@ -2398,7 +2397,7 @@ D04_GRAFFAPARTMENTBACK17B-24=Пізніше Уряд зробив особлив
 # Graff
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### From now on, <col=BOLD>Natal Tail</col> would officially return.
-D04_GRAFFAPARTMENTBACK17B-25=Відтепер <col=BOLD>Хвостате Різдво</col> офіційно поверталося.
+D04_GRAFFAPARTMENTBACK17B-25=Відтепер <col=BOLD>Хвостате Різдво</col> офіційно повернулося.
 
 
 # Graff
@@ -2409,29 +2408,29 @@ D04_GRAFFAPARTMENTBACK17B-26=За умов: прикраси можна було
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### We'll see how well these rules would be followed, but in the mean time, Ott and I were pleased to be the ones who started all this.
-D04_GRAFFAPARTMENTBACK17B-27=Побачимо, як добре виконуватимуть ці правила, але тим часом ми з Оттом були раді, що все це почали саме ми.
+D04_GRAFFAPARTMENTBACK17B-27=Ми ще побачимо, як добре виконуються ці правила, але тим часом ми з Оттом були дуже раді, що стали початком всього цього.
 
 
 # Graff
 ### They also promoted Santail and sold disguises. Children were invited to make lists of wishes.
-D04_GRAFFAPARTMENTBACK17B-28=Вони також просували Сантахвоста й продавали костюми. Дітей запрошували складати списки бажань.
+D04_GRAFFAPARTMENTBACK17B-28=Вони також почали просувати Сантахвоста й продавали костюми. Дітей запрошували складати списки бажань.
 
 
 # Graff
 ### I was starting to get concerned that the commercial aspect would take over again.
-D04_GRAFFAPARTMENTBACK17B-29=Я почав хвилюватися, що знову переможе комерційний бік.
+D04_GRAFFAPARTMENTBACK17B-29=Я почав хвилюватися, що знову переможе комерційний бік свята.
 
 
 # Graff
 ### In addition, a spectacle was organized for everyone to see.
-D04_GRAFFAPARTMENTBACK17B-30=Крім того, організували видовище для всіх.
+D04_GRAFFAPARTMENTBACK17B-30=Крім того, вони організували видовище для всіх.
 
 
 #----------------------------------------------------
 # Graff
 # NB: Lexicon word in Ukrainian for "The Dome": "Купол"
 ### Our mesmerized gazes were directed to the dome, which was generating fake snow.
-D04_GRAFFAPARTMENTBACK17C-1=Наші зачаровані погляди звернулися до Купола, який генерував штучний сніг.
+D04_GRAFFAPARTMENTBACK17C-1=Наші зачаровані погляди звернулися до Купола, що генерував штучний сніг.
 
 
 # Graff
@@ -2458,7 +2457,7 @@ D04_GRAFFAPARTMENTBACK18-3=Так.
 
 # Brok
 ### It's real.
-D04_GRAFFAPARTMENTBACK18-4=Це справжній.
+D04_GRAFFAPARTMENTBACK18-4=Справжній.
 
 
 # Brok
@@ -2469,7 +2468,7 @@ D04_GRAFFAPARTMENTBACK18-5=Іде сніг.
 # Brok
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### Merry <col=BOLD>Natal Tail</col>, everyone.
-D04_GRAFFAPARTMENTBACK18-6=Веселого <col=BOLD>Хвостатого Різдва</col>, усі!
+D04_GRAFFAPARTMENTBACK18-6=Веселого <col=BOLD>Хвостатого Різдва</col>.
 
 
 #----------------------------------------------------

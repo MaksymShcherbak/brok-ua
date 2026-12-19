@@ -2136,7 +2136,7 @@ D01_SECTOR56X_2B-41=Як скажеш. Я особисто вірю.
 
 # Flower
 ### If you wish for something hard enough, it can happen.
-D01_SECTOR56X_2B-42=Якщо дуже чогось бажати, воно може здійснитися.
+D01_SECTOR56X_2B-42=Якщо дуже чогось забажаєш, воно може здійснитися.
 
 
 # Graff
