@@ -722,7 +722,7 @@ D03_SCHOOLEND7-20=Клею!
 
 # Ott
 ### No! Let him speak!
-D03_SCHOOLEND7-21=Ні! Хай говорить!
+D03_SCHOOLEND7-21=Ні! Хай він каже!
 
 
 # Klay
@@ -1088,7 +1088,7 @@ D03_OTTBORDERPOSTEND2-5=Конвой тримався до нього вприт
 
 # Tribotcop
 ### Citizen 451206770.
-D03_OTTBORDERPOSTEND2-6=Громадянин 451206770.
+D03_OTTBORDERPOSTEND2-6=Громадянине 451206770.
 
 
 # Tribotcop
@@ -1567,7 +1567,7 @@ D03_OTTBORDERPOSTEND6-24=Ніщо в цьому світі не буває аж 
 
 # Tramp
 ### Don't reject it entirely just based on this one incident.
-D03_OTTBORDERPOSTEND6-25=Не відкидай свою ідею цілком через один лише випадок.
+D03_OTTBORDERPOSTEND6-25=Не відкидай свою ідею через один лише поганий випадок.
 
 
 # Ott

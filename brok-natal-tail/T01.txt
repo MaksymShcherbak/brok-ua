@@ -158,7 +158,7 @@ D01_START2_NEW-2=(Мішані породи є дуже рідкісними в 
 D01_START2_NEW-3=(Ми знайомі вже кілька років.)
 
 ### (I consider him my...)
-D01_START2_NEW-4=(Я вважаю його своїм...)
+D01_START2_NEW-4=(Він мій...)
 
 #----------------------------------------------------
 # Graff
@@ -440,7 +440,7 @@ D01_START3-3=У нашому суспільстві важливо шанува�
 
 # Director
 ### It is a mark of your integration, and proof of your desire to combine your skills into a unified whole. The collective intelligence.
-D01_START3-4=Це ознака вашої інтеграції та доказ бажання поєднати свої навички в єдине ціле. Колективний інтелект.
+D01_START3-4=Це ознака вашої інтеграції, доказ бажання поєднати свої навички в єдине ціле. Колективний інтелект.
 
 
 # Director
@@ -478,7 +478,7 @@ D01_START3-11=(Добре, що вона не часто так верещить
 
 # Director
 ### As I was saying, you will be evaluated to ensure the proper execution of the celebration.
-D01_START3-12=Отже, як я й казала, щоб свято пройшло належним чином, ваша робота буде оцінена.
+D01_START3-12=Отже, щоб свято пройшло належним чином, ваша робота буде оцінена.
 
 
 # Director
@@ -792,7 +792,7 @@ D01_START3_NEW2_COMPLIMENT-5=Мінус 5 балів.
 
 # Graff
 ### But... but!...
-D01_START3_NEW2_COMPLIMENT-6=Але...але...!
+D01_START3_NEW2_COMPLIMENT-6=Але... але...!
 
 
 # Klay
@@ -889,7 +889,7 @@ D01_START_END2-1=Просто чудово. З усім, що останнім �
 
 # Ott
 ### Same for me, really...We have a bad leak from the rain storm yesterday.
-D01_START_END2-2=У мене так само... У нас сильно протікає вдома після вчорашньої зливи.
+D01_START_END2-2=Я теж... У нас вдома сильно протікає після вчорашньої зливи.
 
 
 # Ott
@@ -932,7 +932,7 @@ D01_START_END2-9=Це я так, щоб знати, який квартал Не
 
 # Klay
 ### Then it'll be my pleasure to not tell you.
-D01_START_END2-10=Тоді з радістю нічого тобі не казатиму.
+D01_START_END2-10=Тоді з радістю нічого не казатиму.
 
 
 # Bunnykid
@@ -1234,7 +1234,7 @@ D01_OUTSIDE2-9=(Кричить у слухавку)
 
 # Brok
 ### "O...kay?..."
-D01_OUTSIDE2-10="О...гаразд...?"
+D01_OUTSIDE2-10="...гаразд...?"
 
 
 ### (Hangs up)
@@ -2136,7 +2136,7 @@ D01_SECTOR56X_2B-41=Як скажеш. Я особисто вірю.
 
 # Flower
 ### If you wish for something hard enough, it can happen.
-D01_SECTOR56X_2B-42=Якщо дуже чогось забажаєш, воно може здійснитися.
+D01_SECTOR56X_2B-42=Якщо чогось щиро забажати, воно неодмінно здійсниться.
 
 
 # Graff

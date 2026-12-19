@@ -1563,7 +1563,7 @@ D02_MOUSE5-1=Чудово.
 
 # Graff
 ### I just broke the law, and earned absolutely nothing from it.
-D02_MOUSE5-2=Я щойно порушив закон і не отримав із цього анічогісінько.
+D02_MOUSE5-2=Я щойно порушив закон і не отримав із цього нічогісінько.
 
 
 # Graff

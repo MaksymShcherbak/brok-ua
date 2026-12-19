@@ -201,7 +201,7 @@ D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-1=Бажання...
 
 # Flower
 ### "If you wish for something hard enough, it can happen."
-D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-2="Якщо дуже чогось забажаєш, воно може здійснитися."
+D04_GRAFFAPARTMENTBACK1B_NEW_RATNEXT-2="Якщо чогось щиро забажати, воно неодмінно здійсниться."
 
 
 # Graff
@@ -553,7 +553,7 @@ D04_GRAFFAPARTMENTBACK4-8=Ага! Хочеш знати чому?
 
 # Graff
 ### It's silly, but...I've been told that if you wish for something hard enough, it can materialize.
-D04_GRAFFAPARTMENTBACK4-9=Це дурниця, але... мені казали, що якщо дуже чогось забажаєш, воно може здійснитися.
+D04_GRAFFAPARTMENTBACK4-9=Це дурниця, але... мені казали, що якщо чогось щиро забажати, воно неодмінно здійсниться.
 
 
 # Graff
@@ -1602,7 +1602,7 @@ D04_GRAFFAPARTMENTBACK12-22=Гей, пані робот, невже ви так 
 
 # Director
 ### No rule was bent. It's solely about the interpretation.
-D04_GRAFFAPARTMENTBACK12-23=Жодного правила не було порушено. Усе виключно в інтерпретації.
+D04_GRAFFAPARTMENTBACK12-23=Жодного правила не було порушено. Усе полягає в інтерпретації.
 
 
 # Director
@@ -1678,7 +1678,7 @@ D04_GRAFFAPARTMENTBACK12-37=Не хвилюйся! Я дам тобі гарни
 # Brok
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff!...Don't disrespect this scrawny lion boy.
-D04_GRAFFAPARTMENTBACK12-38=Граффе...! Не зневажай цього худорлявого хлопчика-пуму.
+D04_GRAFFAPARTMENTBACK12-38=Граффе...! Не зневажай цього худорлявого хлопчика.
 
 
 # Klay
