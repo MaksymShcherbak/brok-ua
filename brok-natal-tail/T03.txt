@@ -33,7 +33,7 @@
 # Graff
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 ### I was on my way to the Consciousness Center.
-D03_SCHOOLEND1-1=Я йшов до Центру Свідомості.
+D03_SCHOOLEND1-1=Я підходив до Центру Свідомості.
 
 
 # Graff
@@ -50,7 +50,7 @@ D03_SCHOOLEND1-3=Мамо!
 
 # Klay
 ### Hey, Mom! You need to listen to me.
-D03_SCHOOLEND1-4=Мамо! Ти мусиш мене вислухати.
+D03_SCHOOLEND1-4=Гей, мамо! Ти мусиш мене вислухати.
 
 
 # Klay
@@ -75,7 +75,7 @@ D03_SCHOOLEND1-8=Ні. Я не хочу.
 
 # Klay
 ### Just hear me out!
-D03_SCHOOLEND1-9=Та вислухай мене!
+D03_SCHOOLEND1-9=Просто вислухай мене!
 
 
 # Director
@@ -96,7 +96,7 @@ D03_SCHOOLEND1-12=Візьми цю таблетку.
 
 # Klay
 ### I won't! I don't need an antidepressant!
-D03_SCHOOLEND1-13=Не візьму! Мені не потрібен антидепресант!
+D03_SCHOOLEND1-13=Не візьму! Мені не потрібні антидепресанти!
 
 
 # Director
@@ -137,7 +137,7 @@ D03_SCHOOLEND1-20=...
 
 # Klay
 ### ...but I won't.
-D03_SCHOOLEND1-21=...але я не буду.
+D03_SCHOOLEND1-21=...але я її не прийматиму.
 
 
 #----------------------------------------------------
@@ -167,7 +167,7 @@ D03_SCHOOLEND2-1=Отт чомусь уже був там і їв за своє�
 
 # Graff
 ### He's told me that he runs fast, but now I believe it!
-D03_SCHOOLEND2-2=Він казав, що швидко бігає, але тепер я в це вірю!
+D03_SCHOOLEND2-2=Він казав, що швидко бігає, але тепер я в це справді вірю!
 
 
 # Graff
@@ -198,17 +198,17 @@ D03_SCHOOLEND3-2=Усе гаразд, Клею?
 
 # Klay
 ### Yep! All peachy! My job was amazing.
-D03_SCHOOLEND3-3=Ага! Усе чудово! Моя робота була неймовірна.
+D03_SCHOOLEND3-3=Ага! Усе супер! Моя робота була неймовірна.
 
 
 # Klay
 ### And I got myself a premium Musk of the Lynx Puurfume!
-D03_SCHOOLEND3-4=А ще я взяв собі преміальний парфюм "Мускус Рисі Мур-фюм"!
+D03_SCHOOLEND3-4=А ще я взяв собі преміальний мур-фюм "Мускус Рисі"!
 
 
 # Ott
 ### You're a mountain lion. Not a lynx.
-D03_SCHOOLEND3-5=Ти пума. А не рись.
+D03_SCHOOLEND3-5=Але ж ти пума. Не рись.
 
 
 # Klay
@@ -224,12 +224,12 @@ D03_SCHOOLEND3-7=Я впевнений, ви, селюки, взяли щось 
 # Graff
 # NB: Lexicon word in Ukrainian for "Klay": "Клей"
 ### Mind your own business, Klay.
-D03_SCHOOLEND3-8=Не лізь не в своє, Клею.
+D03_SCHOOLEND3-8=Не лізь в чужу справу, Клею.
 
 
 # Klay
 ### Man, you really need to improve your witty comebacks.
-D03_SCHOOLEND3-9=Слухай, тобі серйозно треба підтягнути свої дотепні відповіді.
+D03_SCHOOLEND3-9=Чуваче, наступного разу спробуй відповісти якось дотепніше.
 
 
 # Graff
@@ -239,7 +239,7 @@ D03_SCHOOLEND3-10=...
 
 # Ott
 ### He's right though.
-D03_SCHOOLEND3-11=Але ж він правду каже.
+D03_SCHOOLEND3-11=Ну, він має рацію.
 
 
 # Graff
@@ -250,7 +250,7 @@ D03_SCHOOLEND3-12=Отте!
 
 # Ott
 ### Hey, it wouldn't hurt to learn to defend ourselves. That includes verbally.
-D03_SCHOOLEND3-13=Гей, навчитися захищатися не завадить. Зокрема й словами.
+D03_SCHOOLEND3-13=Гей, навчитися краще захищати себе не завадить. Зокрема й словами.
 
 
 # Ott
@@ -271,12 +271,12 @@ D03_SCHOOLEND4-1=Студенти!
 
 # Director
 ### There is no doubt in my mind that you have achieved your goal. It is time for you to celebrate!
-D03_SCHOOLEND4-2=Я не маю сумнівів, що ви досягли своєї мети. Час святкувати!
+D03_SCHOOLEND4-2=Я відчуваю, що ви досягли своєї мети. Час святкувати!
 
 
 # Graff
 ### (Does she even have a mind?...)
-D03_SCHOOLEND4-3=(Невже в неї взагалі немає розуму...?)
+D03_SCHOOLEND4-3=("Відчуваю"? Чи є в неї якісь відчуття...?)
 
 
 # Director
@@ -287,7 +287,7 @@ D03_SCHOOLEND4-4=По черзі ви розповісте класу про с�
 #----------------------------------------------------
 # Graff
 ### Some celebration that was. I was starting to feel weary.
-D03_SCHOOLEND5-1=Оце так святкування. Я вже почав утомлюватися.
+D03_SCHOOLEND5-1=Ну й святкування. Мене вже почало трохи хилити на сон.
 
 
 # Graff
@@ -309,7 +309,7 @@ D03_SCHOOLEND5-4=...
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott? Ott! Wake up!
-D03_SCHOOLEND5-5=Отт? Отт! Прокидайся!
+D03_SCHOOLEND5-5=Отте? Отте! Прокидайся!
 
 
 # Graff
@@ -320,12 +320,12 @@ D03_SCHOOLEND5-6=Ніщо не допомагало. Отт спав, як не�
 
 # Graff
 ### My stress-o-meter gauge was reaching its limits.
-D03_SCHOOLEND5-7=Мій стресометр уже доходив до межі.
+D03_SCHOOLEND5-7=Моя "шкала стресу" вже доходила до межі.
 
 
 # Graff
 ### He probably had sleep to catch up on...
-D03_SCHOOLEND5-8=Напевно, йому треба було відсипатися...
+D03_SCHOOLEND5-8=Напевно, йому треба було відіспатися...
 
 
 #----------------------------------------------------
@@ -350,7 +350,7 @@ D03_SCHOOLEND5B-4=(Клас сміється)
 
 # Director
 ### <font=emergency>SILENCE!</font>
-D03_SCHOOLEND5B-5=<font=emergency>ТИША!</font>
+D03_SCHOOLEND5B-5=<font=emergency>ТИША В КЛАСІ!</font>
 
 
 #----------------------------------------------------
@@ -369,7 +369,7 @@ D03_SCHOOLEND5B2-2=Я спробував відповісти, щоб їх ві�
 # Graff
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### I...helped an Untail believer set up her stall in a poor sector of the Slums.
-D03_SCHOOLEND5B2-3=Я...допоміг вірянці Безхвостого поставити її прилавок у бідному районі Нетрів.
+D03_SCHOOLEND5B2-3=Я... допоміг вірянці Безхвостого встановити прилавок у бідному районі Нетрів.
 
 
 # Graff
@@ -384,12 +384,12 @@ D03_SCHOOLEND5B2-5=Речі зі старої традиції?
 
 # Graff
 ### Erm...
-D03_SCHOOLEND5B2-6=Ем...
+D03_SCHOOLEND5B2-6=Е-е...
 
 
 # Graff
 ### I think so...
-D03_SCHOOLEND5B2-7=Здається, так...
+D03_SCHOOLEND5B2-7=Думаю, так...
 
 
 # Director
@@ -422,7 +422,7 @@ D03_SCHOOLEND5C_NEW_ALT-3=Не купили.
 
 # Graff
 ### You heard me.
-D03_SCHOOLEND5C_NEW_ALT-4=Ви почули.
+D03_SCHOOLEND5C_NEW_ALT-4=Ви мене почули.
 
 
 # Foxkid
@@ -438,13 +438,13 @@ D03_SCHOOLEND5C_NEW_ALT-6=Граффе.
 
 # Director
 ### If you confirm not buying a present for yourselves...
-D03_SCHOOLEND5C_NEW_ALT-7=Якщо ви підтверджуєте, що не купили подарунків собі...
+D03_SCHOOLEND5C_NEW_ALT-7=Якщо ти підтверджуєш, що ви не купили собі подарунків...
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Couldn't get anything worthwhile. Ott trusted my judgment.
-D03_SCHOOLEND5C_NEW_ALT-8=Не змогли купити нічого вартісного. Отт довірився моєму рішенню.
+D03_SCHOOLEND5C_NEW_ALT-8=Не змогли купити нічого вартісного. Я прийняв рішення, і Отт мені довірився.
 
 
 # Director
@@ -454,7 +454,7 @@ D03_SCHOOLEND5C_NEW_ALT-9=Я розумію.
 
 # Director
 ### It is with a heavy heart that I have to give you both an eliminatory zero.
-D03_SCHOOLEND5C_NEW_ALT-10=З важким серцем змушена дати вам обом нуль із відрахуванням.
+D03_SCHOOLEND5C_NEW_ALT-10=З важким серцем я змушена дати вам обом нуль балів, що призведе до відрахування.
 
 
 # Graff
@@ -470,12 +470,12 @@ D03_SCHOOLEND5C_NEW_ALT-12=Ви жартуєте?! Це ж просто дурн
 # Director
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff, you are being highly disrespectful of this holy day.
-D03_SCHOOLEND5C_NEW_ALT-13=Граффе, ти виявляєш велику неповагу до цього святого Різдва.
+D03_SCHOOLEND5C_NEW_ALT-13=Граффе, ти виявляєш велику неповагу до цього святого дня.
 
 
 # Director
 ### The rules are the rules. I'm afraid you didn't put much thought into it.
-D03_SCHOOLEND5C_NEW_ALT-14=Правила є правила. Боюся, ти не дуже над цим думав.
+D03_SCHOOLEND5C_NEW_ALT-14=Правила є правила. Боюся, твоє рішення було ухвалене надто легковажно.
 
 
 # Graff
@@ -485,7 +485,7 @@ D03_SCHOOLEND5C_NEW_ALT-15=Я... що?!
 
 # Graff
 ### How dare you say that! You have no idea what I went through today, you purple mother of junk!
-D03_SCHOOLEND5C_NEW_ALT-16=Як ви смієте таке казати! Ви не уявляєте, через що мені сьогодні довелося пройти! Ви просто фіолетова мати мотлоху!
+D03_SCHOOLEND5C_NEW_ALT-16=Як ви смієте таке казати! Ви не уявляєте, через що мені сьогодні довелося пройти! Ви просто фіолетова матір із мотлоху!
 
 
 # Director
@@ -495,17 +495,17 @@ D03_SCHOOLEND5C_NEW_ALT-17=Обережно! Я не потерплю такої
 
 # Graff
 ### Buzz off, cyber brain!
-D03_SCHOOLEND5C_NEW_ALT-18=Забирайтеся, кібермозку!
+D03_SCHOOLEND5C_NEW_ALT-18=Відвали, кібер-мозку!
 
 
 #----------------------------------------------------
 # Graff
 ### (Well, that's not exactly what I said. I had to censor that part. I was so enraged.)
-D03_SCHOOLEND5C_NEW_ALT2-1=(Ну, не зовсім так я це сказав. Ту частину довелося вирізати. Я був у такій люті.)
+D03_SCHOOLEND5C_NEW_ALT2-1=(Ну, я не зовсім так це сказав. Ту частину довелося вирізати. Я був у такій люті.)
 
 
 ### (Which definitely didn't help. I could get into details, but...)
-D03_SCHOOLEND5C_NEW_ALT2-2=(Що точно не допомогло. Я міг би розповісти подробиці, але...)
+D03_SCHOOLEND5C_NEW_ALT2-2=(Що точно не допомагало. Я міг би розповісти всі подробиці, але...)
 
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
@@ -514,10 +514,10 @@ D03_SCHOOLEND5C_NEW_ALT2-3=(Нас з Оттом точно відрахувал
 
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### (The word spread fast. Our parents, and even Ott himself, could only feel the utmost disappointment toward me.)
-D03_SCHOOLEND5C_NEW_ALT2-4=(Чутка розлетілася швидко. Наші батьки, і навіть сам Отт, могли відчувати до мене лише найглибше розчарування.)
+D03_SCHOOLEND5C_NEW_ALT2-4=(Чутки розлетілися швидко. Наші батьки, і навіть сам Отт, почали відчувати до мене найглибше розчарування.)
 
 ### (Oops.)
-D03_SCHOOLEND5C_NEW_ALT2-5=(Ой.)
+D03_SCHOOLEND5C_NEW_ALT2-5=(Ой-ой.)
 
 #----------------------------------------------------
 # Graff
@@ -528,12 +528,12 @@ D03_SCHOOLEND5WITHOTT-1=Але Отт був зі мною, у такій сам
 
 # Graff
 ### We did the best thing we could. We combined our money to get this connected piggy bank.
-D03_SCHOOLEND5WITHOTT-2=Ми зробили все, що могли. Ми склали докупи гроші й купили цю під'єднану скарбничку.
+D03_SCHOOLEND5WITHOTT-2=Ми зробили все, що могли. Ми склали докупи гроші й купили цю скарбничку.
 
 
 # Graff
 ### As you instructed, it is both useful and effic...
-D03_SCHOOLEND5WITHOTT-3=Як ви й наказували, вона і корисна, і ефект...
+D03_SCHOOLEND5WITHOTT-3=Як ви й казали, вона і корисна, і ефект...
 
 
 # Director
@@ -554,7 +554,7 @@ D03_SCHOOLEND5WITHOTT-6=(Тсс! Ділитися грошима з іншими
 
 # Bunnykid
 ### (You'll get eliminated! Both of you!)
-D03_SCHOOLEND5WITHOTT-7=(Вас обох відрахують!)
+D03_SCHOOLEND5WITHOTT-7=(Вас відрахують! Обох!)
 
 
 # Graff
@@ -564,7 +564,7 @@ D03_SCHOOLEND5WITHOTT-8=Що...?
 
 # Director
 ### This item. Is it yours, or is it for both of you?
-D03_SCHOOLEND5WITHOTT-9=Ця річ. Вона твоя, чи вона для вас обох?
+D03_SCHOOLEND5WITHOTT-9=Ця річ. Вона твоя, чи вона належить вам обом?
 
 
 # Graff
@@ -575,13 +575,13 @@ D03_SCHOOLEND5WITHOTT-10=Мої щоки палали.
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### I was desperately looking at Ott for advice, but it was pointless.
-D03_SCHOOLEND5WITHOTT-11=Я відчайдушно дивився на Отта, шукаючи поради, але це було марно.
+D03_SCHOOLEND5WITHOTT-11=Я відчайдушно дивився на Отта, шукаючи поради, але все було марно.
 
 
 # Director
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### I'm asking you again, Graff. Is it yours only?
-D03_SCHOOLEND5WITHOTT-12=Я питаю тебе знову, Граффе. Вона тільки твоя?
+D03_SCHOOLEND5WITHOTT-12=Я запитаю знову, Граффе. Вона тільки твоя?
 
 
 # Graff
@@ -596,7 +596,7 @@ D03_SCHOOLEND5WITHOTT-14=...т...так. Тільки моя. Вибачте.
 
 # Graff
 ### I was just...trying to cover for him...he couldn't get one.
-D03_SCHOOLEND5WITHOTT-15=Я просто... намагався його прикрити... він не зміг собі купити.
+D03_SCHOOLEND5WITHOTT-15=Я просто... намагався його прикрити... він не зміг собі нічого купити.
 
 
 # Director
@@ -606,16 +606,16 @@ D03_SCHOOLEND5WITHOTT-16=Зрозуміло.
 
 # Director
 ### You pass. However...
-D03_SCHOOLEND5WITHOTT-17=Ти проходиш. Однак...
+D03_SCHOOLEND5WITHOTT-17=Ти склав. Однак...
 
 
 # Director
 ### I am afraid I have to give an eliminatory zero to your friend.
-D03_SCHOOLEND5WITHOTT-18=Боюся, твоєму другові доведеться дати нуль із відрахуванням.
+D03_SCHOOLEND5WITHOTT-18=Боюся, твій друг отримає нуль балів, що призведе до його відрахування.
 
 
 ### (Gasps around the class)
-D03_SCHOOLEND5WITHOTT-19=(У класі ахають)
+D03_SCHOOLEND5WITHOTT-19=(У класі лунають здивовані вигуки)
 
 #----------------------------------------------------
 # Graff
@@ -645,7 +645,7 @@ D03_SCHOOLEND7-5=Якби не це, нас би обох відрахували
 
 # Graff
 ### This was for the best...
-D03_SCHOOLEND7-6=Так було краще...
+D03_SCHOOLEND7-6=Це було найкраще рішення...
 
 
 # Graff
@@ -656,12 +656,12 @@ D03_SCHOOLEND7-7=Але зрештою Отт прокинувся.
 
 # Ott
 ### ...Err?
-D03_SCHOOLEND7-8=...Ем?
+D03_SCHOOLEND7-8=...Е-е?
 
 
 # Ott
 ### We're in class...oh no!
-D03_SCHOOLEND7-9=Ми в класі...ох ні!
+D03_SCHOOLEND7-9=Ми в класі... о ні!
 
 
 # Ott
@@ -681,7 +681,7 @@ D03_SCHOOLEND7-12=... На жаль... пробач.
 
 # Ott
 ### You don't mean...
-D03_SCHOOLEND7-13=Ти ж не хочеш сказати...
+D03_SCHOOLEND7-13=Ти ж не маєш на увазі...
 
 
 # Graff
@@ -696,12 +696,12 @@ D03_SCHOOLEND7-15=Це...це неможливо!
 
 # Ott
 ### We bought the item together! You told them that, right?
-D03_SCHOOLEND7-16=Ми ж купили цю річ разом! Ти ж їм це сказав, правда?
+D03_SCHOOLEND7-16=Ми ж купили цю річ разом! Ти їм це сказав, правда?
 
 
 # Graff
 ### But you weren't awake...
-D03_SCHOOLEND7-17=Але ти ж спав...
+D03_SCHOOLEND7-17=Але ти спав...
 
 
 # Klay
@@ -722,17 +722,17 @@ D03_SCHOOLEND7-20=Клею!
 
 # Ott
 ### No! Let him speak!
-D03_SCHOOLEND7-21=Ні! Хай він говорить!
+D03_SCHOOLEND7-21=Ні! Хай говорить!
 
 
 # Klay
 ### You've been eliminated because buying an item together is against the rules.
-D03_SCHOOLEND7-22=Тебе відраховано, бо купувати річ разом - проти правил.
+D03_SCHOOLEND7-22=Тебе відрахували, бо купувати річ разом - проти правил.
 
 
 # Klay
 ### Of course, you knew. I mean, at least one of you two imbeciles actually read them, right?...
-D03_SCHOOLEND7-23=Звісно, ти знав. Тобто, принаймні один із вас двох йолопів їх таки читав, так...?
+D03_SCHOOLEND7-23=Звісно, ти знав про це. Тобто, принаймні один із вас двох йолопів таки читав правила, еге ж...?
 
 
 # Graff
@@ -743,7 +743,7 @@ D03_SCHOOLEND7-24=Стули пельку, Клею! Не треба нас об
 
 # Klay
 ### It's fine, though! Puss here passed!
-D03_SCHOOLEND7-25=Зате все гаразд! Цей котик пройшов!
+D03_SCHOOLEND7-25=Але все гаразд! Бо цей котик склав!
 
 
 # Klay
@@ -760,7 +760,7 @@ D03_SCHOOLEND7-27=Граффе... це правда...?
 # Ott
 # NB: Lexicon word in Ukrainian for "Director": "директорка"
 ### You lied to the Director...to the whole class...and to me...just so you could pass?
-D03_SCHOOLEND7-28=Ти збрехав директорці... усьому класу... і мені... лише щоб пройти?
+D03_SCHOOLEND7-28=Ти збрехав директорці... усьому класу... і мені... лише щоб скласти?
 
 
 # Graff
@@ -782,7 +782,7 @@ D03_SCHOOLEND8-2=Та одна мить, коли я побачив його о�
 
 # Graff
 ### He was crying.
-D03_SCHOOLEND8-3=Він плакав.
+D03_SCHOOLEND8-3=Він ридав.
 
 
 # Graff
@@ -792,12 +792,12 @@ D03_SCHOOLEND8-4=Заняття ще не закінчилося, але для 
 
 # Graff
 ### Me, on the other hand...I was on the verge of collapsing.
-D03_SCHOOLEND8-5=Що ж до мене...я був на межі зриву.
+D03_SCHOOLEND8-5=Що ж до мене... я був на межі зриву.
 
 
 # Graff
 ### I had caused this.
-D03_SCHOOLEND8-6=Це спричинив я.
+D03_SCHOOLEND8-6=Я це спричинив.
 
 
 # Graff
@@ -813,7 +813,7 @@ D03_SCHOOLEND9-1=Мабуть, я виглядав як зомбі, коли в�
 
 # Graff
 ### Lifeless and unresponsive.
-D03_SCHOOLEND9-2=Безживий і байдужий до всього.
+D03_SCHOOLEND9-2=Неживий і байдужий до всього.
 
 
 #----------------------------------------------------
@@ -846,7 +846,7 @@ D03_BACKAPARTMENT-5=Нічого. Мабуть, зайнято або поза �
 
 # Graff
 ### He always had a good excuse.
-D03_BACKAPARTMENT-6=У нього завжди знаходилася поважна причина.
+D03_BACKAPARTMENT-6=У нього завжди знаходилася якась гарна відмазка.
 
 
 # Graff
@@ -856,7 +856,7 @@ D03_BACKAPARTMENT-7=Я все одно надіслав йому повідом�
 
 # Graff
 ### The lump in my stomach was widening.
-D03_BACKAPARTMENT-8=Клубок у шлунку дедалі більшав.
+D03_BACKAPARTMENT-8=Відчуття у шлунку дедалі посилювалось.
 
 
 # Graff
@@ -871,23 +871,23 @@ D03_BACKAPARTMENT-10=Я підвів найкращого друга. Зруйн
 
 # Graff
 ### What could I possibly do to fix this?...
-D03_BACKAPARTMENT-11=Що я міг зробити, щоб усе виправити...?
+D03_BACKAPARTMENT-11=І що ж мені тепер робити, щоб усе виправити...?
 
 
 #----------------------------------------------------
 # Graff
 ### Well, count me out.
-D03_SCHOOLEND10-1=Ну, мене не рахуйте.
+D03_SCHOOLEND10-1=З мене все.
 
 
 # Graff
 ### Cold logic and doing what "made sense" had gotten me into this mess.
-D03_SCHOOLEND10-2=Холодна логіка й те, що "мало сенс", завели мене в цю халепу.
+D03_SCHOOLEND10-2=Холодна логіка й рішення, що "мало сенс", завели мене в цю халепу.
 
 
 # Graff
 ### There was only one thing I could think to do.
-D03_SCHOOLEND10-3=Я міг придумати лише одне.
+D03_SCHOOLEND10-3=Я зміг придумати лише одну річ.
 
 
 # Graff
@@ -903,7 +903,7 @@ D03_SCHOOLEND10-5=Це зробило б мені тільки гірше, ал�
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### I'd just have to fail on purpose. Ott wouldn't want me to, but then again, he probably doesn't ever want to be around me again, anyway.
-D03_SCHOOLEND10-6=Мені просто доведеться навмисно провалитися. Отт не бажав би мені цього, але, з другого боку, він, певно, вже й не захоче бути поруч зі мною.
+D03_SCHOOLEND10-6=Мені доведеться навмисно провалитися, щоб мене відрахували з Центру. Отт не бажав би мені цього, але, з іншого боку, він, певно, вже й не захоче бути поруч зі мною.
 
 
 # Graff
@@ -972,13 +972,13 @@ D03_OTTBORDERPOSTEND1-8=Мені не хотілося додому. Мама з
 #----------------------------------------------------
 # Ott
 ### Instead, I was at the Border Post. The same area from a few hours ealier.
-D03_OTTBORDERPOSTEND1B-1=Натомість я був на прикордонному пості. Там само, де кілька годин тому.
+D03_OTTBORDERPOSTEND1B-1=Натомість я був на прикордонному пості. В тому самому місці, де я працював кілька годин тому.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Drums": "Верхи"
 ### I was contemplating the Drums on the other side.
-D03_OTTBORDERPOSTEND1B-2=Я дивився на Верхи з того боку.
+D03_OTTBORDERPOSTEND1B-2=Я дивився на Верхи з іншого боку.
 
 
 # Ott
@@ -993,7 +993,7 @@ D03_OTTBORDERPOSTEND1B-4=Чи справді я хотів туди потрап
 
 # Ott
 ### What mattered to me the most was to be with the people I love, and who loved me in return.
-D03_OTTBORDERPOSTEND1B-5=Найбільше для мене важило бути з тими, кого я люблю і хто любить мене у відповідь.
+D03_OTTBORDERPOSTEND1B-5=Найважливішим для мене було бути з тими, кого я люблю і хто любить мене у відповідь.
 
 
 # Ott
@@ -1014,12 +1014,12 @@ D03_OTTBORDERPOSTEND1B-8=Привіт, Болте.
 
 # Ott
 ### At least I still have you...
-D03_OTTBORDERPOSTEND1B-9=Принаймні ти в мене ще є...
+D03_OTTBORDERPOSTEND1B-9=Принаймні в мене ще є ти...
 
 
 # Bolt
 ### My main - processor unit - is telling - me that - you look - sad.
-D03_OTTBORDERPOSTEND1B-10=Мій головний - процесорний блок - каже - мені, що - ви виглядаєте - сумно.
+D03_OTTBORDERPOSTEND1B-10=Мій головний - процесор - каже - мені, що - ви виглядаєте - сумно.
 
 
 # Ott
@@ -1039,7 +1039,7 @@ D03_OTTBORDERPOSTEND1B-13=О...
 
 # Bolt
 ### Well, I wish - you good - luck.
-D03_OTTBORDERPOSTEND1B-14=Ну, я бажаю - вам доброї - удачі.
+D03_OTTBORDERPOSTEND1B-14=Ну, я бажаю - вам - удачі.
 
 
 # Ott
@@ -1055,7 +1055,7 @@ D03_OTTBORDERPOSTEND1B-16=Дякую, Болте. Може, я так і зро�
 
 # Bolt
 ### You are - welcome!
-D03_OTTBORDERPOSTEND1B-17=Немає - за що!
+D03_OTTBORDERPOSTEND1B-17=Нема - за що!
 
 
 #----------------------------------------------------
@@ -1073,7 +1073,7 @@ D03_OTTBORDERPOSTEND2-2=Купол залишала група людей.
 # Ott
 # NB: Lexicon word in Ukrainian for "Tribot": "Трибот"
 ### Approaching, I realized it was actually a single individual accompanied by a few Tribots.
-D03_OTTBORDERPOSTEND2-3=Підійшовши ближче, я побачив, що це насправді одна людина, яку супроводжували кілька Триботів.
+D03_OTTBORDERPOSTEND2-3=Підійшовши ближче, я побачив, що це насправді одна особа, яку супроводжували кілька Триботів.
 
 
 # Ott
@@ -1100,7 +1100,7 @@ D03_OTTBORDERPOSTEND2-7=Вас вигнано за правилом 45A: нес�
 
 # Tramp
 ### Yeah, yeah. I'm dying.
-D03_OTTBORDERPOSTEND2-8=Ага, ага. Я помираю.
+D03_OTTBORDERPOSTEND2-8=Так, так. Я помираю.
 
 
 # Tramp
@@ -1131,7 +1131,7 @@ D03_OTTBORDERPOST_NEW_DONTBOTHER-4=Я ледве можу подбати про 
 
 # Ott
 ### I started to wander, far from the Border Post.
-D03_OTTBORDERPOST_NEW_DONTBOTHER-5=Я побрів геть, подалі від прикордонного посту.
+D03_OTTBORDERPOST_NEW_DONTBOTHER-5=Я почав блукати, віддаляючись від прикордонного посту.
 
 
 # Ott
@@ -1141,7 +1141,7 @@ D03_OTTBORDERPOST_NEW_DONTBOTHER-6=...
 
 # Ott
 ### And then I felt it.
-D03_OTTBORDERPOST_NEW_DONTBOTHER-7=І тут я це відчув.
+D03_OTTBORDERPOST_NEW_DONTBOTHER-7=І тоді я це відчув.
 
 
 # Ott
@@ -1151,7 +1151,7 @@ D03_OTTBORDERPOST_NEW_DONTBOTHER-8=Вина.
 
 # Ott
 ### What if that man was in trouble?
-D03_OTTBORDERPOST_NEW_DONTBOTHER-9=А що, якщо той чоловік у біді?
+D03_OTTBORDERPOST_NEW_DONTBOTHER-9=А що, як той чоловік у біді?
 
 
 # Ott
@@ -1181,7 +1181,7 @@ D03_OTTBORDERPOST_NEW_DONTBOTHER-14=Але це неправда. Я надто 
 
 # Ott
 ### And now, I believe I made a mistake.
-D03_OTTBORDERPOST_NEW_DONTBOTHER-15=І тепер, здається, я помилився.
+D03_OTTBORDERPOST_NEW_DONTBOTHER-15=І тепер, здається, я зробив помилку.
 
 
 # Ott
@@ -1191,7 +1191,7 @@ D03_OTTBORDERPOST_NEW_DONTBOTHER-16=Насправді, не одну.
 
 # Ott
 ### Maybe I deserved everything that happened.
-D03_OTTBORDERPOST_NEW_DONTBOTHER-17=Може, я заслужив на все, що сталося.
+D03_OTTBORDERPOST_NEW_DONTBOTHER-17=Мабуть, я заслужив на все, що сталося.
 
 
 # Ott
@@ -1207,7 +1207,7 @@ D03_OTTBORDERPOST_NEW_DONTBOTHER-19=...мені треба помиритися 
 
 # Ott
 ### Whether or not he's right... he's my only friend in this world.
-D03_OTTBORDERPOST_NEW_DONTBOTHER-20=Правий він чи ні... він мій єдиний друг у цьому світі.
+D03_OTTBORDERPOST_NEW_DONTBOTHER-20=Вчинив він правильно чи ні... він мій єдиний друг у цьому світі.
 
 
 # Ott
@@ -1227,13 +1227,13 @@ D03_OTTBORDERPOSTEND3-1=Я був шокований. Невже на Верха
 # NB: Lexicon word in Ukrainian for "Drumers": "мешканці Верхів"
 # NB: Lexicon word in Ukrainian for "Drumer": "мешканець Верхів"
 ### It reminded me of the strict management we had to deal with in the Consciousness Center. That made sense - Drumers were also running that place.
-D03_OTTBORDERPOSTEND3-2=Це нагадало мені суворе керівництво, з яким ми мали справу в Центрі Свідомості. І все пояснювалося просто - мешканці Верхів керували й тим закладом.
+D03_OTTBORDERPOSTEND3-2=Це нагадало мені суворе керівництво, з яким ми мали справу в Центрі Свідомості. Все пояснювалося просто - мешканці Верхів керували й тим закладом.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Drumer": "мешканець Верхів"
 ### My regret about never becoming a Drumer lifted a little.
-D03_OTTBORDERPOSTEND3-3=Жаль, що я так і не став мешканцем Верхів, трохи відступив.
+D03_OTTBORDERPOSTEND3-3=Мені стало трохи менше шкода, що я так і не став мешканцем Верхів.
 
 
 # Ott
@@ -1248,7 +1248,7 @@ D03_OTTBORDERPOSTEND3-5=Гей! Ви виганяєте цього чолові�
 
 # Tribotcop
 ### Citizen. Move.
-D03_OTTBORDERPOSTEND3-6=Громадянине. Рухайтеся.
+D03_OTTBORDERPOSTEND3-6=Громадянине. Відійдіть.
 
 
 # Ott
@@ -1258,7 +1258,7 @@ D03_OTTBORDERPOSTEND3-7=І це в такий святий день? Це нес
 
 # Tramp
 ### Hello, my boy. Do not feel concerned about me.
-D03_OTTBORDERPOSTEND3-8=Вітаю, хлопче. Не хвилюйся про мене.
+D03_OTTBORDERPOSTEND3-8=Вітаю, хлопче мій. Не хвилюйся про мене.
 
 
 # Tribotcop
@@ -1278,7 +1278,7 @@ D03_OTTBORDERPOSTEND3-11=Вилікувати хворобу цього чоло
 
 # Tribotcop
 ### Now, please move.
-D03_OTTBORDERPOSTEND3-12=А тепер, будь ласка, рухайтеся.
+D03_OTTBORDERPOSTEND3-12=А тепер, будь ласка, відійдіть.
 
 
 # Ott
@@ -1294,7 +1294,7 @@ D03_OTTBORDERPOSTEND3-14=Нічого. Я вже змирився зі своє�
 # Tramp
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### I'll spend the little time I have left in the Slums. I'll get used to it.
-D03_OTTBORDERPOSTEND3-15=Ті крихти часу, що мені лишилися, проведу в Нетрях. Звикну.
+D03_OTTBORDERPOSTEND3-15=Ті крихти часу, що мені лишилися, я проведу в Нетрях. Звикну.
 
 
 # Tramp
@@ -1319,7 +1319,7 @@ D03_OTTBORDERPOSTEND3-19=Протокол задіяно. Ціль визнач�
 
 # Tramp
 ### Oh no!
-D03_OTTBORDERPOSTEND3-20=Ой ні!
+D03_OTTBORDERPOSTEND3-20=О ні!
 
 
 # Tribotcop
@@ -1360,12 +1360,12 @@ D03_OTTBORDERPOSTEND4-3=Що ж, металеві кати.
 
 # Tramp
 ### Even in my poor health, I won't let you harm this innocent boy!
-D03_OTTBORDERPOSTEND4-4=Навіть із моїм кволим здоров'ям я не дам вам скривдити цього невинного хлопця!
+D03_OTTBORDERPOSTEND4-4=Навіть зі своїм кволим здоров'ям я не дам вам скривдити невинного хлопця!
 
 
 # Ott
 ### The man was in fighting stance, positioning himself right between me and the three bots.
-D03_OTTBORDERPOSTEND4-5=Чоловік зайняв бойову стійку і став прямо між мною та трьома ботами.
+D03_OTTBORDERPOSTEND4-5=Чоловік зайняв бойову стійку і став між мною та трьома ботами.
 
 
 # Tramp
@@ -1391,7 +1391,7 @@ D03_OTTBORDERPOSTEND5-3=Тієї ж миті я загадав бажання. �
 
 # Ott
 ### It was hopeless of course. But maybe, just maybe...if I wished strong enough...
-D03_OTTBORDERPOSTEND5-4=Звісно, це було безнадійно. Але може, тільки може... якби я загадав достатньо сильно...
+D03_OTTBORDERPOSTEND5-4=Звісно, це було безнадійно. Але може, може... якби я сумлінно загадав...
 
 
 # Ott
@@ -1458,12 +1458,12 @@ D03_OTTBORDERPOSTEND6-3=Сили я, може, й втратив, але дос�
 
 # Tramp
 ### My boy, what you did was pretty reckless.
-D03_OTTBORDERPOSTEND6-4=Хлопче мій, те, що ти зробив, було доволі безрозсудно.
+D03_OTTBORDERPOSTEND6-4=Хлопче мій, те, що ти зробив, було доволі нерозсудливо.
 
 
 # Ott
 ### I know...I just wanted to help.
-D03_OTTBORDERPOSTEND6-5=Я знаю... я просто хотів допомогти.
+D03_OTTBORDERPOSTEND6-5=Знаю... я просто хотів допомогти.
 
 
 # Tramp
@@ -1473,12 +1473,12 @@ D03_OTTBORDERPOSTEND6-6=І я захоплююся цим.
 
 # Tramp
 ### You remind me of myself when I was your age. I joined the military, and trained every day, to protect this land.
-D03_OTTBORDERPOSTEND6-7=Ти нагадуєш мені мене в твоєму віці. Я пішов до війська й тренувався щодня, щоб захищати цю землю.
+D03_OTTBORDERPOSTEND6-7=Нагадуєш мене в твоєму віці. Я пішов до війська й тренувався щодня, щоб захищати цю землю.
 
 
 # Ott
 ### And now that same society has failed you.
-D03_OTTBORDERPOSTEND6-8=А тепер те саме суспільство відцуралося від вас.
+D03_OTTBORDERPOSTEND6-8=А тепер те саме суспільство цурається вас.
 
 
 # Tramp
@@ -1493,7 +1493,7 @@ D03_OTTBORDERPOSTEND6-10=Таких громадян, як ти.
 
 # Ott
 ### You still can! You saved me, and it was incredible!
-D03_OTTBORDERPOSTEND6-11=Ви ще можете! Ви врятували мене, і це було неймовірно!
+D03_OTTBORDERPOSTEND6-11=Ви все ще можете! Ви врятували мене, і це було неймовірно!
 
 
 # Ott
@@ -1524,7 +1524,7 @@ D03_OTTBORDERPOSTEND6-16=Саме так!
 # Ott
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### Unfortunately, the world doesn't care. We both got expelled on this <col=BLUE>Natal Untail</col> day.
-D03_OTTBORDERPOSTEND6-17=На жаль, світу байдуже. Нас обох відрахували в це <col=BLUE>Безхвосте Різдво</col>.
+D03_OTTBORDERPOSTEND6-17=На жаль, світу байдуже. Нас обох вигнали в це <col=BLUE>Безхвосте Різдво</col>.
 
 
 # Ott
@@ -1541,7 +1541,7 @@ D03_OTTBORDERPOSTEND6-19=Тож тепер мені до Верхів уже н�
 
 # Tramp
 ### Oh no. I'm so sorry, my boy.
-D03_OTTBORDERPOSTEND6-20=Ой ні. Мені так шкода, хлопче.
+D03_OTTBORDERPOSTEND6-20=О ні. Мені так шкода, хлопче.
 
 
 # Tramp
@@ -1556,33 +1556,33 @@ D03_OTTBORDERPOSTEND6-22=Я вже й не певен, чи хочу цього,
 
 # Tramp
 ### Don't think like that. Each situation is different.
-D03_OTTBORDERPOSTEND6-23=Не думай так. Кожна ситуація - інша.
+D03_OTTBORDERPOSTEND6-23=Не треба так думати. Усі ситуації різні.
 
 
 # Tramp
 # NB: Lexicon word in Ukrainian for "The Dome": "Купол"
 ### Nothing's ever so black or white in this world. Like everything else, the dome has good and bad aspects.
-D03_OTTBORDERPOSTEND6-24=Ніщо в цьому світі не буває аж таким чорним чи білим. Як і все інше, Купол має свої добрі й погані боки.
+D03_OTTBORDERPOSTEND6-24=Ніщо в цьому світі не буває аж таким чорним чи білим. Як і все інше, Купол має свої добрі й погані сторони.
 
 
 # Tramp
 ### Don't reject it entirely just based on this one incident.
-D03_OTTBORDERPOSTEND6-25=Не відкидай його цілком через цей один випадок.
+D03_OTTBORDERPOSTEND6-25=Не відкидай свою ідею цілком через один лише випадок.
 
 
 # Ott
 ### I guess you're right.
-D03_OTTBORDERPOSTEND6-26=Мабуть, ви праві.
+D03_OTTBORDERPOSTEND6-26=Мабуть, ви маєте рацію.
 
 
 # Ott
 ### But it's worse. My best friend lied to me.
-D03_OTTBORDERPOSTEND6-27=Але все гірше. Мій найкращий друг мені збрехав.
+D03_OTTBORDERPOSTEND6-27=Але насправді все гірше. Мій найкращий друг мені збрехав.
 
 
 # Ott
 ### He lied to pass, when he really should have...
-D03_OTTBORDERPOSTEND6-28=Він збрехав, щоб пройти, а насправді мав би...
+D03_OTTBORDERPOSTEND6-28=Він збрехав, щоб скласти, а насправді мав би...
 
 
 # Ott
@@ -1602,17 +1602,17 @@ D03_OTTBORDERPOSTEND6-31=Він хотів тебе скривдити?
 
 # Ott
 ### Well...not really.
-D03_OTTBORDERPOSTEND6-32=Ну... не зовсім.
+D03_OTTBORDERPOSTEND6-32=Ну... не хотів.
 
 
 # Ott
 ### It wouldn't have changed anything for me, even if he hadn't lied.
-D03_OTTBORDERPOSTEND6-33=Це б мені нічого не змінило, навіть якби він не збрехав.
+D03_OTTBORDERPOSTEND6-33=Навіть якби він не збрехав, це б нічого не змінило.
 
 
 # Tramp
 ### Did he try his best?
-D03_OTTBORDERPOSTEND6-34=Він старався як міг?
+D03_OTTBORDERPOSTEND6-34=Чи він зробив все, що в його силах?
 
 
 # Ott
@@ -1622,7 +1622,7 @@ D03_OTTBORDERPOSTEND6-35=...
 
 # Ott
 ### He always does.
-D03_OTTBORDERPOSTEND6-36=Він завжди старається.
+D03_OTTBORDERPOSTEND6-36=Так, він завжди намагається.
 
 
 # Ott
@@ -1637,7 +1637,7 @@ D03_OTTBORDERPOSTEND6-38=Я просто злюся на всю цю дурну 
 
 # Ott
 ### Why shouldn't we be able to share our money to help others?!
-D03_OTTBORDERPOSTEND6-39=Чому б нам не скидатися грошима, щоб допомагати іншим?!
+D03_OTTBORDERPOSTEND6-39=Чому нам не можна скидатися грошима, щоб допомагати іншим?!
 
 
 # Ott
@@ -1677,7 +1677,7 @@ D03_OTTBORDERPOSTEND6-46=...
 
 # Tramp
 ### Maybe we owe it to ourselves to keep hoping for a better future.
-D03_OTTBORDERPOSTEND6-47=Може, ми маємо собі дозволити сподіватися на краще майбутнє.
+D03_OTTBORDERPOSTEND6-47=Ми завжди маємо сподіватися на краще майбутнє.
 
 
 # Ott
@@ -1687,19 +1687,19 @@ D03_OTTBORDERPOSTEND6-48=Дякую вам, пане...
 
 # Tramp
 ### Call me Ric.
-D03_OTTBORDERPOSTEND6-49=Клич мене Рік.
+D03_OTTBORDERPOSTEND6-49=Можеш звати мене Рік.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Alright, Ric! I'm Ott.
-D03_OTTBORDERPOSTEND6-50=Гаразд, Рік! Я Отт.
+D03_OTTBORDERPOSTEND6-50=Гаразд, Ріку! Я Отт.
 
 
 # Tramp
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Well, Ott, it's time for me to face my new destiny...as terrible it may be.
-D03_OTTBORDERPOSTEND6-51=Що ж, Отте, мені пора зустріти свою нову долю... хай навіть таку страшну.
+D03_OTTBORDERPOSTEND6-51=Що ж, Отте, мені час зустріти свою нову долю... хай навіть таку страшну.
 
 
 # Ott
@@ -1760,7 +1760,7 @@ D03_OTTBORDERPOSTEND7-2=Він має рацію...
 
 # Ott
 ### Time to do what's right.
-D03_OTTBORDERPOSTEND7-3=Пора чинити правильно.
+D03_OTTBORDERPOSTEND7-3=Час чинити правильно.
 
 
 #----------------------------------------------------
