@@ -626,6 +626,7 @@
 | Full game                  | повна версія гри                     |                                                  |
 | Additional content         | додатковий вміст                     |                                                  |
 | DLC                        | доповнення                           |                                                  |
+| Special                    | спецвипуск                           |                                                  |
 | Extras                     | додатки                              |                                                  |
 | Blink                      | блимання                             |                                                  |
 | Hotspots                   | точки взаємодії                      |                                                  |
