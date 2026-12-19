@@ -110,11 +110,11 @@ Status of every file of the translation, with one column per stage:
 
 ## Brok: Natal Tail
 
-| Item    | Initial Translation | Proof-Reading |
-| :------ | :------------------ | :------------ |
-| T00     | Done                | To Do         |
-| T01     | Done                | To Do         |
-| T02     | To Do               | To Do         |
-| T03     | To Do               | To Do         |
-| T04     | To Do               | To Do         |
-| T99     | To Do               | To Do         |
+| Item | Initial Translation | Proof-Reading |
+| :--- | :------------------ | :------------ |
+| T00  | Done                | Done          |
+| T01  | Done                | Done          |
+| T02  | Done                | To Do         |
+| T03  | To Do               | To Do         |
+| T04  | To Do               | To Do         |
+| T99  | To Do               | To Do         |

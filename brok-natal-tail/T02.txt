@@ -31,35 +31,35 @@
 # Brok
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### My name is Brok. Just...Brok.
-D02_SHAY1-1=
+D02_SHAY1-1=Мене звати Брок. Просто... Брок.
 
 
 # Brok
 ### I'm a self-proclaimed investigator.
-D02_SHAY1-2=
+D02_SHAY1-2=Я самопроголошений детектив.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### Although most of my daily routine consists of odd jobs, helping people in need in exchange for a few Unis...in best cases.
-D02_SHAY1-3=
+D02_SHAY1-3=Хоча більшість моїх буднів - це різні підробітки: допомагаю людям у біді за кілька Юні... у кращому разі.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### Been living all my life in the Slums, so that helps.
-D02_SHAY1-4=
+D02_SHAY1-4=Все життя живу в Нетрях, тож це допомагає.
 
 
 # Brok
 ### Well...except for a few months. But I don't really wanna dwell on that.
-D02_SHAY1-5=
+D02_SHAY1-5=Ну... за винятком кількох місяців. Але мені не дуже хочеться про це згадувати.
 
 
 # Brok
 ### We may not have much over here, but we're doing what we can to survive and help each other.
-D02_SHAY1-6=
+D02_SHAY1-6=У нас тут, може, й небагато чого є, але ми робимо все, щоб вижити й допомогти одне одному.
 
 
 # Brok
@@ -67,661 +67,661 @@ D02_SHAY1-6=
 # NB: Lexicon word in Ukrainian for "Drumers": "мешканці Верхів"
 # NB: Lexicon word in Ukrainian for "Drumer": "мешканець Верхів"
 ### We're certainly not as stuck-up as Drumers. The dome is nothing more than a bubble of comfort that they're stuck in, ignoring reality.
-D02_SHAY1-7=
+D02_SHAY1-7=Ми точно не такі зазнайкуваті, як мешканці Верхів. Купол - це не більше ніж бульбашка комфорту, у якій вони застрягли, заплющивши очі на реальність.
 
 
 # Brok
 ### It was suitable for some. Not for me.
-D02_SHAY1-8=
+D02_SHAY1-8=Комусь це підходило. Але не мені.
 
 
 #----------------------------------------------------
 # Brok
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### Anyway. I was going to Shay's garage, one of my childhood friends.
-D02_SHAY2-1=
+D02_SHAY2-1=Так от. Я йшов до гаража Шей, однієї з моїх друзів дитинства.
 
 
 # Brok
 ### We ran into each other just a few years ago, and have kept up since then. She's a bit on the crazy side, and that muffled call worried me.
-D02_SHAY2-2=
+D02_SHAY2-2=Ми зустрілися випадково лише кілька років тому й відтоді не втрачали зв'язку. Вона трохи божевільна, і той приглушений дзвінок мене стривожив.
 
 
 #----------------------------------------------------
 # Brok
 ### Urgh...no wonder she's so isolated out here. I'll never get used to the stench of that lake.
-D02_SHAY3-1=
+D02_SHAY3-1=Тьху... не дивно, що вона тут така відлюдна. Я ніколи не звикну до смороду того озера.
 
 
 # Brok
 ### The door is open. Good or bad sign?
-D02_SHAY3-2=
+D02_SHAY3-2=Двері відчинені. Добрий знак чи поганий?
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### Shay?
-D02_SHAY3-3=
+D02_SHAY3-3=Шей?
 
 
 #----------------------------------------------------
 # Brok
 ### I decided to take a minute to think before going in.
-D02_SHAYOUTSIDE_DONOTENTER-1=
+D02_SHAYOUTSIDE_DONOTENTER-1=Я вирішив хвилинку подумати, перш ніж зайти.
 
 
 ### One time, I was "accidentally" exposed to a potentially deadly disease.
-D02_SHAYOUTSIDE_DONOTENTER-2=
+D02_SHAYOUTSIDE_DONOTENTER-2=Одного разу я "випадково" опинився під впливом потенційно смертельної хвороби.
 
 ### Thankfully, she had the antidote!
-D02_SHAYOUTSIDE_DONOTENTER-3=
+D02_SHAYOUTSIDE_DONOTENTER-3=На щастя, у неї був антидот!
 
 ### Another time, an alarm was "accidentally" set off, so loud my head hurt all day.
-D02_SHAYOUTSIDE_DONOTENTER-4=
+D02_SHAYOUTSIDE_DONOTENTER-4=Іншого разу "випадково" спрацювала сирена - така гучна, що голова боліла цілий день.
 
 ### But those are nothing compared to... that thing...
-D02_SHAYOUTSIDE_DONOTENTER-5=
+D02_SHAYOUTSIDE_DONOTENTER-5=Але все це ніщо порівняно з... тією штукою...
 
 ### Oh yes, THAT thing. That DARN "accidental" thing.
-D02_SHAYOUTSIDE_DONOTENTER-6=
+D02_SHAYOUTSIDE_DONOTENTER-6=О так, ТА сама штука. Та клята "випадкова" штука.
 
 ### I'll never forget it. That's for sure!
-D02_SHAYOUTSIDE_DONOTENTER-7=
+D02_SHAYOUTSIDE_DONOTENTER-7=Я ніколи її не забуду. Це точно!
 
 ### Someday she might "accidentally" send me back to the dinosaur era, or worse... but I just can't help it.
-D02_SHAYOUTSIDE_DONOTENTER-8=
+D02_SHAYOUTSIDE_DONOTENTER-8=Колись вона "випадково" відправить мене в еру динозаврів, або й гірше... але я нічого не можу з собою вдіяти.
 
 ### ...Oh well. Can't live in fear forever. Besides, I'm way too curious.
-D02_SHAYOUTSIDE_DONOTENTER-9=
+D02_SHAYOUTSIDE_DONOTENTER-9=...Ну що ж. Не можна жити в страху вічно. До того ж я надто цікавий.
 
 ### Let's see what she's up to this time!
-D02_SHAYOUTSIDE_DONOTENTER-10=
+D02_SHAYOUTSIDE_DONOTENTER-10=Погляньмо, що вона цього разу вигадала!
 
 #----------------------------------------------------
 # Brok
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### Shay? Where are you hiding?
-D02_SHAY4-1=
+D02_SHAY4-1=Шей? Де ти сховалася?
 
 
 # Shay
 ### (Muffled) Behind here!
-D02_SHAY4-2=
+D02_SHAY4-2=(Приглушено) За цим!
 
 
 # Brok
 ### Oh. That pile of crates, old clothes, and wires?
-D02_SHAY4-3=
+D02_SHAY4-3=О. Ця купа ящиків, старого одягу й дротів?
 
 
 # Brok
 ### I thought you had an emergency.
-D02_SHAY4-4=
+D02_SHAY4-4=Я думав, у тебе якась надзвичайна ситуація.
 
 
 # Shay
 ### This IS an emergency! I'm stuck!
-D02_SHAY4-5=
+D02_SHAY4-5=ЦЕ і є надзвичайна ситуація! Я застрягла!
 
 
 # Brok
 ### Ah, sorry if I couldn't tell. You're always half-hidden under stuff, busy with something...
-D02_SHAY4-6=
+D02_SHAY4-6=А, вибач, що не зрозумів. Ти ж завжди наполовину під чимось, чимось зайнята...
 
 
 # Shay
 ### Cut the nonsense and get. Me. Out!
-D02_SHAY4-7=
+D02_SHAY4-7=Кинь дурниці й витягни. Мене. Звідси!
 
 
 #----------------------------------------------------
 # Brok
 ### It took some effort to get her free.
-D02_SHAY5-1=
+D02_SHAY5-1=Довелося докласти чимало зусиль, щоб її визволити.
 
 
 # Shay
 ### Phew.
-D02_SHAY5-2=
+D02_SHAY5-2=Фух.
 
 
 # Shay
 ### Alright, great. Back to work.
-D02_SHAY5-3=
+D02_SHAY5-3=Гаразд, чудово. Повертаюся до роботи.
 
 
 # Brok
 ### What?
-D02_SHAY5-4=
+D02_SHAY5-4=Що?
 
 
 # Brok
 ### I came all the way here, and that's all I get?
-D02_SHAY5-5=
+D02_SHAY5-5=Я сюди так далеко йшов, і це все, що я отримую?
 
 
 # Shay
 ### Look, that was a particularly unpleasant situation. I'm not in the mood.
-D02_SHAY5-6=
+D02_SHAY5-6=Слухай, це була вкрай неприємна ситуація. Я не в настрої.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### Shay!...
-D02_SHAY5-7=
+D02_SHAY5-7=Шей...!
 
 
 ### She glanced toward me for the first time and suddenly her attitude changed.
-D02_SHAY5-8=
+D02_SHAY5-8=Вона вперше глянула в мій бік, і раптом її ставлення змінилося.
 
 # Shay
 ### Oh, god.
-D02_SHAY5-9=
+D02_SHAY5-9=О ні.
 
 
 # Brok
 ### What? What?...
-D02_SHAY5-10=
+D02_SHAY5-10=Що? Що...?
 
 
 # Shay
 ### Nothing.
-D02_SHAY5-11=
+D02_SHAY5-11=Нічого.
 
 
 # Shay
 ### I just remembered why I avoid looking at you.
-D02_SHAY5-12=
+D02_SHAY5-12=Я просто згадала, чому уникаю дивитися на тебе.
 
 
 # Brok
 ### You did?
-D02_SHAY5-13=
+D02_SHAY5-13=Невже?
 
 
 # Shay
 ### Because then I can never refuse you anything.
-D02_SHAY5-14=
+D02_SHAY5-14=Бо тоді я ніколи не можу тобі ні в чому відмовити.
 
 
 # Shay
 ### (Ahem, ahem)
-D02_SHAY5-15=
+D02_SHAY5-15=(Кхм, кхм)
 
 
 # Shay
 ### "Myyyy handsome hero. Always here to save me with those big, strong arms!"
-D02_SHAY5-16=
+D02_SHAY5-16="Мій-мій-мій вродливий герою. Завжди тут, щоб урятувати мене оцими великими, сильними руками!"
 
 
 # Brok
 ### Don't overdo it.
-D02_SHAY5-17=
+D02_SHAY5-17=Не перегравай.
 
 
 # Brok
 ### I just thought you'd want to chat. Ya know, like normal people do.
-D02_SHAY5-18=
+D02_SHAY5-18=Я просто думав, що ти схочеш побалакати. Ну, як нормальні люди.
 
 
 # Shay
 ### Exactly. Normal people.
-D02_SHAY5-19=
+D02_SHAY5-19=Саме так. Нормальні люди.
 
 
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### (Shay resumed work)
-D02_SHAY5-20=
+D02_SHAY5-20=(Шей повернулася до роботи)
 
 # Brok
 ### ...
-D02_SHAY5-21=
+D02_SHAY5-21=...
 
 
 # Brok
 ### Some days, I wonder why I'm even your friend.
-D02_SHAY5-22=
+D02_SHAY5-22=Деякими днями я питаю себе, чому я взагалі твій друг.
 
 
 # Shay
 ### You can't resist the company of individuals who are your polar opposite.
-D02_SHAY5-23=
+D02_SHAY5-23=Просто тебе тягне до товариства тих, хто тобі повна протилежність.
 
 
 # Brok
 ### Do you mind at least explaining how ya got stuck like a fly on sticky tape?
-D02_SHAY5-24=
+D02_SHAY5-24=Може, хоч поясниш, як ти застрягла, мов муха на липкій стрічці?
 
 
 # Shay
 ### Ooooh, alright...
-D02_SHAY5-25=
+D02_SHAY5-25=Ооох, гаразд...
 
 
 #----------------------------------------------------
 # Brok
 ### (Suddenly, a certain acquaintaince barged in...)
-D02_SHAY6-1=
+D02_SHAY6-1=(Раптом увірвався один знайомий...)
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Tribot": "Трибот"
 ### (...accompanied by a range of police Tribots.)
-D02_SHAY6-2=
+D02_SHAY6-2=(...у супроводі цілої низки поліцейських Триботів.)
 
 
 #----------------------------------------------------
 # Brok
 # NB: Lexicon word in Ukrainian for "Wes": "Вес"
 ### What the...? Wes?!
-D02_SHAY6B-1=
+D02_SHAY6B-1=Що за чорт...? Вес...?!
 
 
 # Wes
 # NB: Lexicon word in Ukrainian for "Wes": "Вес"
 ### That's commissioner Wes for you, Pork.
-D02_SHAY6B-2=
+D02_SHAY6B-2=Це тобі не хто-небудь, а комісар Вес, Борк.
 
 
 # Wes
 ### Considering your presence here, all my suspicions of shenanigans going on in this garage were well-founded.
-D02_SHAY6B-3=
+D02_SHAY6B-3=З огляду на твою присутність тут, усі мої підозри щодо махінацій у цьому гаражі були цілком обґрунтованими.
 
 
 # Tribotcop
 ### One minute allocated for the individuals to fail to explain themselves.
-D02_SHAY6B-4=
+D02_SHAY6B-4=Особам виділено одну хвилину, щоб спробувати пояснитися.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### The explosion...Shay, it was you?!
-D02_SHAY6B-5=
+D02_SHAY6B-5=Вибух... Шей, це ти...?!
 
 
 # Shay
 ### A minor oopsie.
-D02_SHAY6B-6=
+D02_SHAY6B-6=Дрібна халепа.
 
 
 # Shay
 ### I was working on my cannon burst and I fed it with Zing 31 instead of Zing 21.
-D02_SHAY6B-7=
+D02_SHAY6B-7=Я працювала над своїм гарматним залпом і заправила його Зінгом 31 замість Зінга 21.
 
 
 # Shay
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### I misread the instructions the old Shay gave me. Anyone could make that mistake!
-D02_SHAY6B-8=
+D02_SHAY6B-8=Я неправильно прочитала інструкції, які мені дала стара Шей. Кожен міг би так помилитися!
 
 
 # Brok
 ### Talking to yourself in third person again, huh...
-D02_SHAY6B-9=
+D02_SHAY6B-9=Знову говориш про себе в третій особі, га...
 
 
 # Wes
 ### Cannon burst?
-D02_SHAY6B-10=
+D02_SHAY6B-10=Гарматний залп?
 
 
 # Tribotcop
 ### Our database does not find any record.
-D02_SHAY6B-11=
+D02_SHAY6B-11=Наша база даних не знаходить жодного запису.
 
 
 # Shay
 ### Well, duh. That's the first one in this timeline.
-D02_SHAY6B-12=
+D02_SHAY6B-12=Ну, звісно. Це ж перший у цій часовій лінії.
 
 
 # Shay
 ### Basically, feed the cannon with any material and it will multiply it into thousands of nano particles in the air.
-D02_SHAY6B-13=
+D02_SHAY6B-13=Загалом, заправ гармату будь-яким матеріалом - і вона розмножить його на тисячі наночастинок у повітрі.
 
 
 # Shay
 ### For instance, you could put water inside and you'd get instant rain. Isn't that cool?
-D02_SHAY6B-14=
+D02_SHAY6B-14=Наприклад, можна залити туди воду - і миттєво піде дощ. Хіба це не круто?
 
 
 # Brok
 ### What would you even need that for?!
-D02_SHAY6B-15=
+D02_SHAY6B-15=І навіщо тобі це взагалі потрібно...?!
 
 
 # Shay
 ### For my tim...thermometer.
-D02_SHAY6B-16=
+D02_SHAY6B-16=Для мого ча... термометра.
 
 
 # Tribotcop
 ### The statement from the individual with aqua colored feathers only makes sense at a 3 percent degree.
-D02_SHAY6B-17=
+D02_SHAY6B-17=Заява особи з бірюзовим пір'ям має сенс лише на 3 відсотки.
 
 
 # Wes
 ### Huh-huh.
-D02_SHAY6B-18=
+D02_SHAY6B-18=Хе-хе.
 
 
 # Wes
 ### I'm too old to care. Lemme just confiscate it and call it a day.
-D02_SHAY6B-19=
+D02_SHAY6B-19=Я вже застарий, щоб перейматися. Конфіскую - і край.
 
 
 #----------------------------------------------------
 # Brok
 ### No.
-D02_SHAY6B_NEW_REFUSE-1=
+D02_SHAY6B_NEW_REFUSE-1=Ні.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Wes": "Вес"
 ### You won't get your stinkin' hands on it, Wes.
-D02_SHAY6B_NEW_REFUSE-2=
+D02_SHAY6B_NEW_REFUSE-2=Ви не покладете на неї своїх паскудних рук, Весе.
 
 
 # Shay
 ### Bro. Don't do this.
-D02_SHAY6B_NEW_REFUSE-3=
+D02_SHAY6B_NEW_REFUSE-3=Брате. Не роби цього.
 
 
 # Shay
 ### Believe me, it's not worth it.
-D02_SHAY6B_NEW_REFUSE-4=
+D02_SHAY6B_NEW_REFUSE-4=Повір мені, воно того не варте.
 
 
 # Wes
 ### This isn't a question, Pork. It's an order.
-D02_SHAY6B_NEW_REFUSE-5=
+D02_SHAY6B_NEW_REFUSE-5=Це не питання, Борк. Це наказ.
 
 
 #----------------------------------------------------
 # Brok
 ### Read my lips carefully.
-D02_SHAY6B_NEW_REFUSEAGAIN-1=
+D02_SHAY6B_NEW_REFUSEAGAIN-1=Читайте по губах уважно.
 
 
 # Brok
 ### NO. Screw you and your pile of screws over there!
-D02_SHAY6B_NEW_REFUSEAGAIN-2=
+D02_SHAY6B_NEW_REFUSEAGAIN-2=НІ. Та плювати мені на вас і на вашу купу гвинтів он там!
 
 
 # Wes
 ### Well, too bad for you. I'm too tired to negotiate today.
-D02_SHAY6B_NEW_REFUSEAGAIN-3=
+D02_SHAY6B_NEW_REFUSEAGAIN-3=Що ж, тим гірше для тебе. Я сьогодні занадто втомився вести перемовини.
 
 
 # Wes
 ### By refusing to obey a first-class officer, you are now considered a first-class criminal.
-D02_SHAY6B_NEW_REFUSEAGAIN-4=
+D02_SHAY6B_NEW_REFUSEAGAIN-4=Відмовившись підкорятися офіцеру першого класу, ти тепер вважаєшся злочинцем першого класу.
 
 
 #----------------------------------------------------
 ### (Zap!)
-D02_SHAY6B_NEW_REFUSEAGAIN2-1=
+D02_SHAY6B_NEW_REFUSEAGAIN2-1=(Дзик!)
 
 # Brok
 ### As my consciousness faded into a pile of crumbs, I felt like a total fool.
-D02_SHAY6B_NEW_REFUSEAGAIN2-2=
+D02_SHAY6B_NEW_REFUSEAGAIN2-2=Коли моя свідомість розсипалася на купу крихт, я відчув себе повним йолопом.
 
 
 # Shay
 ### Oh no.
-D02_SHAY6B_NEW_REFUSEAGAIN2-3=
+D02_SHAY6B_NEW_REFUSEAGAIN2-3=О ні.
 
 
 # Shay
 ### Look what you've done. Now my beautiful feathers are disappearing!
-D02_SHAY6B_NEW_REFUSEAGAIN2-4=
+D02_SHAY6B_NEW_REFUSEAGAIN2-4=Поглянь, що ти наробив. Тепер моє прекрасне пір'я зникає!
 
 
 # Shay
 ### [...]
-D02_SHAY6B_NEW_REFUSEAGAIN2-5=
+D02_SHAY6B_NEW_REFUSEAGAIN2-5=[...]
 
 
 # Wes
 ### Err...
-D02_SHAY6B_NEW_REFUSEAGAIN2-6=
+D02_SHAY6B_NEW_REFUSEAGAIN2-6=Ем...
 
 
 # Tribotcop
 ### Master. Why did the blue bird woman disappear into thin air?
-D02_SHAY6B_NEW_REFUSEAGAIN2-7=
+D02_SHAY6B_NEW_REFUSEAGAIN2-7=Господарю. Чому синя жінка-птах розчинилася в повітрі?
 
 
 # Wes
 ### Beats me.
-D02_SHAY6B_NEW_REFUSEAGAIN2-8=
+D02_SHAY6B_NEW_REFUSEAGAIN2-8=А дідько його знає.
 
 
 # Wes
 ### Well, that's turning in our favor. Two criminals down, and I got a nice gun.
-D02_SHAY6B_NEW_REFUSEAGAIN2-9=
+D02_SHAY6B_NEW_REFUSEAGAIN2-9=Що ж, усе складається на нашу користь. Двоє злочинців - і гарний пістолет мені теж дістався.
 
 
 # Wes
 ### We're out.
-D02_SHAY6B_NEW_REFUSEAGAIN2-10=
+D02_SHAY6B_NEW_REFUSEAGAIN2-10=Ідемо звідси.
 
 
 #----------------------------------------------------
 # Wes
 ### Agents.
-D02_SHAY6B_NEW_AFTER-1=
+D02_SHAY6B_NEW_AFTER-1=Агенти.
 
 
 # Tribotcop
 ### Yes, sir.
-D02_SHAY6B_NEW_AFTER-2=
+D02_SHAY6B_NEW_AFTER-2=Так, сер.
 
 
 #----------------------------------------------------
 # Brok
 ### They're out of sight. Good riddance!
-D02_SHAY7-1=
+D02_SHAY7-1=Вони зникли з очей. Ото й добре!
 
 
 # Shay
 ### I still wonder who built that bot.
-D02_SHAY7-2=
+D02_SHAY7-2=Мені досі цікаво, хто збудував того бота.
 
 
 # Brok
 ### Why do you care?
-D02_SHAY7-3=
+D02_SHAY7-3=Тобі яка різниця?
 
 
 # Shay
 ### I mean, it was a pretty advanced one.
-D02_SHAY7-4=
+D02_SHAY7-4=Я маю на увазі, він був доволі передовим.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Tribot": "Трибот"
 ### Looked just like your standard Tribot to me.
-D02_SHAY7-5=
+D02_SHAY7-5=Мені він видався звичайним Триботом.
 
 
 # Shay
 ### You can't be serious.
-D02_SHAY7-6=
+D02_SHAY7-6=Ти серйозно...?
 
 
 # Brok
 ### Guess ya're right, me and technology are like water and sand...incompatible.
-D02_SHAY7-7=
+D02_SHAY7-7=Мабуть, ти права: я й техніка - як вода й пісок... несумісні.
 
 
 # Shay
 ### The expression is "water and oil", though that works too.
-D02_SHAY7-8=
+D02_SHAY7-8=Вислів - "вода й олія", хоча й так теж годиться.
 
 
 # Shay
 ### I'll have to install a security system to prevent intrusions like that in the future.
-D02_SHAY7-9=
+D02_SHAY7-9=Доведеться встановити систему безпеки, щоб уникнути таких вторгнень у майбутньому.
 
 
 # Brok
 ### Or...maybe just don't do illegal stuff?
-D02_SHAY7-10=
+D02_SHAY7-10=Або... може, простіше не робити незаконного?
 
 
 # Shay
 ### ...
-D02_SHAY7-11=
+D02_SHAY7-11=...
 
 
 # Shay
 ### Nah. A security system is easier! And way more exciting.
-D02_SHAY7-12=
+D02_SHAY7-12=Та ні. Система безпеки - простіше! І набагато цікавіше.
 
 
 # Brok
 ### Whatever!
-D02_SHAY7-13=
+D02_SHAY7-13=Байдуже!
 
 
 # Shay
 ### Here, take this.
-D02_SHAY7-14=
+D02_SHAY7-14=Ось, тримай.
 
 
 # Brok
 ### Wait, what? Another gun?!
-D02_SHAY7-15=
+D02_SHAY7-15=Стривай, га...? Ще один пістолет...?!
 
 
 # Shay
 ### My prototype.
-D02_SHAY7-16=
+D02_SHAY7-16=Мій прототип.
 
 
 # Shay
 ### It's a bust. I'll work out my gravitation particle system differently.
-D02_SHAY7-17=
+D02_SHAY7-17=Ця штука - провал. Я перероблю систему гравітаційних частинок інакше.
 
 
 # Shay
 ### Kids can have fun with it!
-D02_SHAY7-18=
+D02_SHAY7-18=Діти можуть з нею побавитися!
 
 
 # Brok
 ### Say...The gun is nice and all but...that doesn't sound super appropriate.
-D02_SHAY7-19=
+D02_SHAY7-19=Слухай... Пістолет гарний, але... звучить не надто доречно.
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### But that makes me think...I'd love to give something nice to Graff. He's always so stressed out.
-D02_SHAY7-20=
+D02_SHAY7-20=Але це мене наводить на думку... Я б із задоволенням подарував щось гарне Граффу. Він завжди такий напружений.
 
 
 # Shay
 ### What does he love and is missing the most from his life?
-D02_SHAY7-21=
+D02_SHAY7-21=Що він любить і чого найбільше йому бракує в житті?
 
 
 # Brok
 ### Let's see...
-D02_SHAY7-22=
+D02_SHAY7-22=Подивимося...
 
 
 # Brok
 ### He loves electronic doodads...and his school friend. Forgot his name.
-D02_SHAY7-23=
+D02_SHAY7-23=Він любить електронні штучки... і свого шкільного друга. Забув, як його звати.
 
 
 # Brok
 ### Like, maybe something he could use to play with him from a distance?
-D02_SHAY7-24=
+D02_SHAY7-24=Тобто, може, щось таке, щоб грати з ним на відстані?
 
 
 # Brok
 ### Does something like that even exist?
-D02_SHAY7-25=
+D02_SHAY7-25=Таке взагалі існує?
 
 
 # Shay
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### (Groan) A computer, Brok. You just described a computer.
-D02_SHAY7-26=
+D02_SHAY7-26=(Стогін) Комп'ютер, Брок. Ти щойно описав комп'ютер.
 
 
 # Brok
 ### Oh! Right. Got one?
-D02_SHAY7-27=
+D02_SHAY7-27=О! Точно. Маєш такий?
 
 
 # Shay
 ### Yep. Got that one from the lake. It was starting to leak and pollute it.
-D02_SHAY7-28=
+D02_SHAY7-28=Ага. Оцей я витягла з озера. Він почав протікати й забруднювати озеро.
 
 
 # Shay
 ### Still in working condition though!
-D02_SHAY7-29=
+D02_SHAY7-29=Але ж він досі робочий!
 
 
 # Brok
 ### Eww...if you don't mind the fetidness. I'll clean it.
-D02_SHAY7-30=
+D02_SHAY7-30=Фу... якщо тебе не бентежить цей сморід. Я його почищу.
 
 
 # Shay
 ### Suit yourself. Consider this a gift for helping me out!
-D02_SHAY7-31=
+D02_SHAY7-31=Як хочеш. Вважай, що це подарунок за те, що допоміг мені!
 
 
 # Brok
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### Thanks! Now you're more like the Shay I know.
-D02_SHAY7-32=
+D02_SHAY7-32=Спасибі! Ось тепер ти більше схожа на ту Шей, яку я знаю.
 
 
 # Brok
 ### What time is it?
-D02_SHAY7-33=
+D02_SHAY7-33=Котра година?
 
 
 # Shay
 ### 3 P.M.
-D02_SHAY7-34=
+D02_SHAY7-34=Третя дня.
 
 
 # Brok
 ### Oh god! I'm super late! My client's gonna kill me!
-D02_SHAY7-35=
+D02_SHAY7-35=О ні! Я страшенно запізнююся! Клієнт мене вб'є!
 
 
 # Shay
 ### Hopefully not. That would be inconvenient.
-D02_SHAY7-36=
+D02_SHAY7-36=Сподіваюся, ні. Це було б незручно.
 
 
 # Brok
 ### See ya!
-D02_SHAY7-37=
+D02_SHAY7-37=Бувай!
 
 
 #----------------------------------------------------
 # Wes
 ### ...insert any material and it will multiply in the air.
-D02_SHAY_AFTERWES-1=
+D02_SHAY_AFTERWES-1=...вставити будь-який матеріал - і він розмножиться в повітрі.
 
 
 # Wes
 ### How about ice?...
-D02_SHAY_AFTERWES-2=
+D02_SHAY_AFTERWES-2=А як щодо льоду...?
 
 
 # Wes
 ### This could make for a handy weapon.
-D02_SHAY_AFTERWES-3=
+D02_SHAY_AFTERWES-3=З цього може вийти зручна зброя.
 
 
 #----------------------------------------------------
@@ -729,466 +729,466 @@ D02_SHAY_AFTERWES-3=
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### My name is Ott. I've been a citizen of the Slums my whole life.
-D02_OTT1-1=
+D02_OTT1-1=Мене звати Отт. Я мешканець Нетрів усе своє життя.
 
 
 ### I have Miscerigenus syndrome.
-D02_OTT1-2=
+D02_OTT1-2=У мене синдром місцеригенусу.
 
 ### In other words, I inherited a specific combination of recessive genes from both of my parents, forming a genetical anomaly.
-D02_OTT1-3=
+D02_OTT1-3=Іншими словами, я успадкував від обох батьків особливу комбінацію рецесивних генів, що утворила генетичну аномалію.
 
 ### Usually, children have dominant genes from just one of their parents, so that species expresses itself.
-D02_OTT1-4=
+D02_OTT1-4=Зазвичай діти отримують домінантні гени лише від одного з батьків, тож проявляється один вид.
 
 ### Me? Both species express themselves. I'm a mixed breed.
-D02_OTT1-5=
+D02_OTT1-5=А я? В мене проявляються обидва види. Я мішана порода.
 
 ### Due to this, I've been mocked, thrown aside, and got called a lot of things in my life.
-D02_OTT1-6=
+D02_OTT1-6=Через це з мене сміялися, відкидали, і за життя мене як тільки не називали.
 
 ### Most words I wouldn't dare to repeat.
-D02_OTT1-7=
+D02_OTT1-7=Більшість слів я не наважуся повторити.
 
 ### Lately, people say I look like pastry. Probably the weirdest, but at least it's not as offensive as usual.
-D02_OTT1-8=
+D02_OTT1-8=Останнім часом люди кажуть, що я схожий на тістечко. Мабуть, найдивніше, але принаймні не так образливо, як зазвичай.
 
 # NB: Lexicon word in Ukrainian for "Slumers": "мешканці Нетрів / нетрівці"
 # NB: Lexicon word in Ukrainian for "Slumer": "мешканець Нетрів / нетрівець"
 ### Slumers can't stand or understand being different. Anything they're not used to is treated as illness and they see it as ugly.
-D02_OTT1-9=
+D02_OTT1-9=Нетрівці не терплять і не розуміють іншості. Усе, до чого вони не звикли, вважають хворобою і бачать у цьому потворність.
 
 ### I don't know if I can blame them, but it still hurts.
-D02_OTT1-10=
+D02_OTT1-10=Не знаю, чи можу їх звинувачувати, але мені все одно боляче.
 
 ### Besides my parents, I don't have many friends who accept me the way I am.
-D02_OTT1-11=
+D02_OTT1-11=Крім батьків, у мене мало друзів, які приймають мене таким, як я є.
 
 # NB: Lexicon word in Ukrainian for "The Dome": "Купол"
 ### Will it be the same when I become an official resident of the dome?
-D02_OTT1-12=
+D02_OTT1-12=А як я стану офіційним мешканцем Купола - чи буде так само?
 
 ### I guess we'll see...
-D02_OTT1-13=
+D02_OTT1-13=Побачимо...
 
 ### But first, today...I need to find a job.
-D02_OTT1-14=
+D02_OTT1-14=Але спершу, сьогодні... мені треба знайти роботу.
 
 #----------------------------------------------------
 # Ott
 ### The main Border Post.
-D02_OTT2-1=
+D02_OTT2-1=Головний прикордонний пост.
 
 
 # Ott
 ### The place that separates our world from theirs.
-D02_OTT2-2=
+D02_OTT2-2=Місце, що відділяє наш світ від їхнього.
 
 
 # Ott
 ### ...
-D02_OTT2-3=
+D02_OTT2-3=...
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### Oh no. How can I expect to earn Unis when there's no one here...
-D02_OTT2-4=
+D02_OTT2-4=О ні. Як же я заріблю Юні, коли тут нікого нема...?
 
 
 # Ott
 ### No, actually...there is someone...or rather, something.
-D02_OTT2-5=
+D02_OTT2-5=Ні, насправді... тут хтось є... точніше, щось.
 
 
 # Ott
 ### Hello?
-D02_OTT2-6=
+D02_OTT2-6=Добрий день?
 
 
 # Bolt
 ### Please - do not - mind me. I am - working.
-D02_OTT2-7=
+D02_OTT2-7=Будь ласка - не зважайте - на мене. Я - працюю.
 
 
 # Ott
 ### Oh, I see. You're managing those packages, right?
-D02_OTT2-8=
+D02_OTT2-8=О, зрозуміло. Ви ж керуєте тими посилками, так?
 
 
 # Ott
 ### Well, that's exactly what I'm looking for.
-D02_OTT2-9=
+D02_OTT2-9=Ну, це саме те, що я шукаю.
 
 
 # Bolt
 ### Looking for - packages?
-D02_OTT2-10=
+D02_OTT2-10=Шукаєте - посилки?
 
 
 # Ott
 ### No. Work!
-D02_OTT2-11=
+D02_OTT2-11=Ні. Роботу!
 
 
 # Bolt
 ### In all - these years - no human - had asked - me!
-D02_OTT2-12=
+D02_OTT2-12=За всі - ці роки - жодна людина - не питала - мене!
 
 
 # Ott
 ### You look happy!
-D02_OTT2-13=
+D02_OTT2-13=Ви маєте щасливий вигляд!
 
 
 # Bolt
 ### I am!
-D02_OTT2-14=
+D02_OTT2-14=Так, я щасливий!
 
 
 # Ott
 ### Good! So, how could I help?
-D02_OTT2-15=
+D02_OTT2-15=Добре! То як я можу допомогти?
 
 
 # Ott
 ### Looks like all you do is press those buttons, right?
-D02_OTT2-16=
+D02_OTT2-16=Схоже, ви тільки й робите, що тиснете ті кнопки, так?
 
 
 # Bolt
 ### Yes! Let me - think.
-D02_OTT2-17=
+D02_OTT2-17=Так! Дайте - подумати.
 
 
 # Bolt
 ### How about - sharing?
-D02_OTT2-18=
+D02_OTT2-18=Як щодо - розподілу?
 
 
 # Ott
 ### Like, splitting the tasks?
-D02_OTT2-19=
+D02_OTT2-19=Тобто розділити завдання?
 
 
 # Bolt
 ### You do - the bottom - left packages.
-D02_OTT2-20=
+D02_OTT2-20=Ви берете - нижні - ліві посилки.
 
 
 # Bolt
 ### I handle - the top - and the right ones.
-D02_OTT2-21=
+D02_OTT2-21=Я беру - верхні - і праві.
 
 
 # Ott
 ### Sounds good!
-D02_OTT2-22=
+D02_OTT2-22=Звучить добре!
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### Although...I need to earn some Unis.
-D02_OTT2-23=
+D02_OTT2-23=Хоча... мені треба заробити трохи Юні.
 
 
 # Bolt
 ### Oh. I do - not make - any money.
-D02_OTT2-24=
+D02_OTT2-24=О. Я не - заробляю - жодних грошей.
 
 
 # Bolt
 ### I am - just an - old robot.
-D02_OTT2-25=
+D02_OTT2-25=Я - просто - старий робот.
 
 
 # Bolt
 ### I cannot - even remember - for what - purpose I - was created.
-D02_OTT2-26=
+D02_OTT2-26=Я не можу - навіть згадати - для чого - мене - створили.
 
 
 # Bolt
 ### My memory - was formatted - about a decade - ago.
-D02_OTT2-27=
+D02_OTT2-27=Мою пам'ять - відформатували - близько десяти років - тому.
 
 
 # Bolt
 ### I am - sorry.
-D02_OTT2-28=
+D02_OTT2-28=Мені - шкода.
 
 
 # Ott
 ### It's okay! I'm still willing to help for a bit.
-D02_OTT2-29=
+D02_OTT2-29=Усе гаразд! Я все одно готовий трохи допомогти.
 
 
 # Bolt
 ### You would - do that? For free?
-D02_OTT2-30=
+D02_OTT2-30=Ви - зробите це? Безкоштовно?
 
 
 # Ott
 ### Well...if it makes you happy, why not?
-D02_OTT2-31=
+D02_OTT2-31=Ну... якщо це вас тішить, чому б і ні?
 
 
 # Ott
 ### What's your name?
-D02_OTT2-32=
+D02_OTT2-32=Як вас звати?
 
 
 # Bolt
 # NB: Lexicon word in Ukrainian for "Bolt": "Болт"
 ### I am - Bolt.
-D02_OTT2-33=
+D02_OTT2-33=Я - Болт.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Bolt": "Болт"
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Glad to meet you, Bolt. I'm Ott!
-D02_OTT2-34=
+D02_OTT2-34=Радий познайомитися, Болте. Я Отт!
 
 
 # Bolt
 ### Oh, you - do look - very attractive.
-D02_OTT2-35=
+D02_OTT2-35=О, ви - справді виглядаєте - дуже привабливо.
 
 
 # Ott
 ### Er...
-D02_OTT2-36=
+D02_OTT2-36=Ем...
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### No no, I mean Ott. O, T, T.
-D02_OTT2-37=
+D02_OTT2-37=Ні-ні, я мав на увазі Отт. О, Т, Т.
 
 
 # Bolt
 ### Is that - so. My processor - cannot handle - all humans - languages subtilities.
-D02_OTT2-38=
+D02_OTT2-38=Ось - як. Мій процесор - не дає ради - з усіма - тонкощами людських мов.
 
 
 # Ott
 ### ...should we start then?
-D02_OTT2-39=
+D02_OTT2-39=...тож почнімо...?
 
 
 #----------------------------------------------------
 # Ott
 # NB: Lexicon word in Ukrainian for "Bolt": "Болт"
 ### I helped Bolt for two hours.
-D02_OTT3-1=
+D02_OTT3-1=Я допомагав Болту дві години.
 
 
 # Ott
 ### He told me about his technical capabilities, how he was made for this one specific task, his fear of being replaced, and his battery running out...
-D02_OTT3-2=
+D02_OTT3-2=Він розповів мені про свої технічні можливості, про те, що його створили для одного конкретного завдання, про свій страх, що його замінять, і що батарея сяде...
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### On my end, I told him everything about myself, about <col=BLUE>Natal Untail</col> and how it was a special day.
-D02_OTT3-3=
+D02_OTT3-3=Зі свого боку, я розповів йому все про себе, про <col=BLUE>Безхвосте Різдво</col> і про те, що це особливий день.
 
 
 # Ott
 ### I know he was just a processor unit, but I still kinda felt bad for him.
-D02_OTT3-4=
+D02_OTT3-4=Я знаю, він був лише процесорним блоком, але мені все одно було його трохи шкода.
 
 
 # Ott
 ### In a convoluted way, I felt closer to him than with most humans.
-D02_OTT3-5=
+D02_OTT3-5=Якщо так можна сказати, я відчув себе ближчим до нього, ніж до більшості людей.
 
 
 # Ott
 ### That's just like me...having more fun with a robot over other teenagers.
-D02_OTT3-6=
+D02_OTT3-6=Це так схоже на мене... мені цікавіше з роботом, ніж з іншими підлітками.
 
 
 # Ott
 ### Despite the monotonous work, it was a fun time.
-D02_OTT3-7=
+D02_OTT3-7=Попри одноманітну роботу, час минув весело.
 
 
 # Ott
 ### Too much time.
-D02_OTT3-8=
+D02_OTT3-8=Забагато часу.
 
 
 # Ott
 ### I promised him to do it again someday, but I was not earning any money.
-D02_OTT3-9=
+D02_OTT3-9=Я пообіцяв йому колись повторити це, але грошей я так і не заробляв.
 
 
 # Ott
 ### So I left and watched the border. I stayed there, lost in thought.
-D02_OTT3-10=
+D02_OTT3-10=Тож я пішов і дивився на кордон. Я так і стояв там, поринувши в думки.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Bolt": "Болт"
 ### Suddenly, Bolt called out for me.
-D02_OTT3-11=
+D02_OTT3-11=Раптом мене гукнув Болт.
 
 
 #----------------------------------------------------
 # Bolt
 ### I have - good news!
-D02_OTT4-1=
+D02_OTT4-1=У мене - добрі новини!
 
 
 # Bolt
 ### While you - were away - I checked - the manual.
-D02_OTT4-2=
+D02_OTT4-2=Поки вас - не було - я перевірив - інструкцію.
 
 
 # Bolt
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### There is - a mode - to earn - Unis through - cashback!
-D02_OTT4-3=
+D02_OTT4-3=Є - режим - заробляти - Юні через - кешбек!
 
 
 # Bolt
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### Only - 0.01 Uni - per package - delivered - since the - start of - the day.
-D02_OTT4-4=
+D02_OTT4-4=Лише - 0.01 Юні - за посилку - доставлену - від - початку - дня.
 
 
 # Bolt
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### In total - I have - sent you - 40 Unis.
-D02_OTT4-5=
+D02_OTT4-5=Загалом - я надіслав - вам - 40 Юні.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Bolt": "Болт"
 ### Oh wow! Thank you so much, Bolt!
-D02_OTT4-6=
+D02_OTT4-6=Ого! Дуже вам дякую, Болте!
 
 
 # Bolt
 ### I was - helpful?
-D02_OTT4-7=
+D02_OTT4-7=Я - допоміг?
 
 
 # Ott
 ### Very!
-D02_OTT4-8=
+D02_OTT4-8=Дуже!
 
 
 # Bolt
 ### I am - glad.
-D02_OTT4-9=
+D02_OTT4-9=Я - радий.
 
 
 # Ott
 ### But I have to go now. Time to buy myself something before it's too late...
-D02_OTT4-10=
+D02_OTT4-10=Але мені вже час. Пора купити собі щось, поки не пізно...
 
 
 # Bolt
 ### I understand.
-D02_OTT4-11=
+D02_OTT4-11=Розумію.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### Happy <col=BLUE>Natal Untail</col>!
-D02_OTT4-12=
+D02_OTT4-12=Щасливого <col=BLUE>Безхвостого Різдва</col>!
 
 
 # Bolt
 ### Goodbye, friend!
-D02_OTT4-13=
+D02_OTT4-13=Прощавайте, друже!
 
 
 # Ott
 ### ...
-D02_OTT4-14=
+D02_OTT4-14=...
 
 
 #----------------------------------------------------
 # Graff
 # NB: Lexicon word in Ukrainian for "The Untail": "Безхвостя (релігія) / Безхвостий (бог)"
 ### After the Untail believer incident, I was back in front of my apartment.
-D02_MOUSE1-1=
+D02_MOUSE1-1=Після випадку з вірянином Безхвостого я знову стояв перед своєю квартирою.
 
 
 # Graff
 ### I had a sinking feeling that I was being followed...and it didn't take long to confirm I was.
-D02_MOUSE1-2=
+D02_MOUSE1-2=Мене охопило недобре відчуття, що за мною стежать... і невдовзі я в цьому переконався.
 
 
 #----------------------------------------------------
 # Rat
 ### Hello, kitty.
-D02_MOUSE2-1=
+D02_MOUSE2-1=Здоров, котику.
 
 
 # Graff
 ### ...!
-D02_MOUSE2-2=
+D02_MOUSE2-2=...!
 
 
 # Graff
 ### Don't move! I can defend myself!
-D02_MOUSE2-3=
+D02_MOUSE2-3=Не рухайся! Я й сам за себе постою!
 
 
 # Rat
 ### No, you got it wrong, I need your help!
-D02_MOUSE2-4=
+D02_MOUSE2-4=Та ні, ти не так зрозумів, мені потрібна твоя поміч!
 
 
 # Graff
 ### Hey, aren't you a rat?
-D02_MOUSE2-5=
+D02_MOUSE2-5=Гей, а ти хіба не щур?
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Squealer": "Верескун"
 ### No, wait...You're a Squealer? Those banned former activists I've heard about?!
-D02_MOUSE2-6=
+D02_MOUSE2-6=Ні, зачекай... Ти Верескун? З тих заборонених колишніх активістів, про яких я чув...?!
 
 
 # Rat
 ### Of course not! I'm a mouse. Rats don't have a mustache!
-D02_MOUSE2-7=
+D02_MOUSE2-7=Та де там! Я миша. Щурі ж вусів не мають!
 
 
 # Rat
 ### See?
-D02_MOUSE2-8=
+D02_MOUSE2-8=Бач?
 
 
 # Graff
 ### Err...
-D02_MOUSE2-9=
+D02_MOUSE2-9=Е-е...
 
 
 # Rat
 ### But like them, I'm homeless.
-D02_MOUSE2-10=
+D02_MOUSE2-10=Але ж я, як і вони, без хати.
 
 
 # Rat
 ### Sleeping on da floor is making my back ache...
-D02_MOUSE2-11=
+D02_MOUSE2-11=Сплю на підлозі, то ж спина розболілася...
 
 
 # Rat
 # NB: Lexicon word in Ukrainian for "Drumers": "мешканці Верхів"
 # NB: Lexicon word in Ukrainian for "Drumer": "мешканець Верхів"
 ### When Drumers throw away their old mattresses, they're sorted out and fall into dat landfill over there.
-D02_MOUSE2-12=
+D02_MOUSE2-12=Коли мешканці Верхів викидають свої старі матраци, їх сортують, і вони падають он на те звалище.
 
 
 #----------------------------------------------------
@@ -1196,830 +1196,830 @@ D02_MOUSE2-12=
 # NB: Lexicon word in Ukrainian for "Slumers": "мешканці Нетрів / нетрівці"
 # NB: Lexicon word in Ukrainian for "Slumer": "мешканець Нетрів / нетрівець"
 ### Other Slumers are watching over dis spot to grab'em and do some fishy business.
-D02_MOUSE2B-1=
+D02_MOUSE2B-1=А інші нетрівці пильнують це місце, шоб хапнути їх і провернути якісь мутні справи.
 
 
 # Rat
 ### Thankfully, today there are several mattresses available! Lucky day!
-D02_MOUSE2B-2=
+D02_MOUSE2B-2=Слава небесам, сьогодні он кілька матраців є! Щасливий день!
 
 
 # Rat
 ### But I can't access dis area without being chased by drones.
-D02_MOUSE2B-3=
+D02_MOUSE2B-3=Але ж на те місце не потрапити, шоб за тобою не гналися дрони.
 
 
 # Rat
 ### See, I may have done one or two bad things in da past and...
-D02_MOUSE2B-4=
+D02_MOUSE2B-4=Бач, я, може, й зробив у минулому одне-два лихих діла і...
 
 
 # Graff
 ### Thought so.
-D02_MOUSE2B-5=
+D02_MOUSE2B-5=Так і думав.
 
 
 # Rat
 ### No, please don't leave!
-D02_MOUSE2B-6=
+D02_MOUSE2B-6=Ні, не йди, прошу ж тебе!
 
 
 # Rat
 ### I'd be forever indebted to you if you could get me one!
-D02_MOUSE2B-7=
+D02_MOUSE2B-7=Хай я до віку боржник, якшо ти мені один дістанеш!
 
 
 # Graff
 ### How do I know you're not going to use it in trafficking, like you mentioned?
-D02_MOUSE2B-8=
+D02_MOUSE2B-8=Звідки мені знати, що ти не використаєш його для торгівлі, як сам казав?
 
 
 # Rat
 ### Simple. Look.
-D02_MOUSE2B-9=
+D02_MOUSE2B-9=Просто. Дивись-но.
 
 
 ### The rat showed me his back. He wasn't lying, judging by the various bruises...
-D02_MOUSE2B-10=
+D02_MOUSE2B-10=Щур повернувся до мене спиною. Судячи з різноманітних синців, він не брехав...
 
 ### Although I wondered if they were really caused by just uncomfortable conditions.
-D02_MOUSE2B-11=
+D02_MOUSE2B-11=Щоправда, я засумнівався, чи були вони справді лише від незручних умов.
 
 # Rat
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### 100 Unis. Dat's all the Unis I have on this coupon.
-D02_MOUSE2B-12=
+D02_MOUSE2B-12=100 Юні. Більше Юні на цьому купоні в мене нема.
 
 
 #----------------------------------------------------
 # NB: Lexicon word in Ukrainian for "Squealer": "Верескун"
 ### Me? Helping a Squealer?!
-D02_MOUSE2B_NEW_REFUSE-1=
+D02_MOUSE2B_NEW_REFUSE-1=Я? Допомагати Верескуну?!
 
 ### Those lowlifes would cheat, lie, and betray at every turn. Basically, it's their way of life.
-D02_MOUSE2B_NEW_REFUSE-2=
+D02_MOUSE2B_NEW_REFUSE-2=Ці покидьки мухлюють, брешуть і зраджують на кожному кроці. По суті, це їхній спосіб життя.
 
 ### Or so I've been told.
-D02_MOUSE2B_NEW_REFUSE-3=
+D02_MOUSE2B_NEW_REFUSE-3=Принаймні, так мені казали.
 
 # Graff
 ### Get lost!
-D02_MOUSE2B_NEW_REFUSE-4=
+D02_MOUSE2B_NEW_REFUSE-4=Забирайся!
 
 
 # Rat
 ### Aww...
-D02_MOUSE2B_NEW_REFUSE-5=
+D02_MOUSE2B_NEW_REFUSE-5=Ой...
 
 
 # Rat
 ### No one helps me...
-D02_MOUSE2B_NEW_REFUSE-6=
+D02_MOUSE2B_NEW_REFUSE-6=Ніхто ж мені не допоможе...
 
 
 # Graff
 ### Shoo!
-D02_MOUSE2B_NEW_REFUSE-7=
+D02_MOUSE2B_NEW_REFUSE-7=Киш!
 
 
 #----------------------------------------------------
 ### As I watched the rodent walk away, I suddenly felt something stir deep inside me.
-D02_MOUSE2B_NEW_REFUSE2-1=
+D02_MOUSE2B_NEW_REFUSE2-1=Дивлячись, як гризун іде геть, я раптом відчув, що в мені щось ворухнулося.
 
 ### A weird, hollow sensation, like I was being sucked into a black hole...
-D02_MOUSE2B_NEW_REFUSE2-2=
+D02_MOUSE2B_NEW_REFUSE2-2=Дивне, порожнє відчуття, ніби мене затягує в чорну діру...
 
 ### Was it... remorse?...
-D02_MOUSE2B_NEW_REFUSE2-3=
+D02_MOUSE2B_NEW_REFUSE2-3=Невже це... докори сумління...?
 
 ### So many emotions swirled inside me... like a cocktail ready to explode.
-D02_MOUSE2B_NEW_REFUSE2-4=
+D02_MOUSE2B_NEW_REFUSE2-4=Стільки емоцій вирувало в мені... мов коктейль, готовий вибухнути.
 
 ### I... had to do something, or I felt I was going to burst.
-D02_MOUSE2B_NEW_REFUSE2-5=
+D02_MOUSE2B_NEW_REFUSE2-5=Я... мав щось зробити, бо відчував, що от-от лусну.
 
 # Graff
 ### Wait!
-D02_MOUSE2B_NEW_REFUSE2-6=
+D02_MOUSE2B_NEW_REFUSE2-6=Стривай!
 
 
 # Graff
 ### I... I've changed my mind.
-D02_MOUSE2B_NEW_REFUSE2-7=
+D02_MOUSE2B_NEW_REFUSE2-7=Я... Я передумав.
 
 
 #----------------------------------------------------
 ### In the situation I was in, I decided it was worth a shot. Hopefully I wouldn't regret it...
-D02_MOUSE2B_NEW_AFTER-1=
+D02_MOUSE2B_NEW_AFTER-1=У становищі, в якому я опинився, я вирішив, що варто спробувати. Сподівався, що не пожалкую...
 
 # Graff
 ### Deal.
-D02_MOUSE2B_NEW_AFTER-2=
+D02_MOUSE2B_NEW_AFTER-2=Домовились.
 
 
 # Rat
 ### Yessss!
-D02_MOUSE2B_NEW_AFTER-3=
+D02_MOUSE2B_NEW_AFTER-3=Є-є-є!
 
 
 # Rat
 ### I'll be waiting here at dis exact spot! Thanks, lil fella'!
-D02_MOUSE2B_NEW_AFTER-4=
+D02_MOUSE2B_NEW_AFTER-4=Я чекатиму ось тут, на цьому самісінькому місці! Спасибі, малюк!
 
 
 #----------------------------------------------------
 # Graff
 ### He stayed in the shadows. Clearly he didn't want to take any risk.
-D02_MOUSE2C-1=
+D02_MOUSE2C-1=Він лишився в тіні. Вочевидь, ризикувати не хотів.
 
 
 # Graff
 ### One thing was for sure, I was acting far from my comfort zone today...
-D02_MOUSE2C-2=
+D02_MOUSE2C-2=Одне було певно: сьогодні я діяв далеко за межами своєї зони комфорту...
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Director": "директорка"
 ### Was this what the Director intended?
-D02_MOUSE2C-3=
+D02_MOUSE2C-3=Невже саме це й задумала директорка?
 
 
 # Graff
 ### I had to go through a barbed wire fence to access the landfill.
-D02_MOUSE2C-4=
+D02_MOUSE2C-4=Щоб дістатися звалища, мені довелося пролізти крізь паркан із колючого дроту.
 
 
 # Graff
 ### Proof that I wasn't the first one to cross, a massive hole had been cut with pliers, and I was secretly thankful to this anonymous robber.
-D02_MOUSE2C-5=
+D02_MOUSE2C-5=Доказом, що я тут не перший, була величезна діра, прорізана кусачками, і я подумки дякував цьому безіменному злодієві.
 
 
 # Graff
 ### I picked a small mattress, at least that'd be easier to carry.
-D02_MOUSE2C-6=
+D02_MOUSE2C-6=Я обрав маленький матрац: його хоч легше буде нести.
 
 
 # Graff
 ### Ooof, that's still really heavy though...
-D02_MOUSE2C-7=
+D02_MOUSE2C-7=Ох і важкий же він...
 
 
 ### At my own pace I was slowly getting back, when...
-D02_MOUSE2C-8=
+D02_MOUSE2C-8=Я неспішно повертався назад, коли...
 
 #----------------------------------------------------
 # Drone
 # NB: Lexicon word in Ukrainian for "The Triangle": "Трикутник"
 # NB: Lexicon word in Ukrainian for "Squealer": "Верескун"
 ### Unauthorized Squealer citizen. You are banned under regulation 1B of the Triangle.
-D02_MOUSE3-1=
+D02_MOUSE3-1=Несанкціонований громадянин-Верескун. Вас заборонено правилом 1B Трикутника.
 
 
 # Graff
 ### Oh no!
-D02_MOUSE3-2=
+D02_MOUSE3-2=О ні!
 
 
 #----------------------------------------------------
 # Graff
 # NB: Lexicon word in Ukrainian for "Squealer": "Верескун"
 ### I was right! He was a Squealer.
-D02_MOUSE4-1=
+D02_MOUSE4-1=Я був правий! Він Верескун.
 
 
 # Graff
 ### The rat started to flee, but it was too late and there was nowhere to hide. The flying apparatus of death was about to shoot.
-D02_MOUSE4-2=
+D02_MOUSE4-2=Щур кинувся тікати, але було пізно, і сховатися не було де. Летючий апарат смерті ось-ось мав вистрілити.
 
 
 #----------------------------------------------------
 ### I didn't think twice.
-D02_MOUSE4_NEW_PUSHTHERAT-1=
+D02_MOUSE4_NEW_PUSHTHERAT-1=Я не думав двічі.
 
 ### Better him than me.
-D02_MOUSE4_NEW_PUSHTHERAT-2=
+D02_MOUSE4_NEW_PUSHTHERAT-2=Хай краще він, ніж я.
 
 ### The drone was about to fire. I put all my strength into it...
-D02_MOUSE4_NEW_PUSHTHERAT-3=
+D02_MOUSE4_NEW_PUSHTHERAT-3=Дрон ось-ось мав стрельнути. Я вклав у це всю силу...
 
 ### And hurled the fat rat straight at the drone.
-D02_MOUSE4_NEW_PUSHTHERAT-4=
+D02_MOUSE4_NEW_PUSHTHERAT-4=І жбурнув товстого щура просто в дрона.
 
 # Rat
 ### Gah!!!
-D02_MOUSE4_NEW_PUSHTHERAT-5=
+D02_MOUSE4_NEW_PUSHTHERAT-5=А-а-а!!!
 
 
 #----------------------------------------------------
 ### A red light.
-D02_MOUSE4_NEW_PUSHTHERAT2-1=
+D02_MOUSE4_NEW_PUSHTHERAT2-1=Червоне світло.
 
 ### A big, round shape collapsed onto the mattress...conveniently.
-D02_MOUSE4_NEW_PUSHTHERAT2-2=
+D02_MOUSE4_NEW_PUSHTHERAT2-2=Велика кругла постать завалилася на матрац... як на замовлення.
 
 ### The murder machine stayed there for a minute, silently observing.
-D02_MOUSE4_NEW_PUSHTHERAT2-3=
+D02_MOUSE4_NEW_PUSHTHERAT2-3=Машина-вбивця завмерла там на хвилину, мовчки спостерігаючи.
 
 ### And without warning, it vanished.
-D02_MOUSE4_NEW_PUSHTHERAT2-4=
+D02_MOUSE4_NEW_PUSHTHERAT2-4=І без жодного попередження вона зникла.
 
 ### I started putting distance between myself and that awkward scene.
-D02_MOUSE4_NEW_PUSHTHERAT2-5=
+D02_MOUSE4_NEW_PUSHTHERAT2-5=Я почав віддалятися від цієї незручної сцени.
 
 ### Once I was far enough, I turned back. Part of me unwilling to believe what I'd just done, needing to confirm it...
-D02_MOUSE4_NEW_PUSHTHERAT2-6=
+D02_MOUSE4_NEW_PUSHTHERAT2-6=Відійшовши досить далеко, я озирнувся. Частина мене не вірила в те, що я щойно зробив, і прагнула впевнитися...
 
 ### ...and then, a relief.
-D02_MOUSE4_NEW_PUSHTHERAT2-7=
+D02_MOUSE4_NEW_PUSHTHERAT2-7=...а тоді - полегшення.
 
 # NB: Lexicon word in Ukrainian for "Aircar": "аеромобіль"
 ### The big mass was no longer lying flat, but hopping behind a demolished street Aircar.
-D02_MOUSE4_NEW_PUSHTHERAT2-8=
+D02_MOUSE4_NEW_PUSHTHERAT2-8=Ця велика маса вже не лежала, а стрибала за розтрощеним вуличним аеромобілем.
 
 ### Somehow, he made it.
-D02_MOUSE4_NEW_PUSHTHERAT2-9=
+D02_MOUSE4_NEW_PUSHTHERAT2-9=Якось йому це вдалося.
 
 ### Not thanks to me, anyway.
-D02_MOUSE4_NEW_PUSHTHERAT2-10=
+D02_MOUSE4_NEW_PUSHTHERAT2-10=Утім, не завдяки мені.
 
 #----------------------------------------------------
 # Graff
 ### I ran as fast as my legs could carry me.
-D02_MOUSE4_NEW_RUNAWAY-1=
+D02_MOUSE4_NEW_RUNAWAY-1=Я біг так швидко, як тільки несли ноги.
 
 
 # Graff
 ### The piercing sound of a laser.
-D02_MOUSE4_NEW_RUNAWAY-2=
+D02_MOUSE4_NEW_RUNAWAY-2=Пронизливий звук лазера.
 
 
 # Graff
 ### For one second I thought it had missed. I kept running.
-D02_MOUSE4_NEW_RUNAWAY-3=
+D02_MOUSE4_NEW_RUNAWAY-3=На якусь мить я вирішив, що він промахнувся. Я біг далі.
 
 
 # Graff
 ### And then...
-D02_MOUSE4_NEW_RUNAWAY-4=
+D02_MOUSE4_NEW_RUNAWAY-4=А тоді...
 
 
 # Graff
 ### Nothing.
-D02_MOUSE4_NEW_RUNAWAY-5=
+D02_MOUSE4_NEW_RUNAWAY-5=Нічого.
 
 
 # Graff
 ### Or rather, nothingness.
-D02_MOUSE4_NEW_RUNAWAY-6=
+D02_MOUSE4_NEW_RUNAWAY-6=А точніше - порожнеча.
 
 
 # Graff
 ### This was one of those drones that could stun you in a single hit.
-D02_MOUSE4_NEW_RUNAWAY-7=
+D02_MOUSE4_NEW_RUNAWAY-7=Це був один із тих дронів, що можуть оглушити з одного пострілу.
 
 
 # Graff
 ### Now I understood what they meant by this being a "special day"!
-D02_MOUSE4_NEW_RUNAWAY-8=
+D02_MOUSE4_NEW_RUNAWAY-8=Тепер я зрозумів, що вони мали на увазі, кажучи "особливий день"!
 
 
 # Graff
 ### Manifestly, this was my last one.
-D02_MOUSE4_NEW_RUNAWAY-9=
+D02_MOUSE4_NEW_RUNAWAY-9=Вочевидь, це був мій останній день.
 
 
 #----------------------------------------------------
 ### I panicked. My mind went blank.
-D02_MOUSE4_NEW_DONOTMOVE-1=
+D02_MOUSE4_NEW_DONOTMOVE-1=Я запанікував. У голові все спорожніло.
 
 ### So I did the only thing I could.
-D02_MOUSE4_NEW_DONOTMOVE-2=
+D02_MOUSE4_NEW_DONOTMOVE-2=Тож я зробив єдине, що міг.
 
 ### Which was... stand there. No breathing, no looking.
-D02_MOUSE4_NEW_DONOTMOVE-3=
+D02_MOUSE4_NEW_DONOTMOVE-3=А саме... стояв. Не дихав, не дивився.
 
 ### No thinking.
-D02_MOUSE4_NEW_DONOTMOVE-4=
+D02_MOUSE4_NEW_DONOTMOVE-4=Не думав.
 
 ### And then...
-D02_MOUSE4_NEW_DONOTMOVE-5=
+D02_MOUSE4_NEW_DONOTMOVE-5=А тоді...
 
 ### Nothing.
-D02_MOUSE4_NEW_DONOTMOVE-6=
+D02_MOUSE4_NEW_DONOTMOVE-6=Нічого.
 
 #----------------------------------------------------
 # Graff
 ### By instinct, I threw a rock at it. I missed, but the drone noticed.
-D02_MOUSE4_NEW_HIDE-1=
+D02_MOUSE4_NEW_HIDE-1=Інстинктивно я жбурнув у нього каменем. Не влучив, але дрон помітив.
 
 
 # Graff
 ### So I threw myself under the mattress. Silly idea, but maybe, just maybe...it could protect me enough.
-D02_MOUSE4_NEW_HIDE-2=
+D02_MOUSE4_NEW_HIDE-2=Тож я пірнув під матрац. Дурна думка, але, може, хоч трохи... він мене захистить.
 
 
 #----------------------------------------------------
 # Graff
 ### I waited, expecting to feel a sudden warmth on my skin followed by excruciating pain.
-D02_MOUSE4_NEW_AFTER-1=
+D02_MOUSE4_NEW_AFTER-1=Я чекав, що ось відчую раптове тепло на шкірі, а за ним - нестерпний біль.
 
 
 # Graff
 ### But it never came.
-D02_MOUSE4_NEW_AFTER-2=
+D02_MOUSE4_NEW_AFTER-2=Але цього не сталося.
 
 
 # Graff
 ### I heard the drone fly away.
-D02_MOUSE4_NEW_AFTER-3=
+D02_MOUSE4_NEW_AFTER-3=Я почув, як дрон відлетів.
 
 
 # Graff
 ### Getting out of my hiding place, there was neither drone nor rat visible.
-D02_MOUSE4_NEW_AFTER-4=
+D02_MOUSE4_NEW_AFTER-4=Вилізши зі схованки, я не побачив ані дрона, ані щура.
 
 
 # Graff
 ### He managed to escape.
-D02_MOUSE4_NEW_AFTER-5=
+D02_MOUSE4_NEW_AFTER-5=Йому пощастило втекти.
 
 
 # Graff
 ### Somehow, even though he was the one bringing me into this mess, the way it all ended gave me an odd feeling of joy mixed with sadness, deep within my chest.
-D02_MOUSE4_NEW_AFTER-6=
+D02_MOUSE4_NEW_AFTER-6=Чомусь, хоч саме він і втягнув мене в цю халепу, те, як усе скінчилося, дало мені дивне відчуття - радість, змішану із сумом, десь глибоко в грудях.
 
 
 # Graff
 ### And then the realization came to me.
-D02_MOUSE4_NEW_AFTER-7=
+D02_MOUSE4_NEW_AFTER-7=А тоді до мене прийшло усвідомлення.
 
 
 #----------------------------------------------------
 # Graff
 ### Great.
-D02_MOUSE5-1=
+D02_MOUSE5-1=Чудово.
 
 
 # Graff
 ### I just broke the law, and earned absolutely nothing from it.
-D02_MOUSE5-2=
+D02_MOUSE5-2=Я щойно порушив закон і не отримав із цього анічогісінько.
 
 
 # Graff
 ### Then why didn't it bother me more?...
-D02_MOUSE5-3=
+D02_MOUSE5-3=То чому ж мене це не бентежило дужче...?
 
 
 #----------------------------------------------------
 # Graff
 ### The sun was starting to set.
-D02_STORE1-1=
+D02_STORE1-1=Сонце почало сідати.
 
 
 # Graff
 ### Thirty minutes. That's all the time I had left.
-D02_STORE1-2=
+D02_STORE1-2=Тридцять хвилин. Ось і весь час, що мені лишився.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Crap! Quick, Graff, what's the closest store you can think of?...
-D02_STORE1-3=
+D02_STORE1-3=Трясця! Швидко, Графф, яка найближча крамниця спадає на думку...?
 
 
 # Graff
 ### I was starting to run.
-D02_STORE1-4=
+D02_STORE1-4=Я побіг.
 
 
 # Graff
 ### My mind could not focus. My mouth was getting dry and my lungs on the verge of giving out.
-D02_STORE1-5=
+D02_STORE1-5=Думки не слухалися. Рот пересихав, а легені ось-ось мали здатися.
 
 
 # Graff
 ### So much had happened and my brain could hardly control my movements anymore.
-D02_STORE1-6=
+D02_STORE1-6=Стільки всього сталося, що мій мозок уже ледве керував рухами.
 
 
 # Graff
 ### I made a wish...that I would not get a zero for failing to complete the task.
-D02_STORE1-7=
+D02_STORE1-7=Я загадав бажання... щоб не отримати нуль за невиконане завдання.
 
 
 #----------------------------------------------------
 # Graff
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### Fifteen minutes. I arrived in a busy part of the Slums and could finally breathe.
-D02_STORE4-1=
+D02_STORE4-1=П'ятнадцять хвилин. Я дістався жвавої частини Нетрів і нарешті зміг передихнути.
 
 
 # Graff
 ### The bazaar shop. I was right in front of it. Still open.
-D02_STORE4-2=
+D02_STORE4-2=Крамниця на базарі. Я стояв просто перед нею. Ще відчинена.
 
 
 # Graff
 ### The owner was looking the other way, which gave me some time to peek through the window.
-D02_STORE4-3=
+D02_STORE4-3=Господар дивився в інший бік, і це дало мені час зазирнути крізь вікно.
 
 
 # Graff
 ### And a cruel awakening.
-D02_STORE4-4=
+D02_STORE4-4=І жорстоке прозріння.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### There was nothing under 100 Unis.
-D02_STORE4-5=
+D02_STORE4-5=Нічого дешевше за 100 Юні не було.
 
 
 # Graff
 ### Instinctively, my finger went to my phone's contact list.
-D02_STORE4-6=
+D02_STORE4-6=Інстинктивно мій палець потягнувся до списку контактів у телефоні.
 
 
 # Graff
 ### I couldn't let this happen. This was my last chance.
-D02_STORE4-7=
+D02_STORE4-7=Я не міг цього допустити. Це був мій останній шанс.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### I called Brok...
-D02_STORE4-8=
+D02_STORE4-8=Я зателефонував Броку...
 
 
 # Graff
 ### ...
-D02_STORE4-9=
+D02_STORE4-9=...
 
 
 #----------------------------------------------------
 # Graff
 ### Please reply...please!
-D02_STORE5-1=
+D02_STORE5-1=Відповідай... прошу, відповідай!
 
 
 #----------------------------------------------------
 # Graff
 ### ...to no avail.
-D02_STORE6-1=
+D02_STORE6-1=...марно.
 
 
 # Graff
 ### Deep down, I knew this would have been a mistake anyway. The rules prevented it.
-D02_STORE6-2=
+D02_STORE6-2=Глибоко в душі я знав, що це все одно було б помилкою. Правила це забороняли.
 
 
 # Graff
 ### But that didn't make me any less angry at him...
-D02_STORE6-3=
+D02_STORE6-3=Але від цього я не менше злився на нього...
 
 
 # Graff
 ### ...when I really should have been angry at myself.
-D02_STORE6-4=
+D02_STORE6-4=...хоч насправді мусив злитися на себе.
 
 
 # Graff
 ### It's over...
-D02_STORE6-5=
+D02_STORE6-5=Усе скінчено...
 
 
 #----------------------------------------------------
 # Graff
 ### Ten minutes left.
-D02_STORE7-1=
+D02_STORE7-1=Лишилося десять хвилин.
 
 
 # Graff
 ### A familiar voice calling me.
-D02_STORE7-2=
+D02_STORE7-2=Знайомий голос гукає мене.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff!
-D02_STORE7-3=
+D02_STORE7-3=Граффе!
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott! Are you...
-D02_STORE7-4=
+D02_STORE7-4=Отте! Ти...
 
 
 # Ott
 ### Yeah, I'm here to buy my gift.
-D02_STORE7-5=
+D02_STORE7-5=Ага, я тут, щоб купити свій подарунок.
 
 
 # Ott
 ### But...
-D02_STORE7-6=
+D02_STORE7-6=Але...
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### He showed me his phone. 40 Unis.
-D02_STORE7-7=
+D02_STORE7-7=Він показав мені телефон. 40 Юні.
 
 
 # Graff
 ### Looks like he didn't have much more luck than I did.
-D02_STORE7-8=
+D02_STORE7-8=Схоже, йому пощастило не більше за мене.
 
 
 # Graff
 ### I instantly felt anger at myself for the relief that I felt at not being the only one.
-D02_STORE7-9=
+D02_STORE7-9=Я відразу ж розлютився на себе за те полегшення, що відчув, коли виявився не єдиним.
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### There's nothing under 100 Unis.
-D02_STORE7-10=
+D02_STORE7-10=Нічого дешевше за 100 Юні нема.
 
 
 # Ott
 ### I'm screwed...
-D02_STORE7-11=
+D02_STORE7-11=Мені гаплик...
 
 
 # Graff
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### And so am I. 60 Unis.
-D02_STORE7-12=
+D02_STORE7-12=І мені теж. 60 Юні.
 
 
 # Graff
 ### We looked at each other. Was this a sign?
-D02_STORE7-13=
+D02_STORE7-13=Ми перезирнулися. Чи не знак це?
 
 
 # Graff
 ### If we combined both...
-D02_STORE7-14=
+D02_STORE7-14=Якби поєднати обидві...
 
 
 #----------------------------------------------------
 # Graff
 ### No way!
-D02_STORE7_NEW_REFUSE-1=
+D02_STORE7_NEW_REFUSE-1=Ні за що!
 
 
 # Ott
 ### Why?
-D02_STORE7_NEW_REFUSE-2=
+D02_STORE7_NEW_REFUSE-2=Чому?
 
 
 # Ott
 ### This is the only option!
-D02_STORE7_NEW_REFUSE-3=
+D02_STORE7_NEW_REFUSE-3=Це єдиний вихід!
 
 
 # Graff
 ### Have you thought about the consequences?
-D02_STORE7_NEW_REFUSE-4=
+D02_STORE7_NEW_REFUSE-4=Ти подумав про наслідки?
 
 
 # Graff
 ### This would break the rules.
-D02_STORE7_NEW_REFUSE-5=
+D02_STORE7_NEW_REFUSE-5=Це порушить правила.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### But... Graff! There's no time left!
-D02_STORE7_NEW_REFUSE-6=
+D02_STORE7_NEW_REFUSE-6=Але... Граффе! Часу ж нема!
 
 
 # Ott
 ### What other choice do we have?
-D02_STORE7_NEW_REFUSE-7=
+D02_STORE7_NEW_REFUSE-7=Який у нас іще вибір?
 
 
 # Graff
 ### Do nothing.
-D02_STORE7_NEW_REFUSE-8=
+D02_STORE7_NEW_REFUSE-8=Нічого не робити.
 
 
 # Ott
 ### Be realistic. We'd fail anyway!
-D02_STORE7_NEW_REFUSE-9=
+D02_STORE7_NEW_REFUSE-9=Будь реалістом. Ми однаково не впораємося!
 
 
 # Graff
 ### Then so be it.
-D02_STORE7_NEW_REFUSE-10=
+D02_STORE7_NEW_REFUSE-10=Тоді хай так і буде.
 
 
 # Graff
 ### This is my decision.
-D02_STORE7_NEW_REFUSE-11=
+D02_STORE7_NEW_REFUSE-11=Це моє рішення.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff... please...
-D02_STORE7_NEW_REFUSE-12=
+D02_STORE7_NEW_REFUSE-12=Граффе... будь ласка...
 
 
 # Graff
 ### ...
-D02_STORE7_NEW_REFUSE-13=
+D02_STORE7_NEW_REFUSE-13=...
 
 
 # Graff
 ### I'm sorry.
-D02_STORE7_NEW_REFUSE-14=
+D02_STORE7_NEW_REFUSE-14=Мені шкода.
 
 
 # Ott
 ### Very well.
-D02_STORE7_NEW_REFUSE-15=
+D02_STORE7_NEW_REFUSE-15=Гаразд.
 
 
 # Ott
 ### I'll trust your judgment.
-D02_STORE7_NEW_REFUSE-16=
+D02_STORE7_NEW_REFUSE-16=Довіряюся твоєму вибору.
 
 
 #----------------------------------------------------
 # Graff
 ### That's really the only option.
-D02_STORE7_NEW_AFTER-1=
+D02_STORE7_NEW_AFTER-1=Це справді єдиний вихід.
 
 
 # Ott
 ### I agree. Let's do it.
-D02_STORE7_NEW_AFTER-2=
+D02_STORE7_NEW_AFTER-2=Згоден. Робимо.
 
 
 # Graff
 ### We entered.
-D02_STORE7_NEW_AFTER-3=
+D02_STORE7_NEW_AFTER-3=Ми зайшли.
 
 
 #----------------------------------------------------
 # Stan
 ### Hello, fellas.
-D02_STORE7B-1=
+D02_STORE7B-1=Привіт, дітлахи.
 
 
 # Ott
 ### Hi, Stan.
-D02_STORE7B-2=
+D02_STORE7B-2=Привіт, Стене.
 
 
 # Graff
 ### ...
-D02_STORE7B-3=
+D02_STORE7B-3=...
 
 
 # Stan
 ### What's wrong, kiddo? What's with that funny look on your face?
-D02_STORE7B-4=
+D02_STORE7B-4=Що з тобою, малюк? Чого це в тебе така дивна міна?
 
 
 # Graff
 ### I...remember you...
-D02_STORE7B-5=
+D02_STORE7B-5=Я... пам'ятаю вас...
 
 
 # Ott
 ### Oh! That's right!
-D02_STORE7B-6=
+D02_STORE7B-6=О! Точно ж!
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Graff, this store! It's where we...
-D02_STORE7B-7=
+D02_STORE7B-7=Граффе, ця крамниця! Це ж тут ми...
 
 
 # Stan
 ### Meh, I really don't care.
-D02_STORE7B-8=
+D02_STORE7B-8=Ет, байдуже мені.
 
 
 # Stan
 ### I'm closing up shop. Snap up something or get out.
-D02_STORE7B-9=
+D02_STORE7B-9=Я вже зачиняю крамницю. Хапайте щось або забирайтеся геть.
 
 
 # Ott
 ### We'll take this.
-D02_STORE7B-10=
+D02_STORE7B-10=Ми візьмемо ось це.
 
 
 # Stan
 ### Oh, how cute. This piggy looks just like you!
-D02_STORE7B-11=
+D02_STORE7B-11=О, як мило. Ця свинка виглядає точнісінько як ти!
 
 
 # Stan
 ### Well, better looking, actually.
-D02_STORE7B-12=
+D02_STORE7B-12=Ну, вона навіть гарніша.
 
 
 # Ott
 ### Hrmph. This is a connected money pig.
-D02_STORE7B-13=
+D02_STORE7B-13=Гм. Це під'єднана скарбничка.
 
 
 # Ott
 ### As far as accuracy and efficiency goes, that should fit the bill. Don't you agree?
-D02_STORE7B-14=
+D02_STORE7B-14=Що ж до точності та ефективності, то тут воно підійде якраз. Ти згоден?
 
 
 # Graff
 ### We probably could have gone for something more personal, but in our situation...this will do just fine.
-D02_STORE7B-15=
+D02_STORE7B-15=Ми могли б узяти щось особистіше, але в нашому становищі... і це цілком згодиться.
 
 
 # Stan
 # NB: Lexicon word in Ukrainian for "Unis": "Юні"
 # NB: Lexicon word in Ukrainian for "Uni": "Юні"
 ### It's just 100 Unis. Real bargain!
-D02_STORE7B-16=
+D02_STORE7B-16=Усього 100 Юні. Просто знахідка!
 
 
 # Graff
 ### There goes both our money combined...
-D02_STORE7B-17=
+D02_STORE7B-17=Ось так і вилетіли всі наші зібрані до купи гроші...
 
 
 ### (Cash drawer)
-D02_STORE7B-18=
+D02_STORE7B-18=(Шухляда з грішми)
 
 # Stan
 ### Thanks, fellas.
-D02_STORE7B-19=
+D02_STORE7B-19=Дякую, дітлахи.
 
 
 # Stan
 ### Now, unless you intend to get something else...
-D02_STORE7B-20=
+D02_STORE7B-20=Ну, якщо ви не збираєтеся взяти ще щось...
 
 
 # Graff
 ### Err, no thanks.
-D02_STORE7B-21=
+D02_STORE7B-21=Ем... ні, дякую.
 
 
 # Stan
 ### Then...scram!!!
-D02_STORE7B-22=
+D02_STORE7B-22=Тоді... геть звідси!!!
 
 
 #----------------------------------------------------
 # Graff
 ### Well...it's done.
-D02_STORE8-1=
+D02_STORE8-1=Ну... зроблено.
 
 
 # Graff
 ### Did not expect this day to be this stressful...
-D02_STORE8-2=
+D02_STORE8-2=Не думав, що цей день буде таким напруженим...
 
 
 # Ott
 ### You tell me.
-D02_STORE8-3=
+D02_STORE8-3=Ще б пак.
 
 
 # Ott
 ### I'm so hungry I could eat myself...
-D02_STORE8-4=
+D02_STORE8-4=Я такий голодний, що з'їв би й себе...
 
 
 # Graff
 ### I know what you mean, but we better get back to the Consc'. We're almost out of time!
-D02_STORE8-5=
+D02_STORE8-5=Розумію, що ти маєш на увазі, але нам краще повернутися до Центру Свідомості. У нас майже немає часу!
 
 
 # Ott
 ### I'll run home to pick something up quick, then meet you there.
-D02_STORE8-6=
+D02_STORE8-6=Я забіжу додому, щось швиденько візьму, а тоді зустрінемося там.
 
 
 # Ott
 # NB: Lexicon word in Ukrainian for "Graff": "Графф"
 ### Thanks again, Graff. Without you, I couldn't have done it!
-D02_STORE8-7=
+D02_STORE8-7=Ще раз дякую, Граффе. Без тебе я б не впорався!
 
 
 # Graff
 ### Don't mention it!
-D02_STORE8-8=
+D02_STORE8-8=Нема за що!
 
 
 #----------------------------------------------------
