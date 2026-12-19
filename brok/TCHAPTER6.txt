@@ -2388,7 +2388,7 @@ CH6_SLUMER_END1-2=Вашій увазі - гурт, на який ви всі т
 
 # Various
 ### The MasterTweaks!
-CH6_SLUMER_END1-3=MasterTweaks!
+CH6_SLUMER_END1-3=МастерТвікс!
 
 
 # Graff
