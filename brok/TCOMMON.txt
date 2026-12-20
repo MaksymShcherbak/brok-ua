@@ -5440,7 +5440,7 @@ CLUE_HUSH_LASTLOGIN=Доктор Гаш востаннє користувавс�
 
 # NB: Lexicon word in Ukrainian for "Dr. Hush": "д-р Гаш"
 ### Dr. Hush was last recorded leaving his room at 5:04
-CLUE_HUSH_LEFT=Останній раз доктора Гаша було зафіксовано, коли він виходив зі своєї кімнати о 5:04
+CLUE_HUSH_LEFT=Востаннє д-ра Гаша було зафіксовано, коли він виходив зі своєї кімнати о 5:04
 
 # NB: Lexicon word in Ukrainian for "Dr. Hush": "д-р Гаш"
 # NB: Lexicon word in Ukrainian for "Mink": "д-р Мінк"

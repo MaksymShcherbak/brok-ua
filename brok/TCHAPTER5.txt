@@ -577,7 +577,7 @@ CH5_GHERKIN_LIA1-15=І чому я лише зараз вперше про це 
 
 # Gherkin
 ### After the city power shutdown, all data was lost. Including this message.
-CH5_GHERKIN_LIA1-16=Після відключення електропостачання в місті всі дані були втрачені. У тому числі й це повідомлення.
+CH5_GHERKIN_LIA1-16=Після відключення енергії в місті всі дані були втрачені. У тому числі й це повідомлення.
 
 
 # Gherkin

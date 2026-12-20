@@ -5643,7 +5643,7 @@ PC20_AFTEREXPLOSION5A_DEE-4=Хіба...?
 
 # Brok
 ### Everything he said made sense... in a twisted way.
-PC20_AFTEREXPLOSION5A_DEE-5=Усе, що він казав, було логічним... хоч і у своєму збоченому вигляді.
+PC20_AFTEREXPLOSION5A_DEE-5=Усе, що він казав, було логічним... хоч і в дещо збоченому вигляді.
 
 
 # Brok
