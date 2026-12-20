@@ -444,7 +444,7 @@ D03_SCHOOLEND5C_NEW_ALT-7=Якщо ти підтверджуєш, що ви не
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Couldn't get anything worthwhile. Ott trusted my judgment.
-D03_SCHOOLEND5C_NEW_ALT-8=Не змогли купити нічого вартісного. Я прийняв рішення, і Отт мені довірився.
+D03_SCHOOLEND5C_NEW_ALT-8=Не змогли купити нічого путнього. Я прийняв рішення, і Отт мені довірився.
 
 
 # Director
@@ -514,7 +514,7 @@ D03_SCHOOLEND5C_NEW_ALT2-3=(Нас з Оттом точно відрахувал
 
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### (The word spread fast. Our parents, and even Ott himself, could only feel the utmost disappointment toward me.)
-D03_SCHOOLEND5C_NEW_ALT2-4=(Чутки розлетілися швидко. Наші батьки, і навіть сам Отт, почали відчувати до мене найглибше розчарування.)
+D03_SCHOOLEND5C_NEW_ALT2-4=(Чутки розлетілися швидко. Наші батьки, і навіть сам Отт, дуже в мені розчарувалися.)
 
 ### (Oops.)
 D03_SCHOOLEND5C_NEW_ALT2-5=(Ой-ой.)
@@ -681,7 +681,7 @@ D03_SCHOOLEND7-12=... На жаль... пробач.
 
 # Ott
 ### You don't mean...
-D03_SCHOOLEND7-13=Ти ж не маєш на увазі...
+D03_SCHOOLEND7-13=Ти ж не хочеш сказати...
 
 
 # Graff
@@ -777,7 +777,7 @@ D03_SCHOOLEND8-1=Отт раптом зірвався зі стільця й п�
 
 # Graff
 ### That split second when I saw his face...it will remain in my memory forever.
-D03_SCHOOLEND8-2=Та одна мить, коли я побачив його обличчя... вона назавжди залишиться в моїй пам'яті.
+D03_SCHOOLEND8-2=Та мить, коли я побачив його обличчя... назавжди лишиться в моїй пам'яті.
 
 
 # Graff
@@ -903,7 +903,7 @@ D03_SCHOOLEND10-5=Це зробило б мені тільки гірше, ал�
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### I'd just have to fail on purpose. Ott wouldn't want me to, but then again, he probably doesn't ever want to be around me again, anyway.
-D03_SCHOOLEND10-6=Мені доведеться навмисно провалитися, щоб мене відрахували з Центру. Отт не бажав би мені цього, але, з іншого боку, він, певно, вже й не захоче бути поруч зі мною.
+D03_SCHOOLEND10-6=Мені доведеться навмисно провалитися, щоб мене відрахували з Центру. Отт не бажав би цього, але, з іншого боку, він, певно, вже й не захоче бути поруч зі мною.
 
 
 # Graff
@@ -1067,7 +1067,7 @@ D03_OTTBORDERPOSTEND2-1=Тієї ж миті я почув шум із боку 
 # Ott
 # NB: Lexicon word in Ukrainian for "The Dome": "Купол"
 ### A group of people was crossing, exiting the dome.
-D03_OTTBORDERPOSTEND2-2=Купол залишала група людей.
+D03_OTTBORDERPOSTEND2-2=З Купола виходила група людей.
 
 
 # Ott
@@ -1391,7 +1391,7 @@ D03_OTTBORDERPOSTEND5-3=Тієї ж миті я загадав бажання. �
 
 # Ott
 ### It was hopeless of course. But maybe, just maybe...if I wished strong enough...
-D03_OTTBORDERPOSTEND5-4=Звісно, це було безнадійно. Але може, може... якби я сумлінно загадав...
+D03_OTTBORDERPOSTEND5-4=Звісно, це було безнадійно. Але може, може... якби я як слід загадав...
 
 
 # Ott
@@ -1401,7 +1401,7 @@ D03_OTTBORDERPOSTEND5-5=А потім я почув бійку.
 
 # Ott
 ### Though I couldn't exactly see what was happening, not only was he alive, the man clearly had the upper hand.
-D03_OTTBORDERPOSTEND5-6=Хоча я не бачив достеменно, що коїться, чоловік був не лише живий - він явно мав перевагу.
+D03_OTTBORDERPOSTEND5-6=Хоча я не бачив точно, що там коїться, чоловік був живий - і явно мав перевагу.
 
 
 # Ott
@@ -1412,7 +1412,7 @@ D03_OTTBORDERPOSTEND5-7=Один великий військовий Трибо�
 
 # Ott
 ### It was a stupid thought in the moment, but I was thoroughly impressed. What kind of person is able to fight those machines, armed with nothing but their fists?
-D03_OTTBORDERPOSTEND5-8=У ту мить це була дурна думка, але я був геть вражений. Що це за людина, яка здатна боротися з такими машинами, маючи лише кулаки?
+D03_OTTBORDERPOSTEND5-8=У ту мить це була дурна думка, але я був геть вражений. Що за людина може боротися з такими машинами голими кулаками?
 
 
 # Ott
@@ -1562,7 +1562,7 @@ D03_OTTBORDERPOSTEND6-23=Не треба так думати. Усі ситуа�
 # Tramp
 # NB: Lexicon word in Ukrainian for "The Dome": "Купол"
 ### Nothing's ever so black or white in this world. Like everything else, the dome has good and bad aspects.
-D03_OTTBORDERPOSTEND6-24=Ніщо в цьому світі не буває аж таким чорним чи білим. Як і все інше, Купол має свої добрі й погані сторони.
+D03_OTTBORDERPOSTEND6-24=Ніщо в цьому світі не буває чорним чи білим. Як і все інше, Купол має добрі й погані сторони.
 
 
 # Tramp
@@ -1612,7 +1612,7 @@ D03_OTTBORDERPOSTEND6-33=Навіть якби він не збрехав, це 
 
 # Tramp
 ### Did he try his best?
-D03_OTTBORDERPOSTEND6-34=Чи він зробив все, що в його силах?
+D03_OTTBORDERPOSTEND6-34=А він зробив усе, що міг?
 
 
 # Ott

@@ -111,7 +111,7 @@ D02_SHAYOUTSIDE_DONOTENTER-1=Я вирішив хвилинку подумати
 
 
 ### One time, I was "accidentally" exposed to a potentially deadly disease.
-D02_SHAYOUTSIDE_DONOTENTER-2=Одного разу я "випадково" опинився під впливом потенційно смертельної хвороби.
+D02_SHAYOUTSIDE_DONOTENTER-2=Одного разу я "випадково" стикнувся з потенційно смертельною хворобою.
 
 ### Thankfully, she had the antidote!
 D02_SHAYOUTSIDE_DONOTENTER-3=На щастя, у неї був антидот!
@@ -280,12 +280,12 @@ D02_SHAY5-21=...
 
 # Brok
 ### Some days, I wonder why I'm even your friend.
-D02_SHAY5-22=Іноді я задаюся питанням, чому я взагалі дружу з тобою.
+D02_SHAY5-22=Інколи я задаюся питанням, чому я взагалі з тобою дружу.
 
 
 # Shay
 ### You can't resist the company of individuals who are your polar opposite.
-D02_SHAY5-23=Просто тебе тягне до товариства тих, хто тобі повна протилежність.
+D02_SHAY5-23=Бо тебе тягне до товариства тих, хто тобі повна протилежність.
 
 
 # Brok
@@ -325,7 +325,7 @@ D02_SHAY6B-2=Для тебе - комісар Вес, Борку.
 
 # Wes
 ### Considering your presence here, all my suspicions of shenanigans going on in this garage were well-founded.
-D02_SHAY6B-3=З огляду на твою присутність тут, усі мої підозри щодо махінацій у цьому гаражі були цілком обґрунтованими.
+D02_SHAY6B-3=Якщо ти тут, то усі мої підозри щодо махінацій у цьому гаражі були недаремні.
 
 
 # Tribotcop
@@ -455,7 +455,7 @@ D02_SHAY6B_NEW_REFUSEAGAIN-3=Що ж, тим гірше для тебе. Я сь
 
 # Wes
 ### By refusing to obey a first-class officer, you are now considered a first-class criminal.
-D02_SHAY6B_NEW_REFUSEAGAIN-4=Відмовившись підкорятися офіцеру першого класу, ти тепер вважаєшся злочинцем першого класу.
+D02_SHAY6B_NEW_REFUSEAGAIN-4=Ти відмовився слухатися офіцера першого класу, а, отже, тепер ти злочинець першого класу.
 
 
 #----------------------------------------------------
@@ -562,7 +562,7 @@ D02_SHAY7-8=Правильно казати "вода й олія", хоча й 
 
 # Shay
 ### I'll have to install a security system to prevent intrusions like that in the future.
-D02_SHAY7-9=Доведеться встановити систему безпеки, щоб уникнути таких вторгнень у майбутньому.
+D02_SHAY7-9=Доведеться поставити систему безпеки, щоб уникнути подібних вторгнень.
 
 
 # Brok
@@ -864,7 +864,7 @@ D02_OTT2-17=Так! Дайте - подумати.
 
 # Bolt
 ### How about - sharing?
-D02_OTT2-18=Як щодо - розподілу обов'язків?
+D02_OTT2-18=Як щодо - поділитися?
 
 
 # Ott
@@ -993,7 +993,7 @@ D02_OTT3-2=Він розповів мені про свої технічні м�
 # Ott
 # NB: Lexicon word in Ukrainian for "Natal Untail": "Безхвосте Різдво"
 ### On my end, I told him everything about myself, about <col=BLUE>Natal Untail</col> and how it was a special day.
-D02_OTT3-3=Зі свого боку я розповів йому все про себе, про <col=BLUE>Безхвосте Різдво</col> і про те, що це особливий день.
+D02_OTT3-3=А я розповів йому все про себе, про <col=BLUE>Безхвосте Різдво</col> і про те, що це особливий день.
 
 
 # Ott
@@ -1352,7 +1352,7 @@ D02_MOUSE2C-4=Щоб дістатися звалища, мені довелос�
 
 # Graff
 ### Proof that I wasn't the first one to cross, a massive hole had been cut with pliers, and I was secretly thankful to this anonymous robber.
-D02_MOUSE2C-5=Доказом, що я тут не перший, була величезна діра, прорізана кусачками, і я подумки дякував цьому безіменному злодієві.
+D02_MOUSE2C-5=З величезної діри, прорізаної кусачками, було зрозуміло, що я тут не перший. Я подумки подякував цьому безіменному злодієві.
 
 
 # Graff
@@ -1552,7 +1552,7 @@ D02_MOUSE4_NEW_AFTER-6=Попри те, що саме він затягнув м
 
 # Graff
 ### And then the realization came to me.
-D02_MOUSE4_NEW_AFTER-7=А тоді до мене прийшло усвідомлення.
+D02_MOUSE4_NEW_AFTER-7=А тоді я зрозумів.
 
 
 #----------------------------------------------------

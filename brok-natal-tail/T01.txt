@@ -58,12 +58,12 @@ D01_START-1=Мене звати Графф Філш.<wait=60> Я кіт, і ме
 
 # Graff
 ### I always try my best...although I'm often depressed.<wait=60> Even compared to your average teenager.
-D01_START-2=Я завжди намагаюся робити все, що в моїх силах... хоча й у мене часто буває депресивний настрій.<wait=60> Навіть порівняно зі звичайними підлітками.
+D01_START-2=Я завжди намагаюся робити все, що в моїх силах... хоч і часто буваю сумним.<wait=60> Навіть порівняно зі звичайними підлітками.
 
 
 # Graff
 ### Doing your best isn't always enough.<wait=60> Life constantly gets in the way.
-D01_START-3=Але інколи навіть цього замало.<wait=60> Адже життя постійно стає на заваді.
+D01_START-3=Але цього не завжди достатньо.<wait=60> Адже життя постійно стає на заваді.
 
 
 # Graff
@@ -74,7 +74,7 @@ D01_START-4=Принаймні мені так здається,<wait=30> піс
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### So, I'm an orphan...or I would be,<wait=30> if not for that weird, reptile,<wait=30> "investigator" named Brok.
-D01_START-5=Тож я сирота... або лишався би сиротою,<wait=30> якби не та дивна рептилія,<wait=30> "детектив" на ім'я Брок.
+D01_START-5=Тож я сирота... або був би сиротою,<wait=30> якби не та дивна рептилія,<wait=30> "детектив" на ім'я Брок.
 
 
 # Graff
@@ -91,7 +91,7 @@ D01_START-7=А втім...
 # NB: Lexicon word in Ukrainian for "Consciousness Center": "Центр Свідомості"
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### I'm at least thankful to study at the coveted Consciousness Center in the Slums.
-D01_START-8=Принаймні я вдячний, що навчаюся в омріяному закладі - Центрі Свідомості в Нетрях.
+D01_START-8=Принаймні я вдячний, що навчаюся в престижному закладі - Центрі Свідомості в Нетрях.
 
 
 # Graff
@@ -251,7 +251,7 @@ D01_START2_NEW_LOVER-3=Все добре, Граффе?
 
 # Ott
 ### Lemme guess. Knowing you, I'd say you're dreading this special day.
-D01_START2_NEW_LOVER-4=Дай вгадаю. Підозрюю, що ти сильно хвилюєшся через цей особливий день.
+D01_START2_NEW_LOVER-4=Дай вгадаю. Підозрюю, що ти хвилюєшся через цей особливий день.
 
 
 # Graff
@@ -1105,7 +1105,7 @@ D01_APARTMENT2-23=Ти можеш скласти мені компанію в д
 
 # Brok
 ### Nothing like going out in the streets to land a gig. Keep both of your feline eyes wide open!
-D01_APARTMENT2-24=Немає кращого способу знайти роботу, ніж вийти на вулицю. Тримай свої котячі очі широко розплющеними!
+D01_APARTMENT2-24=Найкращий спосіб знайти роботу - вийти на вулицю. Тримай свої котячі очі широко розплющеними!
 
 
 # Graff
@@ -1692,7 +1692,7 @@ D01_OUTSIDE3_NEW_DARKALLEY4B-2=Іноді в Нетрях на більше й �
 
 #----------------------------------------------------
 ### Without realizing it, I had arrived in Sector 56X.
-D01_OUTSIDE3_NEW_DARKALLEY4-1=Не помітивши, я опинився в Секторі 56X.
+D01_OUTSIDE3_NEW_DARKALLEY4-1=Я й не помітив, як опинився в Секторі 56X.
 
 #----------------------------------------------------
 # Graff
@@ -1758,7 +1758,7 @@ D01_SECTOR56X_1-12=Ой леле, схоже, тобі бракує уроків
 
 # Graff
 ### I dozed off during those...
-D01_SECTOR56X_1-13=Я на них в основному дрімав...
+D01_SECTOR56X_1-13=Я на них переважно дрімав...
 
 
 # Flower
@@ -1863,7 +1863,7 @@ D01_SECTOR56X_1_NEW_REFUSE-6=Помолімося, щоб Всемогутній
 #----------------------------------------------------
 # Graff
 ### On my way to get this stinky stall out of my sight, I suddenly realized...
-D01_SECTOR56X_1_NEW_REFUSE2-1=Прямуючи геть, аби цей смердючий прилавок зник з очей, я раптом збагнув...
+D01_SECTOR56X_1_NEW_REFUSE2-1=Я йшов геть, щоб цей смердючий прилавок зник з очей, і раптом збагнув...
 
 
 ### Did I screw this up? Was this my only chance to make money today?
@@ -1895,7 +1895,7 @@ D01_SECTOR56X_1_NEW_REFUSE2-8=Брок і Отт намагалися мене �
 D01_SECTOR56X_1_NEW_REFUSE2-9=Це була моя провина. Моя недовіра.
 
 ### No miracle for me. After this, my morale declined, my grades gradually slipped, and I never graduated.
-D01_SECTOR56X_1_NEW_REFUSE2-10=Жодного дива для мене. Після цього я занепав духом, оцінки потроху посипалися, і я так і не закінчив навчання.
+D01_SECTOR56X_1_NEW_REFUSE2-10=Жодного дива для мене. Після цього я впав духом, оцінки потроху посипалися, і я так і не закінчив навчання.
 
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
@@ -1999,7 +1999,7 @@ D01_SECTOR56X_2B-14=Справді щасливчики.
 
 # Flower
 ### Santail was a magical entity wearing red, looking like an old bear with a white beard.
-D01_SECTOR56X_2B-15=Сантахвіст був чарівною істотою в червоному, схожою на старого ведмедя з білою бородою.
+D01_SECTOR56X_2B-15=Сантахвіст - чарівна істота в червоному, схожа на старого ведмедя з білою бородою.
 
 
 # Flower
@@ -2543,7 +2543,7 @@ D01_SECTOR56X_6B-7=...не вірю, що мене зловило кошеня..
 
 # Graff
 ### A sudden pat on my shoulder made me shiver.
-D01_SECTOR56X_6B-8=Раптове поплескування по плечу змусило мене здригнутися.
+D01_SECTOR56X_6B-8=Хтось раптом поплескав мене по плечу, і я здригнувся.
 
 
 # RJ
@@ -2711,12 +2711,12 @@ D01_SECTOR56X_6D-7=У мене було лише 60 Юні.
 
 # Graff
 ### Couldn't hope to purchase anything worthwhile with such a pitiful amount.
-D01_SECTOR56X_6D-8=На таку жалюгідну суму годі й сподіватися купити щось путнє.
+D01_SECTOR56X_6D-8=За такі жалюгідні гроші нічого путнього не купиш.
 
 
 # Graff
 ### Without thinking, my legs led me back in front of my building.
-D01_SECTOR56X_6D-9=Не думаючи, ноги самі привели мене до під'їзду мого будинку.
+D01_SECTOR56X_6D-9=Я й не помітив, як ноги самі привели мене додому.
 
 
 # Graff

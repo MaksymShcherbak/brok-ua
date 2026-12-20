@@ -113,7 +113,7 @@ D99_ENDSCENE_RATS-14=Я - це я, а ви - це ви.
 
 # Chiefrat
 ### Ya can't be the only guy privileged. That's a source of conflicts.
-D99_ENDSCENE_RATS-15=Не можеш ти один бути привілейованим. Це джерело конфліктів.
+D99_ENDSCENE_RATS-15=Не можеш ти один мати привілеї. Це джерело конфліктів.
 
 
 # Rat
@@ -437,12 +437,12 @@ D99_ENDSCENE_LAB-17=Ну, я от приніс різні прикраси, як
 
 # Mink
 ### Is that why you're interrupting our working process?
-D99_ENDSCENE_LAB-18=І це причина, чому ви перериваєте наш робочий процес?
+D99_ENDSCENE_LAB-18=То через оце ви перериваєте наш робочий процес?
 
 
 # Mink
 ### Do you realize how much precious time I'll be losing by having my brain readjust?!
-D99_ENDSCENE_LAB-19=Ви хоч усвідомлюєте, скільки дорогоцінного часу я втрачаю, поки мій мозок переналаштується?!
+D99_ENDSCENE_LAB-19=Ви хоч розумієте, скільки дорогоцінного часу я втрачаю, поки мій мозок переналаштується?!
 
 
 # Guard
@@ -477,7 +477,7 @@ D99_ENDSCENE_LAB-25=Ох... я старався як міг.
 
 # Mink
 ### I can improve these! With some neon thermoplasma bulbs, I could transform them to be see-through walls!
-D99_ENDSCENE_LAB-26=Я можу це вдосконалити! З неоновими термоплазмовими лампочками я зробив би з них прозорі стіни!
+D99_ENDSCENE_LAB-26=Я можу це покращити! З неоновими термоплазмовими лампочками я зробив би з них прозорі стіни!
 
 
 # Guard
@@ -610,7 +610,7 @@ D99_ENDSCENE_LAB-51=Подарунок. Для... вас.
 # Guard
 # NB: Lexicon word in Ukrainian for "Mink": "д-р Мінк"
 ### Mink?...You made me a gift?!
-D99_ENDSCENE_LAB-52=Мінку...? Ви підготували мені подарунок?!
+D99_ENDSCENE_LAB-52=Мінку...? Ви зробили мені подарунок?!
 
 
 # Guard
@@ -645,7 +645,7 @@ D99_ENDSCENE_LAB-58=Ну, я налаштував нову процедурну 
 
 # Mink
 ### This took a few days and used 60% of the energy allocated for the lab this month, but the result is magnificent!
-D99_ENDSCENE_LAB-59=Це забрало кілька днів і 60% місячної енергії, виділеної для лабораторії, але результат приголомшливий!
+D99_ENDSCENE_LAB-59=Це забрало кілька днів і 60% всієї місячної енергії, але результат приголомшливий!
 
 
 # Hush
@@ -655,7 +655,7 @@ D99_ENDSCENE_LAB-60=Ви зробили ЩО?!
 
 # Mink
 ### I needed a test subject to give this to, and Hush is out of question. So that only leaves you.
-D99_ENDSCENE_LAB-61=Мені потрібен був піддослідний, кому це віддати, а щодо Гаша не могло бути й мови. Тож залишилися ви.
+D99_ENDSCENE_LAB-61=Мені потрібен був піддослідний, щоб це віддати, а щодо Гаша не могло бути й мови. От і залишилися ви.
 
 
 # Guard
@@ -770,7 +770,7 @@ D99_ENDSCENE_LAB-82=Я здаюся.
 #----------------------------------------------------
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### Be sure to check out the main game this is based on, <col=BOLD>BROK the InvestiGator</col>.
-D99_CREDITS_AFTER-1=Обов'язково познайомтеся з основною грою, на якій заснована ця історія, <col=BOLD>Брок: Детектив</col>.
+D99_CREDITS_AFTER-1=Ця історія заснована на основній грі <col=BOLD>Брок: Детектив</col>. Зіграйте в неї!
 
 ### Share the word about this little Christmas tale with your friends. Posting a review/rating helps too!
 D99_CREDITS_AFTER-2=Розкажіть друзям про цю маленьку різдвяну історію. Відгук чи оцінка теж можуть допомогти!
@@ -786,7 +786,7 @@ D99_CREDITS_AFTER2-1=А якщо вам сподобалося, можете <co
 D99_CREDITS_AFTER_VNENGINE-1=До речі, цю гру повністю створено на рушії <col=BOLD>BROKVN</col>. А ви знали, що на ньому можна створити власні пригоди BROK? (і не тільки!)
 
 ### It's simple and you don't need any programming knowledge to start with it. Check it out!
-D99_CREDITS_AFTER_VNENGINE-2=Це доволі просто, і вам не потрібно жодних знань із програмування, щоб почати. Спробуйте!
+D99_CREDITS_AFTER_VNENGINE-2=Це достатньо просто, і вам не треба знати програмування, щоб почати. Спробуйте!
 
 #----------------------------------------------------
 ### You have unlocked <col=BOLD>15 postcards</col> in the extras gallery!

@@ -1064,7 +1064,7 @@ D04_GRAFFAPARTMENTBACK9-2=Ми по черзі розповідали істор
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott chose to explain how the best part of his day was helping a robot and a dying man at the Border Post.
-D04_GRAFFAPARTMENTBACK9-3=Отт вирішив розповісти, як найкращими частинами його дня були допомога боту та зустріч з помираючим чоловіком на прикордонному посту.
+D04_GRAFFAPARTMENTBACK9-3=Отт розповів, як найкращими частинами його дня були допомога боту та зустріч з помираючим чоловіком на прикордонному посту.
 
 
 # Ott
@@ -1116,7 +1116,7 @@ D04_GRAFFAPARTMENTBACK9_NEW_ALT-2=Ми по черзі ділилися істо
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### Ott chose to talk about how the best part of his day was helping a robot, but also how he regretted not helping a dying man at the Border Post.
-D04_GRAFFAPARTMENTBACK9_NEW_ALT-3=Отт вирішив розповісти, як найкращою частиною його дня була допомога боту на прикордонному посту. Але він зізнався, що шкодує, бо не допоміг помираючому чоловікові.
+D04_GRAFFAPARTMENTBACK9_NEW_ALT-3=Отт розповів, що найкращою частиною його дня була допомога боту на прикордонному посту. Але він зізнався, що шкодує, бо не допоміг помираючому чоловікові.
 
 # Clint
 ### I'm disappointed, son.
@@ -1292,7 +1292,7 @@ D04_GRAFFAPARTMENTBACK11-2=Ділитися й дарувати. Проводи�
 # Graff
 # NB: Lexicon word in Ukrainian for "Natal Tail": "Хвостате Різдво"
 ### Unknowingly, we all captured the true meaning of <col=BOLD>Natal Tail</col>.
-D04_GRAFFAPARTMENTBACK11-3=Усі ми, самі того не усвідомлюючи, осягнули справжній сенс <col=BOLD>Хвостатого Різдва</col>.
+D04_GRAFFAPARTMENTBACK11-3=Усі ми, самі того не усвідомлюючи, збагнули справжній сенс <col=BOLD>Хвостатого Різдва</col>.
 
 
 # Graff
@@ -1831,7 +1831,7 @@ D04_GRAFFAPARTMENTBACK14C-3=Це... це просто як сніг!
 
 # Graff
 ### The particles fell onto us, gently, as though time itself had begun to move in slow motion.
-D04_GRAFFAPARTMENTBACK14C-4=Частинки лагідно опадали над нами, ніби сам час почав рухатися в уповільненому темпі.
+D04_GRAFFAPARTMENTBACK14C-4=Частинки лагідно падали на нас, ніби сам час сповільнився.
 
 
 # Ott
@@ -2268,7 +2268,7 @@ D04_GRAFFAPARTMENTBACK17B-1=Настала ніч, але вона прийшл�
 
 # Graff
 ### Curious inhabitants from our building noticed the bright decorations and were attracted like flies to a flame.
-D04_GRAFFAPARTMENTBACK17B-2=Зацікавлені мешканці нашого будинку помітили яскраві прикраси, і їх привабило сюди, мов мух до світла.
+D04_GRAFFAPARTMENTBACK17B-2=Мешканці нашого будинку помітили яскраві прикраси й потяглися до них, мов мухи до світла.
 
 
 # Graff
@@ -2300,7 +2300,7 @@ D04_GRAFFAPARTMENTBACK17B-7=Ми з Оттом провели останні г�
 
 # Graff
 ### We gave silly tips for making the decorations, which folks eventually considered as a tutorial.
-D04_GRAFFAPARTMENTBACK17B-8=Ми давали безглузді поради щодо виготовлення прикрас, які зрештою інші сприйняли як посібник.
+D04_GRAFFAPARTMENTBACK17B-8=Ми давали безглузді поради, як зробити прикраси, а інші зрештою сприйняли їх як посібник.
 
 
 # Graff
@@ -2347,7 +2347,7 @@ D04_GRAFFAPARTMENTBACK17B-15=За два дні це охопило вже вс�
 # NB: Lexicon word in Ukrainian for "Drums": "Верхи"
 # NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
 ### Basically, the entire Slums population that was connected to the Triweb experienced it, and it started expanding to the Drums.
-D04_GRAFFAPARTMENTBACK17B-16=По суті, це свято відчуло усе населення Нетрів, підключене до Тривебу. Згодом воно почало поширюватися й на Верхи.
+D04_GRAFFAPARTMENTBACK17B-16=По суті, це свято відчули всі в Нетрях, хто мав доступ до Тривебу. Згодом воно почало поширюватися й на Верхи.
 
 
 # Graff
@@ -2359,7 +2359,7 @@ D04_GRAFFAPARTMENTBACK17B-17=Нас питали, як ми зробили сн�
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 # NB: Lexicon word in Ukrainian for "Shay": "Шей"
 ### Brok decided to spend some time using Shay's gun for children to have fun under the fake snow.
-D04_GRAFFAPARTMENTBACK17B-18=Брок вирішив трохи часу походити з пістолетом Шей, щоб діти могли бавитися під штучним снігом.
+D04_GRAFFAPARTMENTBACK17B-18=Брок вирішив трохи постріляти з пістолета Шей, щоб діти бавилися під штучним снігом.
 
 
 # Graff
@@ -2370,7 +2370,7 @@ D04_GRAFFAPARTMENTBACK17B-19=Одна-дві дитини випадково к�
 # Graff
 # NB: Lexicon word in Ukrainian for "Brok": "Брок"
 ### Thankfully, they're okay...but that made Brok be more cautious.
-D04_GRAFFAPARTMENTBACK17B-20=На щастя, з ними все гаразд... але це змусило Брока бути обережнішим.
+D04_GRAFFAPARTMENTBACK17B-20=На щастя, з ними все гаразд... але тепер Брок став обережнішим.
 
 
 # Graff
@@ -2408,7 +2408,7 @@ D04_GRAFFAPARTMENTBACK17B-26=За умов: прикраси можна було
 # Graff
 # NB: Lexicon word in Ukrainian for "Ott": "Отт"
 ### We'll see how well these rules would be followed, but in the mean time, Ott and I were pleased to be the ones who started all this.
-D04_GRAFFAPARTMENTBACK17B-27=Ми ще побачимо, як добре виконуються ці правила, але тим часом ми з Оттом були дуже раді, що стали початком всього цього.
+D04_GRAFFAPARTMENTBACK17B-27=Ми ще побачимо, як добре виконуються ці правила, але тим часом ми з Оттом дуже раділи, що все це почалося з нас.
 
 
 # Graff
@@ -2430,7 +2430,7 @@ D04_GRAFFAPARTMENTBACK17B-30=Крім того, вони організувал�
 # Graff
 # NB: Lexicon word in Ukrainian for "The Dome": "Купол"
 ### Our mesmerized gazes were directed to the dome, which was generating fake snow.
-D04_GRAFFAPARTMENTBACK17C-1=Наші зачаровані погляди звернулися до Купола, що генерував штучний сніг.
+D04_GRAFFAPARTMENTBACK17C-1=Ми зачаровано дивилися на Купол, який генерував штучний сніг.
 
 
 # Graff
