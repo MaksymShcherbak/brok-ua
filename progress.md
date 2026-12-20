@@ -124,7 +124,7 @@ Status of every file of the translation, with one column per stage:
 
 | Item          | Initial Translation | Proof-Reading |
 | :------------ | :------------------ | :------------ |
-| COMIC_BUBBLES | To Do               | To Do         |
+| COMIC_BUBBLES | Done                | To Do         |
 | T00           | Done                | Done          |
 | T26           | Done                | Done          |
 | T99           | Done                | Done          |
