@@ -8,19 +8,19 @@ IMAGE_PAGE1_TEXT2=Сектор 37B
 IMAGE_PAGE1_TEXT3=Це буде наш новий дім.
 
 # I know it's a bit rough, but... you'll see! I'll make it a cozy place for the both of...
-IMAGE_PAGE1_TEXT4=Знаю, тут трохи запущено, але... побачиш! Я зроблю тут затишне місце...
+IMAGE_PAGE1_TEXT4=Знаю, тут трохи запущено, але... ти побачиш! Я зроблю з цього затишне місце...
 
 # ...us.
 IMAGE_PAGE1_TEXT5=...для нас обох.
 
 # Graff... I know this has happened so fast. I'm sill struggling, too.
-IMAGE_PAGE2_TEXT1=Граффе... Знаю, все сталося так швидко. Мені досі важко.
+IMAGE_PAGE2_TEXT1=Граффе... Знаю, все сталося так швидко. Мені... досі важко.
 
 # What I mean, is that...
 IMAGE_PAGE2_TEXT2=Я лише хотів сказати, що...
 
 # Help! It's an EMERGENCY!
-IMAGE_PAGE2_TEXT3=Рятуйте! БІДА!
+IMAGE_PAGE2_TEXT3=ЛИХО! Допоможіть!
 
 # WHAT?!
 IMAGE_PAGE2_TEXT4=ЩО?!
@@ -29,16 +29,16 @@ IMAGE_PAGE2_TEXT4=ЩО?!
 IMAGE_PAGE2_TEXT5=Ох, слава Безхвостому! Моя мати зникла безвісти! Мені потрібна ваша допомога--будь ласка, знайдіть її, я вже місця собі не знаходжу!
 
 # Uh, listen, buddy, I'm sorry to hear that, but I'm not sure what you expect me to--
-IMAGE_PAGE2_TEXT6=Е-е, слухай, друже, мені шкода це чути, але я не розумію, чого ти від мене хочеш--
+IMAGE_PAGE2_TEXT6=Е-е, слухай, друже, мені шкода це чути, але я не розумію, чого ти від мене--
 
 # Uh, says here you're a detective, ain't 'cha?
-IMAGE_PAGE2_TEXT7=Е-е, тут написано, що ви детектив, еге ж?
+IMAGE_PAGE2_TEXT7=Ну, тут написано, що ви детектив, еге ж?
 
 # Uh... That's not--
 IMAGE_PAGE3_TEXT1=Е-е... Це не--
 
 # Look, here's a picture of her. Just see what you can find, write up a report, and I'll give you 500 UNIS!!
-IMAGE_PAGE3_TEXT2=Ось, дивіться, її фото. Дізнайтеся про неї все, що зможете, напишіть звіт - і я дам вам 500 ЮНІ!!
+IMAGE_PAGE3_TEXT2=Ось, дивіться, її фото. Дізнайтеся про неї все, що зможете, напишіть звіт - і я заплачу 500 ЮНІ!!
 
 # 500 Unis?! That's--
 IMAGE_PAGE3_TEXT3=500 Юні?! Це ж--
@@ -50,7 +50,7 @@ IMAGE_PAGE3_TEXT4=Хай щастить!
 IMAGE_PAGE3_TEXT5=Детектив...? За кого цей тип мене має?
 
 # The previous tenant, I guess...
-IMAGE_PAGE3_TEXT6=Мабуть, за попереднього орендаря...
+IMAGE_PAGE3_TEXT6=Мабуть, за попереднього мешканця...
 
 # Look at that, already got a job! Told ya things would work out!
 IMAGE_PAGE4_TEXT2=Оце так, уже й робота є! Казав же, все налагодиться!
@@ -62,10 +62,10 @@ IMAGE_PAGE4_TEXT3=Залишайся тут і замкни за мною две
 IMAGE_PAGE4_TEXT4=...і будь сильним, малий.
 
 # I can't stay here...
-IMAGE_PAGE4_TEXT5=Я не можу тут залишатися...
+IMAGE_PAGE4_TEXT5=Я не можу тут лишатися...
 
-# Feels weird to be back in these streets.
-IMAGE_PAGE5_TEXT2=Дивно знову ходити цими вулицями.
+# Feels weird to be back in these streets...
+IMAGE_PAGE5_TEXT2=Якось дивно знову ходити цими вулицями...
 
 # How am I supposed to find you, lady?
 IMAGE_PAGE5_TEXT3=Як же мені знайти вас, пані?
@@ -77,7 +77,7 @@ IMAGE_PAGE5_TEXT4=Гм...
 IMAGE_PAGE5_TEXT5=Гей... Ти знаєш її?
 
 # Maybe, but I ain't no charity. 100 unis and I'll talk, croc.
-IMAGE_PAGE5_TEXT6=Може, але я не благодійник. 100 Юні і я заговорю, кроку.
+IMAGE_PAGE5_TEXT6=Можливо, але я не благодійник. 100 Юні і тоді поговоримо, кроку.
 
 # Punk! My FISTS could make him talk...
 IMAGE_PAGE6_TEXT1=Негідник! Мої кулаки швидко розв'язали б йому язика...
@@ -101,7 +101,7 @@ IMAGE_PAGE7_TEXT3=Вони сварилися, але бабла у них не 
 IMAGE_PAGE7_TEXT4=Біля мосту якраз є гараж--
 
 # --ask the chick who runs it, she'll know!
-IMAGE_PAGE7_TEXT5=--спитай у дівки, що там заправляє, вона щось знатиме!
+IMAGE_PAGE7_TEXT5=--спитай у дівки, яка там заправляє, вона щось знатиме!
 
 # Huh, this detective stuff's easy!
 IMAGE_PAGE7_TEXT6=Гмм, а бути детективом справді легко!
@@ -125,19 +125,19 @@ IMAGE_PAGE9_TEXT3=Я маю бути сильним...
 IMAGE_PAGE9_TEXT4=...?
 
 # That hat...
-IMAGE_PAGE9_TEXT5=Той капелюх...
+IMAGE_PAGE9_TEXT5=Цей капелюх...
 
 # ...Where have I--
 IMAGE_PAGE9_TEXT6=...Де я його вже--
 
 # Aah!
-IMAGE_PAGE10_TEXT1=Ай!
+IMAGE_PAGE10_TEXT1=Ай!!
 
 # Honey, watch where you're going.
 IMAGE_PAGE10_TEXT2=Сонечко, дивись, куди йдеш.
 
 # Sorry, sorry! I wasn't looking. You're not hurt, are you? Say, what's your name?
-IMAGE_PAGE10_TEXT3=Вибач, вибач! Я не дивився. Ти не забився? До речі, як тебе звати?
+IMAGE_PAGE10_TEXT3=Вибач, вибач! Я не бачив. Ти не забився? До речі, як тебе звати?
 
 # Whoa, easy there! I'm not tryna hurt ya!
 IMAGE_PAGE10_TEXT4=Гей, розслабся! Я не хочу тебе скривдити!
@@ -146,19 +146,19 @@ IMAGE_PAGE10_TEXT4=Гей, розслабся! Я не хочу тебе скр�
 IMAGE_PAGE10_TEXT5=...?
 
 # Oh, this? It's a new "school".
-IMAGE_PAGE10_TEXT6=О, це? Це нова "школа".
+IMAGE_PAGE10_TEXT6=А, це? Це нова "школа".
 
 # "The counsciousness center"
 IMAGE_PAGE10_TEXT6_TITLE="Центр Свідомості"
 
 # I just got accepted! And it says here you can become a drumer! ...you know, your clothes look like they already fit right in.
-IMAGE_PAGE10_TEXT7=Мене щойно зарахували! І тут пишеться, що студенти можуть стати мешканцями Верхів! ...знаєш, твій одяг ніби вже звідти.
+IMAGE_PAGE10_TEXT7=Мене щойно зарахували! Тут написано, що студенти можуть стати мешканцями Верхів! ...а ще, знаєш, твій одяг підійшов би ідеально.
 
 # Ott, it's time to go.
-IMAGE_PAGE10_TEXT8=Отте, час іти!
+IMAGE_PAGE10_TEXT8=Отте, нам час іти.
 
 # Oh, I gotta leave! Hey, if you go, maybe we can be drumers together someday! Bye!
-IMAGE_PAGE10_TEXT9=Ой, мені час! Гей, якщо підеш туди, може, колись ми разом станемо мешканцями Верхів! Бувай!
+IMAGE_PAGE10_TEXT9=Ой, мушу бігти! Гей, якщо підеш туди, може, колись ми разом станемо мешканцями Верхів! Бувай!
 
 # ?
 IMAGE_PAGE10_TEXT10=?
@@ -182,7 +182,7 @@ IMAGE_PAGE11_TEXT4=...мамо...
 IMAGE_PAGE12_TEXT1=Гм...
 
 # ...You're not from the Slums, are you?
-IMAGE_PAGE12_TEXT2=...Ти ж не з Нетрів, правда?
+IMAGE_PAGE12_TEXT2=...Ти не родом з Нетрів, еге ж?
 
 # Say, how 'bout that plushie for the hat?
 IMAGE_PAGE12_TEXT3=Слухай, а як щодо твоєї іграшки в обмін на капелюх?
@@ -208,14 +208,14 @@ IMAGE_PAGE13_TEXT3=О ні! Невже настав той самий рік?
 # What year?
 IMAGE_PAGE13_TEXT4=Який рік?
 
-# Year of the croc... or gator! Anyway, you're here,
-IMAGE_PAGE13_TEXT5=Рік крока... чи алігатора! Так чи інакше, ти прийшов сюди,
+# Year of the croc... or gator! Anyway, you're here.
+IMAGE_PAGE13_TEXT5=Рік крока... чи алігатора! Так чи інакше, ти тут.
 
 # Right. I was told you can help me.
 IMAGE_PAGE13_TEXT6=Ага. Мені сказали, що ти можеш допомогти.
 
 # Bro', you don't remember me?
-IMAGE_PAGE13_TEXT7=Бро, ти мене не пам'ятаєш?
+IMAGE_PAGE13_TEXT7=Брате, ти мене не пам'ятаєш?
 
 # Shay! We were in kindergarten together.
 IMAGE_PAGE13_TEXT8=Шей! Ми ж разом ходили в дитячий садок.
@@ -290,13 +290,13 @@ IMAGE_PAGE16_TEXT5=Трясця, залишилося лише кілька ро
 IMAGE_PAGE16_TEXT6=Немає часу ВІДВОЛІКАТИСЯ!
 
 # Oh, good, you're awake.
-IMAGE_PAGE17_TEXT1=О, добре, ти прокинувся.
+IMAGE_PAGE17_TEXT1=О, добре, ти отямився.
 
 # First me, now they take a child? Unbelievable!
 IMAGE_PAGE17_TEXT2=Спершу я, а тепер дитина? Не можу повірити!
 
-# W-where am I?
-IMAGE_PAGE18_TEXT1=Д-де я?
+# W-where am I...?
+IMAGE_PAGE18_TEXT1=Д-де я...?
 
 # Beats me, kid! My good-for-nothing son is using me for some life insurance scam!
 IMAGE_PAGE18_TEXT2=А дідько його знає, малий! Мій нікчемний син скористався мною заради якоїсь афери зі страхуванням!
@@ -338,10 +338,10 @@ IMAGE_PAGE19_TEXT5=ГРАХ!!
 IMAGE_PAGE19_TEXT6=--поки мене не оголосять МЕРТВОЮ
 
 # --oh! Would yas lookit that.
-IMAGE_PAGE19_TEXT7=--о! Ти тільки глянь.
+IMAGE_PAGE19_TEXT7=--ох! Ти тільки глянь.
 
 # There's still hope for you, kid.
-IMAGE_PAGE19_TEXT8=Для тебе ще є надія, малий.
+IMAGE_PAGE19_TEXT8=Для тебе все ще є надія, малий.
 
 # Unlike he-who-shall-not-be-named...
 IMAGE_PAGE19_TEXT9=На відміну від того-чиє-ім'я-не-будемо-називати...
@@ -359,7 +359,7 @@ IMAGE_PAGE20_TEXT1_TITLE=Тим часом...
 IMAGE_PAGE20_TEXT2=Ну й "детектив" із мене...
 
 # I do ... know a... this... But think... of the ex... dough
-IMAGE_PAGE20_TEXT3=Я не ... знаю, чи... це... Але подумай... про до... бабло
+IMAGE_PAGE20_TEXT3=Я не ... впе... щодо... Але по... про дода... бабло
 
 # ...That little kitty could screw everything up!
 IMAGE_PAGE20_TEXT4=...Це кошенятко може все нам зіпсувати!
@@ -401,7 +401,7 @@ IMAGE_PAGE22_TEXT3=...зробили...
 IMAGE_PAGE22_TEXT4=...З МОЇМ СИНОМ?!!
 
 # What? That kid is YOURS?!
-IMAGE_PAGE22_TEXT5=Що? Той хлопак - ВАШ?!
+IMAGE_PAGE22_TEXT5=Що? Той хлопак - ТВІЙ?!
 
 # C'mon...open, you stupid--!
 IMAGE_PAGE23_TEXT1=Ну ж бо... відчиняйтеся, дурні--!
@@ -419,7 +419,7 @@ IMAGE_PAGE23_TEXT4=Щ-що...?
 IMAGE_PAGE23_TEXT5=ГРАФФЕ! Що ти... Я не...
 
 # Why didn't you stay at the apartment? I TOLD you to stay! You could've been--!
-IMAGE_PAGE24_TEXT1=Чому ти не залишився в квартирі? Я Ж ТОБІ КАЗАВ залишатися! Тебе ж могли--!
+IMAGE_PAGE24_TEXT1=Чому ти не залишився в квартирі? Я Ж ТОБІ КАЗАВ залишатися! Ти міг--!
 
 # Sigh
 IMAGE_PAGE24_TEXT2=Ех...
@@ -449,16 +449,16 @@ IMAGE_PAGE24_TEXT9=Я в захваті, малий! Дякую.
 IMAGE_PAGE24_TEXT10=Гм-гм, перепрошую...
 
 # Can I go home now?
-IMAGE_PAGE24_TEXT11=Можна мені вже додому?
+IMAGE_PAGE24_TEXT11=Я вже можу йти додому?
 
 # Oh, of course! I'm Brok by the way. Nice to meet ya. You know, your son is worried sick about you!
-IMAGE_PAGE25_TEXT1=О, звісно! До речі, я Брок. Приємно познайомитися. Знаєте, ваш син уже місця собі не знаходить!
+IMAGE_PAGE25_TEXT1=Ох, звісно! До речі, я Брок. Приємно познайомитися. Знаєте, ваш син дуже хвилюється за вас!
 
 # Hey, guys! That old hag isn't giving yous much trouble, is sh--
-IMAGE_PAGE25_TEXT2=Гей, хлопці! Ця стара карга вам не дуже дошкуляє, правда ж--
+IMAGE_PAGE25_TEXT2=Гей, хлопці! Сподіваюсь, ця стара карга вам не дуже дошкуляє--
 
 # Oh fu-
-IMAGE_PAGE25_TEXT3=От кур--
+IMAGE_PAGE25_TEXT3=От кур-
 
 # You selfish, rotten DISAPPOINTMENT! How COULD you?!
 IMAGE_PAGE25_TEXT4=Ах ти ж егоїстичний, гнилий негідник! Я РОЗЧАРОВАНА! Як ти МІГ?!
@@ -476,13 +476,13 @@ IMAGE_PAGE25_TEXT7=Гей, зачекайте! Хто мені тепер зап
 IMAGE_PAGE25_TEXT8=Вона казала щось про аферу?
 
 # Of course!
-IMAGE_PAGE25_TEXT9=Авжеж!
+IMAGE_PAGE25_TEXT9=Ну авжеж!
 
 # Must've thought he hired a dope, but too bad! I found her!
-IMAGE_PAGE25_TEXT10=Мабуть, він думав, що найняв бовдура, але йому не пощастило! Я її знайшов!
+IMAGE_PAGE25_TEXT10=Мабуть, він думав, що найняв бовдура, але йому не пощастило! Я знайшов її!
 
 # Brok... I met a kid who said he was going to a "Consiousness Center" to become a drumer. Do...do you think?
-IMAGE_PAGE25_TEXT11=Броку... Я зустрів одного хлопця, який казав, що йде до "Центру Свідомості", щоб стати мешканцем Верхів. Що... що ти думаєш?
+IMAGE_PAGE25_TEXT11=Броку... Я зустрів одного хлопця, який казав, що йде до "Центру Свідомості", щоб стати мешканцем Верхів. Думаєш... я зможу?
 
 # Huh, never heard of it, but I'll find how to get you enrolled!
 IMAGE_PAGE25_TEXT12=Гм, ніколи не чув про це місце, але я дізнаюся, як тебе туди влаштувати!
