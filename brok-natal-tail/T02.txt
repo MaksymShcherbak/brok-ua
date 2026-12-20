@@ -455,7 +455,7 @@ D02_SHAY6B_NEW_REFUSEAGAIN-3=Що ж, тим гірше для тебе. Я сь
 
 # Wes
 ### By refusing to obey a first-class officer, you are now considered a first-class criminal.
-D02_SHAY6B_NEW_REFUSEAGAIN-4=Ти відмовився слухатися офіцера першого класу, а, отже, тепер ти злочинець першого класу.
+D02_SHAY6B_NEW_REFUSEAGAIN-4=Ти відмовився підкорятися офіцеру першого класу, а, отже, тепер ти злочинець першого класу.
 
 
 #----------------------------------------------------
