@@ -1,0 +1,83 @@
+﻿# LANGUAGE: UKR
+#-----------------------------------------
+# LAST PAGE &é
+#-----------------------------------------
+
+# -----------------------------------------
+### THE INVESTIGATION IS NOT OVER YET
+S26_INVESTIGATION=ЦЕ РОЗСЛІДУВАННЯ ЩЕ НЕ ЗАКІНЧЕНО
+
+### THE STORY CONTINUES ON
+S26_STORY=ІСТОРІЯ ПРОДОВЖУЄТЬСЯ
+
+### THANK YOU TO ALL OUR WONDERFUL BACKERS FOR MAKING THIS HAPPEN
+S26_THANK=ДЯКУЄМО ВСІМ НАШИМ ЧУДОВИМ СПОНСОРАМ, ЩО ЗРОБИЛИ ЦЕ МОЖЛИВИМ
+
+### I HOPE YOU ENJOYED IT!
+S26_THANK2=СПОДІВАЄМОСЯ, ВАМ СПОДОБАЛОСЬ!
+
+### WRITER
+S26_WRITER=СЦЕНАРІЙ
+
+### CODER
+S26_CODER=ПРОГРАМУВАННЯ
+
+### ART / LETTERING
+S26_ART=ГРАФІКА / ЛЕТЕРИНГ
+
+
+### THE FUN ISN'T OVER.
+S26_ADS1=ВЕСЕЛОЩІ ЩЕ НЕ СКІНЧИЛИСЬ.
+
+# NB: Lexicon word in Ukrainian for "Ads": "Реклами"
+### DID YOU SPOT ANY ADS?
+S26_ADS2=ВИ ПОМІТИЛИ ЯКУСЬ РЕКЛАМУ?
+
+### ONE IS HIDDEN ON EACH PAGE
+S26_ADS3=ПО ОДНІЙ СХОВАНО НА КОЖНІЙ СТОРІНЦІ
+
+### GOOD LUCK!
+S26_ADS4=ХАЙ ЩАСТИТЬ!
+
+# NB: Lexicon word in Ukrainian for "Ads": "Реклами"
+### ADS FOUND
+S26_ADS5=ЗНАЙДЕНО РЕКЛАМ
+
+### AN EXTRA OPTION HAS BEEN UNLOCKED
+S26_ADS6=РОЗБЛОКОВАНО ДОДАТКОВУ ОПЦІЮ
+
+# NB: Lexicon word in Ukrainian for "Ads": "Реклами"
+### KEEP LOOKING FOR THE ADS!
+S26_ADS7=ПРОДОВЖУЙТЕ ШУКАТИ РЕКЛАМУ!
+
+### RESTART
+S26_ADS8=ПОЧАТИ ЗАНОВО
+
+### MAIN MENU
+S26_ADS9=ГОЛОВНЕ МЕНЮ
+
+
+### What to do?
+S26_CHOICE=Що робити?
+
+### Restart
+S26_CHOICE_RESTART=Почати заново
+
+### Main menu
+S26_CHOICE_MAINMENU=Головне меню
+
+
+### Order a printed comic
+S26_PRINT_NAME=Замовити друкований комікс
+
+### Continue
+S26_PRINT_CONTINUE=Продовжити
+
+### Printed comic
+S26_PRINT_TEXT1=Друкований комікс
+
+### Available!
+S26_PRINT_TEXT2=У наявності!
+
+
+

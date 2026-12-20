@@ -1,0 +1,72 @@
+﻿# LANGUAGE: UKR
+#-----------------------------------------
+# FIRST HAT TEXT &é
+#-----------------------------------------
+
+# -----------------------------------------
+### COWCAT GAMES 2026
+TITLE_COPYRIGHT=COWCAT GAMES 2026
+
+### Start
+PC_START=Нова гра
+
+### Load
+PC_LOAD=Завантажити
+
+### Options
+PC_OPTIONS=Налаштування
+
+### Extra Comic
+PC_EXTRA=Додатковий комікс
+
+
+### YOU GOT AN AD!
+S00_POPUP_AD=ВИ ЗНАЙШЛИ РЕКЛАМУ!
+
+### CONGRATULATION
+S00_HANDYMAN_AD_ALLCOLLECTED1=ВІТАЄМО
+
+# NB: Lexicon word in Ukrainian for "Ads": "Реклами"
+### YOU HAVE COLLECTED ALL OF THE ADS ON THIS EXTRA COMIC!
+S00_HANDYMAN_AD_ALLCOLLECTED2=ВИ ЗІБРАЛИ ВСЮ РЕКЛАМУ В ЦЬОМУ ДОДАТКОВОМУ КОМІКСІ!
+
+### PREVIOUS PAGE
+S00_PREVIOUS=ПОПЕРЕДНЯ СТОРІНКА
+
+### RESTART PAGE
+S00_RESTART=ПЕРЕЗАПУСТИТИ СТОРІНКУ
+
+### NEXT PAGE
+S00_NEXT=НАСТУПНА СТОРІНКА
+
+
+# Premium / in-app purchase
+### 3 pages free
+PC_GETPREMIUM1=3 сторінки безкоштовно
+
+### Get the full comic (25 pages)
+PC_GETPREMIUM2=Отримати повний комікс (25 сторінок)
+
+### Unlock the full comic
+PC_GETPREMIUM_BUY=Розблокувати повний комікс
+
+### Back to menu
+PC_GETPREMIUM_BACK=Повернутися до меню
+
+### Thank you!
+PC_SUPPORT_AFTER=Дякуємо!
+
+### Full comic purchased
+PC_PURCHASE_AFTER=Повний комікс придбано
+
+# NB: Lexicon word in Ukrainian for "Ads": "Реклами"
+### Thank you! You now have access to the full comic. Search for all the ads for an extra bonus!
+PC_PURCHASE_POPUP=Дякуємо! Тепер вам доступний повний комікс. Знайдіть усю рекламу, щоб отримати додатковий бонус!
+
+# NB: Lexicon word in Ukrainian for "Ads": "Реклами"
+### Thank you for playing! Did you find the 3 ads?
+PC_PURCHASESCREEN_THANKS=Дякуємо за гру! Чи вдалося вам знайти 3 реклами?
+
+### First Hat (Full Comic)
+DLC_PREMIUM=Перший капелюх (повний комікс)
+

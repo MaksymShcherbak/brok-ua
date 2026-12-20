@@ -1,0 +1,24 @@
+﻿# LANGUAGE: UKR
+# NB: Lexicon word in Ukrainian for "Brok": "Брок"
+### An official, fully voiced and animated comic book. Discover how Brok became detective!
+STORE_TAGLINE=Офіційний, повністю озвучений та анімований комікс. Дізнайтеся, як Брок став детективом!
+
+# NB: Lexicon word in Ukrainian for "Brok": "Брок"
+### The origin story! First Hat is a fully voiced animated comic book which takes place before the game events and tells Brok's first detective case.
+STORE_SHORT=Історія походження! "Перший капелюх" - повністю озвучений анімований комікс про першу детективну справу Брока, події якого відбуваються ще до початку гри.
+
+# NB: Lexicon word in Ukrainian for "The Blackout": "Знеструмлення"
+# NB: Lexicon word in Ukrainian for "The Dome": "Купол"
+# NB: Lexicon word in Ukrainian for "Lorgust": "славерпень"
+# NB: Lexicon word in Ukrainian for "Graff": "Графф"
+# NB: Lexicon word in Ukrainian for "Drums": "Верхи"
+# NB: Lexicon word in Ukrainian for "Slums": "Нетрі"
+# NB: Lexicon word in Ukrainian for "Brok": "Брок"
+# NB: Lexicon word in Ukrainian for "Lia": "Лія"
+### 3030 A.R. Lorgust 9th. Lia, a brilliant scientist, died in a fire caused by The Blackout, an unprecedented event in this rich area protected by a dome, the Drums.##Brok, former boxer, is forced to move to the Slums with Graff, the son of his recently deceased wife. Both are crushed with sorrow, but have to make-do anyway.##Unlike Brok who originated here, Graff used to live under the dome, protected from danger, and now has to inhabit this polluted and threatening place.##They are from different worlds, don't know each other that much...and Brok never had to take care of a child before. Furthermore, the alligator has to find a new job to provide for this kid. Will they be able to adapt and confront the dangers of this world?
+STORE_LONG=9 славерпня 3030 П.В. Лія, блискуча науковиця, загинула в пожежі, спричиненій Знеструмленням - безпрецедентною подією в цьому заможному районі під куполом, Верхах.##Брок, колишній боксер, змушений переїхати в Нетрі разом із Граффом - сином своєї нещодавно померлої дружини. Обоє розчавлені горем, але мусять якось давати раду.##На відміну від Брока, який родом звідси, Графф жив під куполом, у безпеці, а тепер має животіти в цьому забрудненому й ворожому місці.##Вони з різних світів і не так добре знають одне одного... а Брок ніколи досі не піклувався про дитину. До того ж алігаторові доведеться знайти нову роботу, щоб утримувати хлопця. Чи зможуть вони пристосуватися й протистояти небезпекам цього світу?
+
+### The origin story!##This comic is available in two ways:##An animated comic with full voice acting from the original cast!##(Access it from the main game title screen, or launch the .exe file inside the COMIC_FIRSTHAT/ folder)##A downloadable PDF (one for each language)##(Access them from the COMIC_FIRSTHAT/PDF/ folder)##Both versions are 25 pages and localized in many languages.##Fully accessible to blind users.
+STORE_STEAM=Історія походження!##Комікс доступний у двох форматах:##Анімований комікс із повним озвученням від оригінального складу акторів!##(Запустіть його з головного меню гри або відкрийте файл .exe у теці COMIC_FIRSTHAT/)##PDF-файл для завантаження (окремий для кожної мови)##(Шукайте їх у теці COMIC_FIRSTHAT/PDF/)##Обидві версії налічують 25 сторінок і перекладені багатьма мовами.##Повністю доступний для незрячих користувачів.
+
+

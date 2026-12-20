@@ -1,0 +1,37 @@
+﻿# LANGUAGE: UKR
+#-----------------------------------------
+# CREDITS &é
+#-----------------------------------------
+
+# -----------------------------------------
+### Skip credits
+PC_SKIPCREDITS=Пропустити титри
+
+### Skip the credits?
+PC_SKIPCREDITS_QUESTION=Пропустити титри?
+
+### Art & Lettering
+PC_CREDITS_ART=Графіка та летеринг
+
+### Writer
+PC_CREDITS_WRITER=Сценарій
+
+### Coding
+PC_CREDITS_CODER=Програмування
+
+### Additional Help
+PC_CREDITS_HELP=Додаткова допомога
+
+### Voices
+PC_CREDITS_VOICE=Озвучення
+
+### Translations
+PC_CREDITS_TRANSLATIONS=Переклад
+
+### Translations Implementation
+PC_CREDITS_TRANSLATIONSIMPL=Реалізація перекладу
+
+### Sound Implementation
+PC_CREDITS_SOUNDIMPL=Реалізація звуку
+
+

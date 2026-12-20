@@ -628,6 +628,8 @@
 | DLC                        | доповнення                           |                                                  |
 | Special                    | спецвипуск                           |                                                  |
 | Extras                     | додатки                              |                                                  |
+| Extra Comic                | додатковий комікс                    |                                                  |
+| Available                  | у наявності                          |                                                  |
 | Blink                      | блимання                             |                                                  |
 | Hotspots                   | точки взаємодії                      |                                                  |
 | Unlock                     | розблокувати                         |                                                  |
@@ -705,6 +707,8 @@
 | Story                            | Сюжет                         |          |
 | Writer                           | Сценарій                      |          |
 | Programmer                       | Програмування                 |          |
+| Implementation                   | Реалізація                    |          |
+| Lettering                        | Летеринг                      |          |
 | Character design / Character art | Графіка персонажів            |          |
 | Background art                   | Графіка локацій               |          |
 | Additional Art                   | Додаткова графіка             |          |

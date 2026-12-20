@@ -119,3 +119,13 @@ Status of every file of the translation, with one column per stage:
 | T04   | Done                | Done          |
 | T99   | Done                | Done          |
 | STORE | Done                | Done          |
+
+## Brok: First Hat
+
+| Item          | Initial Translation | Proof-Reading |
+| :------------ | :------------------ | :------------ |
+| COMIC_BUBBLES | To Do               | To Do         |
+| T00           | Done                | Done          |
+| T26           | Done                | Done          |
+| T99           | Done                | Done          |
+| STORE         | Done                | Done          |
