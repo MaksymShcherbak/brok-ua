@@ -2513,7 +2513,7 @@ GPC05D_WINDOW_THROW1B-2=Га...?
 # Kins
 # NB: Lexicon word in Ukrainian for "Dart": "Дарт"
 ### Dart! Ya ok man?
-GPC05D_WINDOW_THROW1C-1=Дарте! Ти в порядку, чуваче?
+GPC05D_WINDOW_THROW1C-1=Дарте! Як ти, чуваче?
 
 
 # Kins
@@ -2990,7 +2990,7 @@ GPC05D_ALLDEAD_OTT4-2=Граффе...?
 
 # Ott
 ### You're okay? What's going on?
-GPC05D_ALLDEAD_OTT4-3=Ти в порядку? Що таке?
+GPC05D_ALLDEAD_OTT4-3=Як ти? Що відбувається?
 
 
 # Graff

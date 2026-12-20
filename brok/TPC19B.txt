@@ -1759,7 +1759,7 @@ PC19B_PILLS1-7=Прекрасній...?
 
 # Dee
 ### You've been living alone for a long time, am I right?
-PC19B_PILLS1-8=Ти вже давно живеш сам, я права?
+PC19B_PILLS1-8=Ти вже давно живеш сам, чи не так?
 
 
 # Brok

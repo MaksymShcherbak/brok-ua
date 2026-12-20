@@ -3415,12 +3415,12 @@ PC09B_RESCUE1C-22=Де ти? Я допоможу тобі безпечно по�
 
 # Sin
 ### (Cough, cough) I'm hiding in my apartment. What's left of it...
-PC09B_RESCUE1C-23=(Кашляє) Я ховаюся у своїй квартирі. З того, що від неї залишилося...
+PC09B_RESCUE1C-23=(Кашляє) Я ховаюся у своїй квартирі. Серед того, що від неї залишилося...
 
 
 # Dee
 ### You're okay?
-PC09B_RESCUE1C-24=Ти в порядку?
+PC09B_RESCUE1C-24=Усе гаразд?
 
 
 # Sin

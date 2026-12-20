@@ -3186,7 +3186,7 @@ PC01_DAY2END_COLLAPSED1-3=Граффе...!
 
 # Brok
 ### You're okay?
-PC01_DAY2END_COLLAPSED1-4=Ти в порядку?
+PC01_DAY2END_COLLAPSED1-4=Ти як?
 
 
 # Graff
@@ -3201,7 +3201,7 @@ PC01_DAY2END_COLLAPSED1-6=Я... живий...?
 
 # Brok
 ### Seems so.
-PC01_DAY2END_COLLAPSED1-7=Здається, так.
+PC01_DAY2END_COLLAPSED1-7=Схоже на те.
 
 
 # Graff
@@ -3268,7 +3268,7 @@ PC01_DAY2END_TOOKPILL1-1=Граффе!
 
 # Brok
 ### Thank goodness, you're okay!
-PC01_DAY2END_TOOKPILL1-2=Слава небесам, ти в порядку!
+PC01_DAY2END_TOOKPILL1-2=Слава небесам, з тобою все гаразд!
 
 
 # Graff
@@ -4430,7 +4430,7 @@ PC01_DAY2END_ENTERBEDROOM-8=Дякую.
 #----------------------------------------------------
 # Brok
 ### You okay?
-PC01_DAY2END_ENTERBEDROOM1-1=Ти в порядку?
+PC01_DAY2END_ENTERBEDROOM1-1=Усе добре?
 
 
 #----------------------------------------------------
@@ -6521,7 +6521,7 @@ PC01_STORY300_INIT1H3-3=Граффе!
 
 # Brok
 ### You... You're okay...?
-PC01_STORY300_INIT1H3-4=Ти... Ти в порядку...?
+PC01_STORY300_INIT1H3-4=Ти... як...?
 
 
 #----------------------------------------------------

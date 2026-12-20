@@ -911,7 +911,7 @@ CH5_GRAFF_CALL_BROK_STORY270-4=...хотів переконатися, що мо
 
 # Brok
 ### Are you okay? You took your pill?
-CH5_GRAFF_CALL_BROK_STORY270-5=У тебе все в порядку? Ти прийняв пігулку?
+CH5_GRAFF_CALL_BROK_STORY270-5=У тебе все гаразд? Ти прийняв пігулку?
 
 
 # Graff
