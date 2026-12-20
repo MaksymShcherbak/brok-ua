@@ -1245,7 +1245,7 @@ PC15E_SHOWLET2-8=Тоді з одного боку був би туалет, а 
 
 # Mink
 ### That way we could sell it for twice the price!
-PC15E_SHOWLET2-9=Таким чином ми зможемо продавати його вдвічі дорожче!
+PC15E_SHOWLET2-9=Так ми зможемо продавати його вдвічі дорожче!
 
 
 # Brok

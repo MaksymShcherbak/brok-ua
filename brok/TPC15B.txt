@@ -3321,7 +3321,7 @@ PC15B_CHARGE_LEAVING-6=Мабуть...
 
 # Ott
 ### In any case... I'm glad we were able to solve this case!
-PC15B_CHARGE_LEAVING-7=У будь-якому разі... Я радий, що ми змогли розкрити цю справу!
+PC15B_CHARGE_LEAVING-7=Хай там як... Я радий, що ми змогли розкрити цю справу!
 
 
 #----------------------------------------------------

@@ -712,13 +712,13 @@ PC10_RULES-1="Правила, чинні цього року (3035 П.В.)"
 # Unknown
 # NB: Lexicon word in Ukrainian for "Drumer": "мешканець Верхів"
 ### "This exam and all related trials are part of the process to validate your acceptance as first-class citizen (Drumer)."
-PC10_RULES-2="Цей іспит і всі пов'язані випробування є частиною процесу підтвердження визнання вас громадянином першого класу (мешканцем Верхів)."
+PC10_RULES-2="Цей іспит і всі пов'язані випробування є частиною процесу визнання вас громадянином першого класу (мешканцем Верхів)."
 
 
 # Unknown
 # NB: Lexicon word in Ukrainian for "Slumer": "мешканець Нетрів / нетрівець"
 ### "As such it is strictly reserved to Slumer children who will become adults (16 year old) this year, under penalty of exclusion."
-PC10_RULES-3="Таким чином, іспит призначений лише для дітей-мешканців Нетрів, які стануть дорослими (16-річними) цього року. Будь-яке порушення цього правила карається відрахуванням."
+PC10_RULES-3="Таким чином, іспит призначений лише для дітей з Нетрів, які цього року стануть дорослими (16 років). Будь-яке порушення цього правила карається відрахуванням."
 
 
 # Unknown
@@ -3626,7 +3626,7 @@ PC10_OTT_EXIT2-1=Бувай!
 #----------------------------------------------------
 # Graff
 ### (People always give him a funny look due to being a mixed breed...)
-PC10_OTT_THINK1-1=(Люди завжди косо дивляться на нього через те, що він мішаної породи...)
+PC10_OTT_THINK1-1=(Люди завжди косо дивляться на нього, бо він мішаної породи...)
 
 
 # Graff

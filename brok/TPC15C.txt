@@ -275,7 +275,7 @@ PC15C_MATERIALS1B-4=Він терпіти не може, коли щось ле�
 
 # Mink
 ### I remember him going insane once, because I didn't put my coffee exactly at the center of the table!
-PC15C_MATERIALS1B-5=Пам'ятаю, він одного разу збожеволів через те, що я не поставив каву точно по центру столу!
+PC15C_MATERIALS1B-5=Пам'ятаю, він одного разу збожеволів, бо я не поставив каву точно по центру столу!
 
 
 # Brok

@@ -1972,7 +1972,7 @@ PC09C_IDENTIKIT1-4="Чому? Дуже шкода, адже ви найкращ�
 
 # Brok
 ### "Regardless, here's something I came up with. It's all based on pictures of ourselves!"
-PC09C_IDENTIKIT1-5="У будь-якому разі, ось що я вигадав. Усе це на основі наших власних фотографій!"
+PC09C_IDENTIKIT1-5="Хай там як, ось що я вигадав. Усе це на основі наших власних фотографій!"
 
 
 # Brok

@@ -1452,7 +1452,7 @@ PC01_DAY2ENDJ2_TRUTH1-21=Але невдовзі я зрозумів, що ци�
 
 # Brok
 ### So... I had to go back to it again.
-PC01_DAY2ENDJ2_TRUTH1-22=Тож... я був змушений знову взятися за старе.
+PC01_DAY2ENDJ2_TRUTH1-22=Тож... мені довелося знову взятися за старе.
 
 
 # Brok
