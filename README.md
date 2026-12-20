@@ -6,15 +6,15 @@ The project started as a tribute to BROK: The Investigator, a game which brought
 
 The unofficial project lead and the owner of this repository is **Maksym Shcherbak**. Contact me at [maxim.shherbak@gmail.com](mailto:maxim.shherbak@gmail.com) if you have any questions.
 
-| Item                                   | Start Date | End Date   | Status                         |
-| :------------------------------------- | :--------- | :--------- | :----------------------------- |
-| **Brok: The Investigator (main game)** | 30.06.2026 | 18.10.2026 | Completed                      |
-| **BrokVN**                             | 18.10.2026 | 18.10.2026 | Completed                      |
-| **Natal Tail**                         | 18.10.2026 | —          | Ongoing                        |
-| **First Hat**                          | —          | —          | Planned                        |
-| **Celsius Strays**                     | —          | —          | Planned (Unknown date)         |
-| **Demetrios**                          | —          | —          | Not planned (at least for now) |
-| **LarsGadiel**                         | —          | —          | Not planned                    |
+| Item                                   | Start Date | End Date   | Status           |
+| :------------------------------------- | :--------- | :--------- | :--------------- |
+| **Brok: The Investigator (main game)** | 30.06.2026 | 18.10.2026 | Completed        |
+| **BrokVN**                             | 18.10.2026 | 18.10.2026 | Completed        |
+| **Natal Tail**                         | 18.10.2026 | 20.12.2026 | Completed        |
+| **First Hat**                          | 20.12.2026 | —          | Ongoing          |
+| **Celsius Strays**                     | —          | —          | Planned for 2027 |
+| **Demetrios**                          | —          | —          | Not planned      |
+| **LarsGadiel**                         | —          | —          | Not planned      |
 
 ## Pages 📄
 
