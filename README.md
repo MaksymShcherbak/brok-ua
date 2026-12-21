@@ -11,10 +11,9 @@ The unofficial project lead and the owner of this repository is **Maksym Shcherb
 | **Brok: The Investigator (main game)** | 30.06.2026 | 18.10.2026 | Completed        |
 | **BrokVN**                             | 18.10.2026 | 18.10.2026 | Completed        |
 | **Natal Tail**                         | 18.10.2026 | 20.12.2026 | Completed        |
-| **First Hat**                          | 20.12.2026 | —          | Ongoing          |
+| **First Hat**                          | 20.12.2026 | 21.12.2026 | Completed        |
 | **Celsius Strays**                     | —          | —          | Planned for 2027 |
 | **Demetrios**                          | —          | —          | Not planned      |
-| **LarsGadiel**                         | —          | —          | Not planned      |
 
 ## Pages 📄
 

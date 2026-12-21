@@ -263,7 +263,7 @@ IMAGE_PAGE15_TEXT1=Цей браслет - локатор. Він повідом
 IMAGE_PAGE15_TEXT2=Це неймовірно! ...але я не можу тобі за це заплатити.
 
 # Sure you can. I signed up for a big fight this weekend, but my fighter bailed on me. You cover his spot, and we're even.
-IMAGE_PAGE15_TEXT3=Ще й як можеш. Я зареєструвалася на великий бій цими вихідними, але мій боєць мене кинув. Заміни його, і ми будемо квиті.
+IMAGE_PAGE15_TEXT3=Ще й як можеш. У ці вихідні відбудеться великий бій, але мій боєць мене кинув. Заміни його, і ми будемо квиті.
 
 # You don't mean ILLEGAL fighting pits?
 IMAGE_PAGE15_TEXT4=Ти ж не маєш на увазі нелегальні бійцівські ями?
@@ -434,7 +434,7 @@ IMAGE_PAGE24_TEXT4=Це я винен...
 IMAGE_PAGE24_TEXT5=Гм...
 
 # What's this? You look snazzy in that. Like an old private eye!
-IMAGE_PAGE24_TEXT6=Що це? Виглядаєш шикарно. Як старомодний приватний детектив!
+IMAGE_PAGE24_TEXT6=Що це? Виглядаєш шикарно. Як один із тих приватних детективів!
 
 # No. I...
 IMAGE_PAGE24_TEXT7=Ні. Я...
